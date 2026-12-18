@@ -1,26 +1,24 @@
 // Kvalitetsregler som ett AI-utkast måste klara innan det skickas till redaktionen för godkännande.
-// Regel 1–7 kontrolleras av kod, regel 8–14 av en separat AI-granskare. Ändra reglerna här och i CLAUDE.md.
+// Regel 1–5 kontrolleras av kod, 6–11 av en separat AI-granskare, 12 är nyhetsvärdet och 13 avstämning mot andra sajter. Ändra reglerna här och i CLAUDE.md.
 import Anthropic from '@anthropic-ai/sdk';
 import { materialOf } from './ai.js';
 
 export const RULES = {
   1: 'Avsändaren är bekräftad (pressmeddelanden: företag, organisationsnummer och länk)',
   2: 'Minst en liggande bild, minst 1600 px bred, med fotograf/rättighetsinnehavare',
-  3: 'Rubrik 30–90 tecken med tankstreck eller kolon, inga versalord, högst ett utropstecken',
-  4: 'Ingress högst 200 tecken',
-  5: 'Brödtext 120–600 ord',
-  6: 'Embargot har passerat',
-  7: 'Ingen dubblett de senaste 30 dagarna',
-  8: 'Alla siffror, priser, datum och namn finns i originalet',
-  9: 'Citat finns i originalet, inga påhittade citat',
-  10: 'Relevant för svenska husbils-, campervan-, husvagns- eller campingläsare',
-  11: 'Inget reklamspråk som framförs som fakta',
-  12: 'Korrekt svenska utan engelska eller tyska rester',
-  13: 'Rubriken lovar inte mer än texten håller',
-  14: 'Nyhetsvärde minst 3 av 5',
+  3: 'Rubrik 20–50 tecken med tankstreck eller kolon, inga versalord, högst ett utropstecken',
+  4: 'Embargot har passerat',
+  5: 'Ingen dubblett de senaste 30 dagarna',
+  6: 'Alla siffror, priser, datum och namn finns i originalet',
+  7: 'Citat finns i originalet, inga påhittade citat',
+  8: 'Relevant för svenska husbils-, campervan-, husvagns- eller campingläsare',
+  9: 'Inget reklamspråk som framförs som fakta',
+  10: 'Korrekt svenska utan engelska eller tyska rester',
+  11: 'Rubriken lovar inte mer än texten håller',
+  12: 'Nyhetsvärde minst 3 av 5',
+  13: 'Avstämd mot andra sajter: inga motsägelser mot hur etablerade sajter rapporterat samma nyhet',
 };
 
-const words = (s) => String(s).trim().split(/\s+/).filter(Boolean).length;
 const norm = (s) => new Set(String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]+/g, ' ').split(/\s+/).filter((w) => w.length > 3));
 export function similar(a, b) {
   const A = norm(a), B = norm(b);
@@ -40,7 +38,7 @@ export function embargoDate(text) {
   return null;
 }
 
-// Regel 1–7. others = [{ title, date }] från publicerade artiklar och andra inskick.
+// Regel 1–5. others = [{ title, date }] från publicerade artiklar och andra inskick.
 export function hardChecks(sub, utkast, others = [], now = new Date()) {
   const fail = [];
   const add = (nr, why) => fail.push({ nr, why });
@@ -48,19 +46,16 @@ export function hardChecks(sub, utkast, others = [], now = new Date()) {
   if (sub.type === 'press' && (!sub.company || !sub.orgnr || !sub.link)) add(1, 'företag, organisationsnummer eller länk saknas');
   if (!sub.images?.some((i) => i.width > i.height && i.width >= 1600 && i.credit?.trim())) add(2, 'ingen liggande bild på minst 1600 px med angiven fotograf');
   const t = utkast.title ?? '';
-  if (t.length < 30 || t.length > 90) add(3, `rubriken är ${t.length} tecken`);
+  if (t.length < 20 || t.length > 50) add(3, `rubriken är ${t.length} tecken`);
   if (!/[–—:-]/.test(t)) add(3, 'rubriken saknar tankstreck eller kolon');
   if (/\b[A-ZÅÄÖ]{4,}\b/.test(t)) add(3, 'rubriken har ord i versaler');
   if ((t.match(/!/g) ?? []).length > 1) add(3, 'rubriken har fler än ett utropstecken');
-  if ((utkast.lead ?? '').length > 200) add(4, `ingressen är ${utkast.lead.length} tecken`);
-  const w = words(utkast.body ?? '');
-  if (w < 120 || w > 600) add(5, `brödtexten är ${w} ord`);
   const emb = embargoDate(sub.embargo);
-  if (sub.embargo?.trim() && !emb) add(6, `embargot "${sub.embargo}" gick inte att tolka`);
-  if (emb && emb > now) add(6, `embargo till ${emb.toLocaleString('sv-SE', { timeZone: 'Europe/Stockholm' })}`);
+  if (sub.embargo?.trim() && !emb) add(4, `embargot "${sub.embargo}" gick inte att tolka`);
+  if (emb && emb > now) add(4, `embargo till ${emb.toLocaleString('sv-SE', { timeZone: 'Europe/Stockholm' })}`);
   const since = now.getTime() - 30 * 864e5;
   const dup = others.find((o) => new Date(o.date).getTime() >= since && (similar(o.title, t) >= 0.6 || similar(o.title, sub.headline) >= 0.6));
-  if (dup) add(7, `liknar "${dup.title}"`);
+  if (dup) add(5, `liknar "${dup.title}"`);
   return fail;
 }
 
@@ -79,16 +74,16 @@ const REVIEW_SCHEMA = {
 
 const REVIEW_SYSTEM = `Du är faktagranskare på camperland.se, en svensk nyhetssajt om husbil, campervan och husvagn. Du jämför ett AI-skrivet nyhetsutkast med originalinskicket och kontrollerar dessa regler. Var sträng: hellre underkänna än släppa igenom ett fel.
 
-8: Varje siffra, pris, mått, datum, namn, modellnamn och företagsnamn i utkastet finns i originalet (översättning och avrundade valutaomräkningar som tydligt anges som ungefärliga är ok).
-9: Varje citat i utkastet står i originalet med samma innebörd och tillskrivs rätt person. Inga påhittade citat.
-10: Ämnet är relevant för svenska läsare som har eller är intresserade av husbil, campervan, husvagn eller camping.
-11: Inget reklamspråk (superlativ, värdeord, säljfraser) framförs som redaktionens egna fakta. Tillskrivet avsändaren är ok.
-12: Texten är skriven på korrekt, naturlig svenska utan engelska eller tyska rester (etablerade lånord och produktnamn är ok).
-13: Rubriken och ingressen lovar inte mer än brödtexten och originalet håller.
+6: Varje siffra, pris, mått, datum, namn, modellnamn och företagsnamn i utkastet finns i originalet (översättning och avrundade valutaomräkningar som tydligt anges som ungefärliga är ok).
+7: Varje citat i utkastet står i originalet med samma innebörd och tillskrivs rätt person. Inga påhittade citat.
+8: Ämnet är relevant för svenska läsare som har eller är intresserade av husbil, campervan, husvagn eller camping.
+9: Inget reklamspråk (superlativ, värdeord, säljfraser) framförs som redaktionens egna fakta. Tillskrivet avsändaren är ok.
+10: Texten är skriven på korrekt, naturlig svenska utan engelska eller tyska rester (etablerade lånord och produktnamn är ok).
+11: Rubriken och ingressen lovar inte mer än brödtexten och originalet håller.
 
-Svara med ett objekt per regel 8–13.`;
+Svara med ett objekt per regel 6–11.`;
 
-// Regel 8–13 av en separat AI-granskare.
+// Regel 6–11 av en separat AI-granskare.
 export async function aiReview(sub, utkast) {
   const client = new Anthropic();
   const response = await client.beta.messages.create({
@@ -108,7 +103,7 @@ export async function aiReview(sub, utkast) {
   if (!text) throw new Error(`Inget svar från granskaren (stop_reason ${response.stop_reason})`);
   const { regler } = JSON.parse(text);
   const fail = [];
-  for (let nr = 8; nr <= 13; nr++) {
+  for (let nr = 6; nr <= 11; nr++) {
     const r = regler.find((x) => x.nr === nr);
     if (!r) fail.push({ nr, why: 'granskaren gav inget svar' });
     else if (!r.ok) fail.push({ nr, why: r.problem || 'underkänd' });
@@ -118,7 +113,6 @@ export async function aiReview(sub, utkast) {
 
 export const describe = (fails) => fails.map((f) => `Regel ${f.nr} (${RULES[f.nr]}): ${f.why}`);
 
-RULES[15] = 'Avstämd mot andra sajter: inga motsägelser mot hur etablerade sajter rapporterat samma nyhet';
 
 const CROSS_SYSTEM = `Du är faktagranskare på camperland.se, en svensk nyhetssajt om husbil, campervan och husvagn. Du får ett nyhetsutkast. Sök på webben efter hur andra etablerade sajter (nyhetssajter, motortidningar, husbilsmedier, tillverkarens och myndigheters egna sidor, svenska och utländska) har rapporterat samma nyhet.
 
@@ -128,7 +122,7 @@ Avsluta ditt svar med enbart ett JSON-objekt i ett \`\`\`json-block, exakt i for
 {"ok": true|false, "forst": true|false, "problem": "vad som motsägs, tom sträng om ok", "kallor": [{"titel": "...", "url": "https://..."}]}
 "forst" är true om du inte hittade någon annan som rapporterat nyheten.`;
 
-// Regel 15: stämmer av utkastet mot andra sajters bevakning med Claudes webbsökning.
+// Regel 13: stämmer av utkastet mot andra sajters bevakning med Claudes webbsökning.
 export async function crossCheck(sub, utkast) {
   const client = new Anthropic();
   const messages = [{
@@ -158,7 +152,7 @@ export async function crossCheck(sub, utkast) {
   if (!m) throw new Error(`Avstämningen gav inget resultat (stop_reason ${response.stop_reason})`);
   const out = JSON.parse(m[m.length - 1].replace(/```json|```/g, ''));
   return {
-    fails: out.ok ? [] : [{ nr: 15, why: out.problem || 'motsägs av andra källor' }],
+    fails: out.ok ? [] : [{ nr: 13, why: out.problem || 'motsägs av andra källor' }],
     forst: !!out.forst,
     kallor: (Array.isArray(out.kallor) ? out.kallor : []).filter((k) => /^https?:\/\//.test(k?.url)).slice(0, 6),
   };

@@ -46,7 +46,7 @@ import { site } from '../site.config';
         </div>
         <label for="headline">Rubrik <span class="hint">(max {limits.headlineMax} tecken)</span></label>
         <input id="headline" name="headline" type="text" maxlength={limits.headlineMax} required />
-        <label for="body"><span class="press-only">Pressmeddelandet, hela texten inklistrad <span class="hint">(minst {limits.bodyMin} tecken, bara länk eller PDF godtas inte)</span></span><span class="tip-only" hidden>Beskriv ditt tips</span></label>
+        <label for="body"><span class="press-only">Pressmeddelandet, hela texten inklistrad <span class="hint">(klistra in hela pressmeddelandet, bara länk eller PDF godtas inte)</span></span><span class="tip-only" hidden>Beskriv ditt tips</span></label>
         <textarea id="body" name="body" required></textarea>
         <div class="hint" id="body-count" style="font-size:13px;color:#666"></div>
         <div class="press-only">
@@ -122,7 +122,7 @@ import { site } from '../site.config';
 
   function updateCount() {
     const n = body.value.trim().length;
-    count.textContent = isPress() ? `${n} / minst ${limits.bodyMin} tecken` : `${n} tecken`;
+    count.textContent = `${n} tecken`;
   }
   body.addEventListener('input', updateCount);
 
@@ -164,7 +164,6 @@ import { site } from '../site.config';
     });
     const email = String(fd.get('email') ?? '').toLowerCase();
     if (isPress() && freeMailDomains.includes(email.split('@')[1] ?? '')) errs.push('Pressmeddelanden måste skickas från en företagsadress, inte Gmail, Hotmail eller liknande.');
-    if (isPress() && body.value.trim().length < limits.bodyMin) errs.push(`Pressmeddelandet måste vara minst ${limits.bodyMin} tecken. Klistra in hela texten.`);
     if (images.length < limits.imagesMin) errs.push('Ladda upp minst en bild.');
     if (images.length > limits.imagesMax) errs.push(`Högst ${limits.imagesMax} bilder.`);
     images.forEach((im) => {
