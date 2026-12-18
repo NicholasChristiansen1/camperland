@@ -6,8 +6,11 @@ export type Article = CollectionEntry<'articles'>;
 export const langOf = (a: Article) => a.id.split('/')[0] as Lang;
 export const slugOf = (a: Article) => a.id.split('/').slice(1).join('/');
 
+// Artiklar med datum i framtiden är schemalagda och kommer med först när sajten byggs om efter den tiden.
+export const isLive = (a: Article, now = new Date()) => !a.data.draft && a.data.date <= now;
+
 export async function getArticles(lang: Lang) {
-  const all = await getCollection('articles', (a) => langOf(a) === lang && !a.data.draft);
+  const all = await getCollection('articles', (a) => langOf(a) === lang && isLive(a));
   return all.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 

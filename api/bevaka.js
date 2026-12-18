@@ -1,0 +1,48 @@
+// Vercel Cron: redaktionens bevakning av förstahandskällor. Nya nyheter hämtas och skickas genom AI-granskaren.
+// Bara utkast som klarar alla kvalitetsregler mejlas till ägaren, med knappen "Granska och godkänn".
+import { json, loadSubmission, listSubmissionIds, SITE } from './_lib/common.js';
+import { findCandidates, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
+import { similar } from './_lib/kvalitet.js';
+
+export const config = { maxDuration: 300 };
+
+// Högst så här många nya nyheter per dygn går till AI-granskaren (styr kostnaden). Ändras med BEVAKA_MAX_PER_DAG.
+const MAX_PER_DAG = Number(process.env.BEVAKA_MAX_PER_DAG) || 20;
+
+export async function runWatch({ dagar = 2, max } = {}) {
+  const seen = await loadSeen();
+  const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Stockholm' });
+  const used = seen.dagar?.[today] ?? 0;
+  const room = Math.min(max ?? MAX_PER_DAG, MAX_PER_DAG - used);
+  if (room <= 0) return { found: 0, started: 0, reason: 'dagens tak nått' };
+
+  const candidates = await findCandidates({ dagar, max: Math.min(room + 5, 20), redanSett: seen.urls });
+  // Titlar från inskick de senaste 30 dagarna, för att inte ta samma nyhet från två källor.
+  const since = Date.now() - 30 * 864e5;
+  const recent = [];
+  for (const { id, uploadedAt } of (await listSubmissionIds()).slice(0, 150)) {
+    if (new Date(uploadedAt).getTime() < since) break;
+    const s = await loadSubmission(id).catch(() => null);
+    if (s) recent.push(s.ai?.utkast?.title ?? '', s.headline ?? '');
+  }
+  const picked = [];
+  for (const c of candidates) {
+    const u = normUrl(c.url);
+    if (seen.urls.includes(u) || picked.some((p) => normUrl(p.url) === u)) continue;
+    if (recent.some((t) => t && similar(t, c.titel) >= 0.6)) { seen.urls.push(u); continue; }
+    picked.push(c);
+    if (picked.length >= room) break;
+  }
+  seen.urls.push(...picked.map((p) => normUrl(p.url)));
+  seen.dagar = { ...Object.fromEntries(Object.entries(seen.dagar ?? {}).slice(-14)), [today]: used + picked.length };
+  await saveSeen(seen);
+  const H = { authorization: `Bearer ${process.env.ADMIN_TOKEN}`, 'content-type': 'application/json' };
+  const started = await Promise.all(picked.map((p) => fetch(`${SITE}/api/admin`, { method: 'POST', headers: H, body: JSON.stringify({ action: 'redaktion', url: p.url, kalla: p.kalla, titel: p.titel, publicerad: p.publicerad }) }).then((r) => r.ok).catch(() => false)));
+  return { found: candidates.length, started: started.filter(Boolean).length, items: picked.map((p) => `${p.kalla}: ${p.titel}`) };
+}
+
+export async function GET(request) {
+  const secret = process.env.CRON_SECRET;
+  if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) return json(401, { error: 'unauthorized' });
+  return json(200, await runWatch({ dagar: 2 }));
+}

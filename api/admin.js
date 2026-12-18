@@ -1,6 +1,13 @@
 // Redaktionens API. Används av Claude via scripts/inskick.mjs. Kräver ADMIN_TOKEN.
 import { get } from '@vercel/blob';
-import { json, esc, safeEqual, loadSubmission, saveSubmission, listSubmissionIds, sendMail } from './_lib/common.js';
+import { waitUntil } from '@vercel/functions';
+import { json, esc, safeEqual, loadSubmission, saveSubmission, listSubmissionIds, sendMail, keepForever, randomToken, SITE } from './_lib/common.js';
+import { extractSource, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
+import { processSubmission } from './bekrafta.js';
+import { listArticles, fmtSv, articleUrl } from './_lib/publicering.js';
+import { runWatch } from './bevaka.js';
+
+export const config = { maxDuration: 300 };
 
 const authed = (request) => {
   const token = process.env.ADMIN_TOKEN;
@@ -31,6 +38,12 @@ export async function GET(request) {
     return s ? json(200, publicView(s)) : json(404, { error: 'not found' });
   }
 
+  if (action === 'ko') {
+    const now = Date.now();
+    const items = (await listArticles()).map((a) => ({ id: a.id.slice(0, 8), publishAt: a.publishAt, when: fmtSv(a.publishAt), live: new Date(a.publishAt).getTime() <= now, deployed: !!a.deployedAt, title: a.title, url: articleUrl(SITE, a) }));
+    return json(200, { items });
+  }
+
   if (action === 'file') {
     const p = url.searchParams.get('path') ?? '';
     if (!p.startsWith('inskick/')) return json(400, { error: 'bad path' });
@@ -44,6 +57,27 @@ export async function GET(request) {
 export async function POST(request) {
   if (!authed(request)) return json(401, { error: 'unauthorized' });
   const d = await request.json().catch(() => ({}));
+
+  // Redaktionens egna tips: en adress till förstahandskällan. Hämtas och granskas i bakgrunden.
+  if (d.action === 'redaktion') {
+    const url = String(d.url ?? '').trim();
+    if (!/^https:\/\//.test(url)) return json(400, { error: 'url krävs' });
+    const id = crypto.randomUUID();
+    waitUntil(createFromSource(id, url, d).catch((e) => console.error('redaktion', url, e)));
+    return json(202, { id, url });
+  }
+  // Kör AI-granskaren på ett sparat inskick (egen körning så att tiden räcker).
+  if (d.action === 'process') {
+    const s = await loadSubmission(String(d.id ?? ''));
+    if (!s) return json(404, { error: 'not found' });
+    waitUntil(processSubmission(s));
+    return json(202, { ok: true });
+  }
+  if (d.action === 'bevaka') {
+    waitUntil(runWatch({ dagar: Number(d.dagar) || 2, max: Number(d.max) || undefined }).then((r) => console.log('bevakning', JSON.stringify(r))).catch((e) => console.error('bevakning', e)));
+    return json(202, { ok: true });
+  }
+
   const id = await resolveId(d.id);
   const s = id && (await loadSubmission(id));
   if (!s) return json(404, { error: 'not found' });
@@ -54,7 +88,7 @@ export async function POST(request) {
     s.publishedUrl = String(d.url ?? '');
     s.publishedTitle = String(d.title ?? s.ai?.utkast?.title ?? s.headline);
     await saveSubmission(s);
-    if (d.notify !== false) {
+    if (d.notify !== false && s.type !== 'redaktion') {
       await sendMail({
         to: s.email,
         subject: `Publicerat på camperland.se: ${s.publishedTitle}`,
@@ -79,4 +113,22 @@ async function resolveId(raw) {
   if (v.length < 6) return null;
   const hit = (await listSubmissionIds()).find((x) => x.id.startsWith(v));
   return hit?.id ?? null;
+}
+
+async function createFromSource(id, url, d) {
+  const src = await extractSource(url);
+  const sub = {
+    id, type: 'redaktion', sender: 'redaktion', status: 'verified',
+    createdAt: new Date().toISOString(), verifiedAt: new Date().toISOString(),
+    name: 'Redaktionens bevakning', email: '', phone: '',
+    company: d.kalla || src.kalla || new URL(url).hostname, link: url,
+    headline: d.titel || src.titel, publicerad: src.publicerad || d.publicerad || '', language: src.sprak,
+    body: src.text, images: [], token: randomToken(), reviewToken: randomToken(),
+  };
+  await saveSubmission(sub);
+  await keepForever(sub);
+  const seen = await loadSeen();
+  if (!seen.urls.includes(normUrl(url))) { seen.urls.push(normUrl(url)); await saveSeen(seen); }
+  const r = await fetch(`${SITE}/api/admin`, { method: 'POST', headers: { authorization: `Bearer ${process.env.ADMIN_TOKEN}`, 'content-type': 'application/json' }, body: JSON.stringify({ action: 'process', id }) });
+  if (!r.ok) throw new Error(`process ${r.status}`);
 }
