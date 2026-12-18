@@ -43,7 +43,7 @@ async function recentTitles(selfId) {
 
 async function check(sub, ai, others) {
   const fails = hardChecks(sub, ai.utkast, others);
-  if (ai.score < MATRIS_MIN) fails.push({ nr: 12, why: `nyhetsmatrisen gav ${ai.score} av ${ai.scoreMax} poäng, minst ${MATRIS_MIN} krävs` });
+  if (ai.score < MATRIS_MIN) fails.push({ nr: 12, why: `nyhetsstjärnan gav ${ai.score} av ${ai.scoreMax} poäng, minst ${MATRIS_MIN} krävs` });
   else {
     const [review, cross] = await Promise.all([aiReview(sub, ai.utkast), crossCheck(sub, ai.utkast)]);
     fails.push(...review, ...cross.fails);
@@ -86,7 +86,7 @@ function notifyEditor(sub) {
     a.flaggor.embargo_galler && `embargo gäller (${sub.embargo})`,
     a.flaggor.saknade_fakta?.length && `saknas: ${a.flaggor.saknade_fakta.join(', ')}`,
   ].filter(Boolean) : [];
-  const head = sub.status === 'draft' ? `[Klar för godkännande ${a.score}/${a.scoreMax ?? 18}]` : '[Fel i AI]';
+  const head = sub.status === 'draft' ? `[Klar för godkännande ${a.score}/${a.scoreMax ?? 15}]` : '[Fel i AI]';
   const bodyHtml = u ? esc(u.body).replace(/^## (.*)$/gm, '<h3>$1</h3>').replace(/\n\n/g, '</p><p>').replace(/\n- /g, '<br>• ') : '';
   return sendMail({
     to: TO,
@@ -94,7 +94,7 @@ function notifyEditor(sub) {
     subject: `${head} ${u?.title ?? sub.headline}`,
     html: `
 <p style="font-size:13px;color:#666">Inskick <code>${sub.id}</code> · ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'} · ${esc(sub.company || sub.name)}</p>
-${a.error ? `<p><strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}</p>` : `<p><strong>Nyhetsmatris ${a.score} av ${a.scoreMax ?? 18} poäng</strong> (minst ${MATRIS_MIN} krävs). ${esc(a.motivering)}</p>${matrisHtml(a.matris)}`}
+${a.error ? `<p><strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}</p>` : `<p><strong>Nyhetsstjärnan: ${a.score} av ${a.scoreMax ?? 15} poäng</strong> (minst ${MATRIS_MIN} krävs). ${esc(a.motivering)}</p>${matrisHtml(a.matris)}`}
 ${sub.kvalitet?.godkand ? '<p style="color:#1a7f37"><strong>Klarar alla 13 kvalitetsregler.</strong></p>' : ''}
 ${avstamningHtml(sub.avstamning)}
 ${flags.length ? `<p style="color:#a8170f"><strong>Flaggor:</strong> ${esc(flags.join(' · '))}</p>` : ''}

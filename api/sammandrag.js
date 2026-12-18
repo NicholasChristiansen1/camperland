@@ -18,7 +18,7 @@ export async function GET(request) {
     to: TO,
     subject: `[Sammandrag] ${rows.length} inskick klarade inte kvalitetsreglerna`,
     html: `<p>De här inskicken underkändes automatiskt det senaste dygnet och skickades därför inte till dig. Vill du ändå publicera något, säg till Claude: <em>publicera inskick &lt;id&gt;</em>.</p>` +
-      rows.map((s) => `<hr><p><strong>${esc(s.ai?.utkast?.title ?? s.headline)}</strong><br><span style="color:#666;font-size:13px">${s.id.slice(0, 8)} · ${esc(s.company || s.name)} · nyhetsmatris ${s.ai?.score ?? '?'}/${s.ai?.scoreMax ?? 18}</span><br><span style="color:#666;font-size:12px">${esc(matrisRad(s.ai?.matris))}</span></p><ul>${(s.kvalitet?.fel ?? []).map((f) => `<li>${esc(f)}</li>`).join('')}</ul>`).join(''),
+      rows.map((s) => `<hr><p><strong>${esc(s.ai?.utkast?.title ?? s.headline)}</strong><br><span style="color:#666;font-size:13px">${s.id.slice(0, 8)} · ${esc(s.company || s.name)} · nyhetsstjärnan ${s.ai?.score ?? '?'}/${s.ai?.scoreMax ?? 15}</span><br><span style="color:#666;font-size:12px">${esc(matrisRad(s.ai?.matris))}</span></p><ul>${(s.kvalitet?.fel ?? []).map((f) => `<li>${esc(f)}</li>`).join('')}</ul>`).join(''),
   });
   return json(200, { sent: true, count: rows.length });
 }
