@@ -43,7 +43,7 @@ async function recentTitles(selfId) {
 
 async function check(sub, ai, others) {
   const fails = hardChecks(sub, ai.utkast, others);
-  if (ai.score < 3) fails.push({ nr: 14, why: `nyhetsvärde ${ai.score}/5` });
+  if (ai.score < 3) fails.push({ nr: 12, why: `nyhetsvärde ${ai.score}/5` });
   else {
     const [review, cross] = await Promise.all([aiReview(sub, ai.utkast), crossCheck(sub, ai.utkast)]);
     fails.push(...review, ...cross.fails);
@@ -53,7 +53,7 @@ async function check(sub, ai, others) {
 }
 
 // Regler som en omskrivning kan rätta. Bild, avsändare, embargo, dubblett och nyhetsvärde går inte att skriva bort.
-const FIXABLE = new Set([3, 4, 5, 8, 9, 11, 12, 13, 15]);
+const FIXABLE = new Set([3, 6, 7, 9, 10, 11, 13]);
 
 async function processSubmission(sub) {
   try {
@@ -95,7 +95,7 @@ function notifyEditor(sub) {
     html: `
 <p style="font-size:13px;color:#666">Inskick <code>${sub.id}</code> · ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'} · ${esc(sub.company || sub.name)}</p>
 ${a.error ? `<p><strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}</p>` : `<p><strong>Nyhetsvärde ${a.score}/5.</strong> ${esc(a.motivering)}</p>`}
-${sub.kvalitet?.godkand ? '<p style="color:#1a7f37"><strong>Klarar alla 15 kvalitetsregler.</strong></p>' : ''}
+${sub.kvalitet?.godkand ? '<p style="color:#1a7f37"><strong>Klarar alla 13 kvalitetsregler.</strong></p>' : ''}
 ${sub.avstamning ? (sub.avstamning.forst ? '<p><strong>Avstämning:</strong> ingen annan sajt verkar ha skrivit om detta ännu.</p>' : `<p><strong>Avstämd mot:</strong> ${sub.avstamning.kallor.map((k) => `<a href="${esc(k.url)}">${esc(k.titel || k.url)}</a>`).join(' · ')}</p>`) : ''}
 ${flags.length ? `<p style="color:#a8170f"><strong>Flaggor:</strong> ${esc(flags.join(' · '))}</p>` : ''}
 ${u ? `<hr><p style="font-size:12px;text-transform:uppercase;color:#d7261e;font-weight:bold">${esc(u.section)}${u.sub ? ' · ' + esc(u.sub) : ''}</p>

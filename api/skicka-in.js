@@ -25,7 +25,6 @@ export async function POST(request) {
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email)) errs.push('Ogiltig e-post.');
   if (press && FREE_MAIL.includes(f.email.split('@')[1])) errs.push('Företagsadress krävs för pressmeddelanden.');
   if (f.headline.length > 120) errs.push('Rubriken är för lång.');
-  if (press && f.body.length < 800) errs.push('Texten är för kort.');
   for (let i = 0; i < 6; i++) if (d[`term${i}`] !== 'on') { errs.push('Alla villkor måste godkännas.'); break; }
 
   const own = (p, kind) => typeof p === 'string' && p.startsWith(`inskick/${id}/${kind}/`);

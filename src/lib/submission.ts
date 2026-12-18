@@ -2,7 +2,7 @@
 export const categories = ['Produktnytt', 'Tillbehör', 'Ny modell', 'Branschnytt', 'Återkallelse', 'Event', 'Ställplats/camping'] as const;
 export const languagesIn = ['Svenska', 'Engelska', 'Tyska'] as const;
 export const freeMailDomains = ['gmail.com', 'googlemail.com', 'hotmail.com', 'hotmail.se', 'outlook.com', 'outlook.se', 'live.com', 'live.se', 'msn.com', 'yahoo.com', 'yahoo.se', 'icloud.com', 'me.com', 'aol.com', 'gmx.de', 'gmx.net', 'web.de', 'proton.me', 'protonmail.com'];
-export const limits = { headlineMax: 120, bodyMin: 800, imagesMin: 1, imagesMax: 10, imageMinWidth: 1600, imageMaxBytes: 15 * 1024 * 1024 };
+export const limits = { headlineMax: 120, imagesMin: 1, imagesMax: 10, imageMinWidth: 1600, imageMaxBytes: 15 * 1024 * 1024 };
 export const terms = [
   'Jag har rätt att skicka materialet och bilderna, och de får publiceras redaktionellt utan kostnad på camperland.se, i våra sociala kanaler och i framtida språkversioner av sajten.',
   'camperland.se får redigera, korta, översätta och skriva om texten, med hjälp av AI.',
