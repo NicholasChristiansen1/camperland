@@ -35,8 +35,9 @@ async function recentTitles(selfId) {
   const ids = (await listSubmissionIds()).filter((x) => x.id !== selfId && new Date(x.uploadedAt).getTime() >= since).slice(0, 100);
   for (const { id } of ids) {
     const s = await loadSubmission(id).catch(() => null);
-    if (s && s.status !== 'unverified') out.push({ title: s.ai?.utkast?.title ?? s.headline, date: s.createdAt });
-    if (s?.ai?.utkast?.title) out.push({ title: s.headline, date: s.createdAt });
+    // Bara inskick som gått vidare till ägaren räknas. Avslagna och underkända får prövas igen.
+    if (!s || !['draft', 'published'].includes(s.status)) continue;
+    out.push({ title: s.ai?.utkast?.title ?? s.headline, date: s.createdAt }, { title: s.headline, date: s.createdAt });
   }
   return out;
 }
