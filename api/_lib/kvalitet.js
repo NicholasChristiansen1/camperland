@@ -4,7 +4,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { materialOf } from './ai.js';
 
 export const RULES = {
-  1: 'Avsändaren är bekräftad (pressmeddelanden: företag, organisationsnummer och länk)',
+  1: 'Avsändaren är bekräftad (företag: namn och organisationsnummer/företags-ID; pressmeddelanden: länk)',
   2: 'Minst en liggande bild, minst 1600 px bred, med fotograf/rättighetsinnehavare',
   3: 'Rubrik 20–50 tecken med tankstreck eller kolon, inga versalord, högst ett utropstecken',
   4: 'Embargot har passerat',
@@ -43,7 +43,8 @@ export function hardChecks(sub, utkast, others = [], now = new Date()) {
   const fail = [];
   const add = (nr, why) => fail.push({ nr, why });
   if (!sub.verifiedAt) add(1, 'e-posten är inte bekräftad');
-  if (sub.type === 'press' && (!sub.company || !sub.orgnr || !sub.link)) add(1, 'företag, organisationsnummer eller länk saknas');
+  if (sub.sender !== 'private' && (sub.type === 'press' || sub.company) && (!sub.company || !sub.orgnr)) add(1, 'företag eller organisationsnummer/företags-ID saknas');
+  if (sub.type === 'press' && !sub.link) add(1, 'länk till originalet saknas');
   if (!sub.images?.some((i) => i.width > i.height && i.width >= 1600 && i.credit?.trim())) add(2, 'ingen liggande bild på minst 1600 px med angiven fotograf');
   const t = utkast.title ?? '';
   if (t.length < 20 || t.length > 50) add(3, `rubriken är ${t.length} tecken`);

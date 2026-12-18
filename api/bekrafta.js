@@ -103,7 +103,7 @@ ${u ? `<hr><p style="font-size:12px;text-transform:uppercase;color:#d7261e;font-
 <p style="font-size:13px;color:#666">Bildtext: ${esc(u.image_caption)}</p><hr>` : ''}
 <p><strong>Publicera:</strong> säg till Claude: <em>publicera inskick ${sub.id.slice(0, 8)}</em>. Vill du ändra något, skriv vad.</p>
 <h3>Avsändare</h3>
-<p>${esc(sub.name)}${sub.role ? ', ' + esc(sub.role) : ''}${sub.company ? ', ' + esc(sub.company) + ' (' + esc(sub.orgnr) + ')' : ''}<br>${esc(sub.email)} · ${esc(sub.phone)}${sub.link ? `<br><a href="${esc(sub.link)}">${esc(sub.link)}</a>` : ''}</p>
+<p>${esc(sub.name)}${sub.role ? ', ' + esc(sub.role) : ''}${sub.company ? ', ' + esc(sub.company) + ' (' + esc(sub.orgnr) + (sub.country ? ', ' + esc(sub.country) : '') + ')' : ' (privatperson)'}<br>${esc(sub.email)} · ${esc(sub.phone)}${sub.link ? `<br><a href="${esc(sub.link)}">${esc(sub.link)}</a>` : ''}</p>
 <h3>Bilder</h3><ul>${sub.images.map((i) => `<li>${esc(i.name)} – ${i.width}×${i.height} – foto: ${esc(i.credit)}</li>`).join('')}</ul>
 <h3>Originaltext</h3><p style="white-space:pre-wrap;font-size:14px;color:#333">${esc(sub.body)}</p>
 ${sub.facts ? `<p><strong>Fakta:</strong> ${esc(sub.facts)}</p>` : ''}${sub.newsvalue ? `<p><strong>Avsändarens motivering:</strong> ${esc(sub.newsvalue)}</p>` : ''}
