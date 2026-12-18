@@ -12,7 +12,9 @@
 - Kör `npm run build` innan push; bygget får inte ha fel.
 
 ## Inskick via formuläret (AI-flödet)
-Flöde: /skicka-in → bilder till privat Vercel Blob → bekräftelsemejl till avsändaren → `api/bekrafta.js` låter Claude (claude-opus-5-5) betygsätta 1–5 och skriva utkast → mejl till redaktion@ med betyg, utkast och kort-id. Obekräftade inskick raderas efter 7 dagar.
+Flöde: /skicka-in → bilder till privat Vercel Blob → bekräftelsemejl till avsändaren → `api/bekrafta.js` låter Claude (claude-opus-5-5) betygsätta 1–5 och skriva utkast → kvalitetskontroll → mejl till redaktion@ med betyg, utkast och kort-id. Obekräftade inskick raderas efter 7 dagar.
+
+Kvalitetsregler (`api/_lib/kvalitet.js`, ägaren bestämmer reglerna): 15 regler. 1–7 kontrolleras av kod (avsändare, bild ≥1600 px liggande med fotograf, rubrik 30–90 tecken med tankstreck/kolon, ingress ≤200 tecken, 120–600 ord, embargo, dubblett 30 dagar). 8–13 av en separat AI-granskare mot originalet (fakta, citat, relevans, reklamspråk, svenska, rubrik håller). 14 = nyhetsvärde ≥3. 15 = avstämning mot andra sajters bevakning via webbsökning (ok om camperland.se är först). Fallerar en regel som går att skriva om görs ett nytt utkast en gång. Bara utkast som klarar alla regler mejlas till ägaren; underkända (status `auto_rejected`) samlas i ett dagligt sammandrag (`api/sammandrag.js`, Vercel Cron 06:00 UTC, kräver CRON_SECRET).
 
 Hantera inskick med `node scripts/inskick.mjs` (kräver `.admin-token.local` med `ADMIN_TOKEN=…`, gitignorerad; känsliga Vercel-variabler går inte att hämta med `vercel env pull`. Saknas filen: generera ny token, `vercel env add ADMIN_TOKEN production --force --sensitive`, samma för preview, driftsätt om). I molnsandlådan: kör med `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=~/.ccr/ca-bundle.crt`.
 - `list` / `show <id>` – id kan vara de 8 första tecknen.

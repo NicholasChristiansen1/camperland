@@ -16,7 +16,7 @@
       "permanent": true
     },
     {
-      "source": "/((?!api/|skicka-in|integritetspolicy|_astro/|_vercel/|favicon).+)",
+      "source": "/((?!api/|skicka-in|integritetspolicy|artiklar\\.json|_astro/|_vercel/|favicon).+)",
       "destination": "/",
       "permanent": false
     }
@@ -43,6 +43,12 @@
           "value": "noindex"
         }
       ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/sammandrag",
+      "schedule": "0 6 * * *"
     }
   ]
 }

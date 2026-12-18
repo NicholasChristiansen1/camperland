@@ -1,6 +1,7 @@
 // Avsändaren klickar här från bekräftelsemejlet. Inskicket sparas för gott, Claude bedömer det och redaktionen får ett mejl.
 import { waitUntil } from '@vercel/functions';
-import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, sendMail, TO, SITE } from './_lib/common.js';
+import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, listSubmissionIds, sendMail, TO, SITE } from './_lib/common.js';
+import { hardChecks, aiReview, crossCheck, describe } from './_lib/kvalitet.js';
 import { assess } from './_lib/ai.js';
 
 export const config = { maxDuration: 300 };
@@ -23,17 +24,57 @@ export async function GET(request) {
   return html(200, 'Tack, din e-post är bekräftad', `<p>Inskicket <strong>"${esc(sub.headline)}"</strong> har gått vidare till redaktionen. Du får ett mejl med länk om det blir en nyhet.</p><p><a href="/">Till camperland.se</a></p>`);
 }
 
+// Titlar att jämföra mot för dubblettkontrollen: publicerade artiklar och inskick de senaste 30 dagarna.
+async function recentTitles(selfId) {
+  const out = [];
+  try {
+    const r = await fetch(`${SITE}/artiklar.json`);
+    if (r.ok && r.headers.get('content-type')?.includes('json')) out.push(...(await r.json()));
+  } catch (e) { console.error('artiklar.json', e); }
+  const since = Date.now() - 30 * 864e5;
+  const ids = (await listSubmissionIds()).filter((x) => x.id !== selfId && new Date(x.uploadedAt).getTime() >= since).slice(0, 100);
+  for (const { id } of ids) {
+    const s = await loadSubmission(id).catch(() => null);
+    if (s && s.status !== 'unverified') out.push({ title: s.ai?.utkast?.title ?? s.headline, date: s.createdAt });
+    if (s?.ai?.utkast?.title) out.push({ title: s.headline, date: s.createdAt });
+  }
+  return out;
+}
+
+async function check(sub, ai, others) {
+  const fails = hardChecks(sub, ai.utkast, others);
+  if (ai.score < 3) fails.push({ nr: 14, why: `nyhetsvärde ${ai.score}/5` });
+  else {
+    const [review, cross] = await Promise.all([aiReview(sub, ai.utkast), crossCheck(sub, ai.utkast)]);
+    fails.push(...review, ...cross.fails);
+    sub.avstamning = { forst: cross.forst, kallor: cross.kallor };
+  }
+  return fails.sort((a, b) => a.nr - b.nr);
+}
+
+// Regler som en omskrivning kan rätta. Bild, avsändare, embargo, dubblett och nyhetsvärde går inte att skriva bort.
+const FIXABLE = new Set([3, 4, 5, 8, 9, 11, 12, 13, 15]);
+
 async function processSubmission(sub) {
   try {
     sub.ai = await assess(sub);
-    sub.status = sub.ai.score >= 3 ? 'draft' : 'low';
+    const others = await recentTitles(sub.id);
+    let fails = await check(sub, sub.ai, others);
+    if (fails.length && fails.every((f) => FIXABLE.has(f.nr))) {
+      sub.forstaUtkast = { utkast: sub.ai.utkast, fel: describe(fails) };
+      sub.ai = await assess(sub, { utkast: sub.ai.utkast, problems: describe(fails) });
+      fails = await check(sub, sub.ai, others);
+    }
+    sub.kvalitet = { godkand: fails.length === 0, fel: describe(fails), kontrollerad: new Date().toISOString() };
+    sub.status = fails.length === 0 ? 'draft' : 'auto_rejected';
   } catch (e) {
     console.error('AI-bedömning misslyckades', e);
-    sub.ai = { error: String(e.message ?? e) };
+    sub.ai = { ...(sub.ai ?? {}), error: String(e.message ?? e) };
     sub.status = 'ai_error';
   }
   await saveSubmission(sub);
-  await notifyEditor(sub).catch((e) => console.error('Mejl till redaktionen misslyckades', e));
+  // Bara utkast som klarat alla regler (eller tekniska fel) mejlas direkt. Underkända hamnar i dagens sammandrag.
+  if (sub.status !== 'auto_rejected') await notifyEditor(sub).catch((e) => console.error('Mejl till redaktionen misslyckades', e));
 }
 
 function notifyEditor(sub) {
@@ -45,7 +86,7 @@ function notifyEditor(sub) {
     a.flaggor.embargo_galler && `embargo gäller (${sub.embargo})`,
     a.flaggor.saknade_fakta?.length && `saknas: ${a.flaggor.saknade_fakta.join(', ')}`,
   ].filter(Boolean) : [];
-  const head = sub.status === 'draft' ? `[Utkast ${a.score}/5]` : sub.status === 'low' ? `[Lågt ${a.score}/5]` : '[Fel i AI]';
+  const head = sub.status === 'draft' ? `[Klar för godkännande ${a.score}/5]` : '[Fel i AI]';
   const bodyHtml = u ? esc(u.body).replace(/^## (.*)$/gm, '<h3>$1</h3>').replace(/\n\n/g, '</p><p>').replace(/\n- /g, '<br>• ') : '';
   return sendMail({
     to: TO,
@@ -54,6 +95,8 @@ function notifyEditor(sub) {
     html: `
 <p style="font-size:13px;color:#666">Inskick <code>${sub.id}</code> · ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'} · ${esc(sub.company || sub.name)}</p>
 ${a.error ? `<p><strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}</p>` : `<p><strong>Nyhetsvärde ${a.score}/5.</strong> ${esc(a.motivering)}</p>`}
+${sub.kvalitet?.godkand ? '<p style="color:#1a7f37"><strong>Klarar alla 15 kvalitetsregler.</strong></p>' : ''}
+${sub.avstamning ? (sub.avstamning.forst ? '<p><strong>Avstämning:</strong> ingen annan sajt verkar ha skrivit om detta ännu.</p>' : `<p><strong>Avstämd mot:</strong> ${sub.avstamning.kallor.map((k) => `<a href="${esc(k.url)}">${esc(k.titel || k.url)}</a>`).join(' · ')}</p>`) : ''}
 ${flags.length ? `<p style="color:#a8170f"><strong>Flaggor:</strong> ${esc(flags.join(' · '))}</p>` : ''}
 ${u ? `<hr><p style="font-size:12px;text-transform:uppercase;color:#d7261e;font-weight:bold">${esc(u.section)}${u.sub ? ' · ' + esc(u.sub) : ''}</p>
 <h2 style="font-size:26px;margin:4px 0">${esc(u.title)}</h2><p><strong>${esc(u.lead)}</strong></p><p>${bodyHtml}</p>
