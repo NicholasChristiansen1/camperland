@@ -13,7 +13,7 @@ Den som inte orkar vänta till hösten för att se nya husbilar kan åka till St
 
 ## Bygg din egen campervan
 
-Parallellt med CMT pågår "selbstausbau", en mässa för dig som vill bygga om en skåpbil till campervan. Den hålls 22–25 januari.
+Samtidigt pågår "selbstausbau", en mässa för dig som vill bygga om en skåpbil till campervan. Den hålls 21–24 januari i Internationales Congresscenter Stuttgart, enligt [mässans egen sida](https://www.messe-stuttgart.de/selbstausbau/messe/auf-einen-blick/).
 
 ## Första nyheten redan klar
 
@@ -21,6 +21,6 @@ Tyska Ahorn Camp har redan avslöjat att den nya TL 740 Eclipse visas för förs
 
 ## Praktiskt
 
-Mässområdet ligger vid Stuttgarts flygplats och har omkring 6 700 parkeringsplatser. Biljettpriser och öppettider har inte publicerats på mässans sida ännu.
+Mässområdet ligger vid Stuttgarts flygplats och har omkring 6 700 parkeringsplatser. Biljetter och öppettider finns hos Messe Stuttgart.
 
 *Uppgifterna kommer från Messe Stuttgarts webbplats.*
