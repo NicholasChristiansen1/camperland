@@ -3,6 +3,7 @@ import { waitUntil } from '@vercel/functions';
 import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, listSubmissionIds, sendMail, randomToken, TO, SITE } from './_lib/common.js';
 import { hardChecks, aiReview, crossCheck, describe, RULES, BEVAKNING, realDiff } from './_lib/kvalitet.js';
 import { assess, MATRIS, MATRIS_MIN } from './_lib/ai.js';
+import { addSpend } from './_lib/claude.js';
 
 export const config = { maxDuration: 300 };
 
@@ -58,6 +59,7 @@ const FIXABLE = new Set([3, 6, 7, 9, 10, 11, 13]);
 
 export async function processSubmission(sub) {
   sub.reviewToken ??= randomToken();
+  const before = sub.kostnad?.usd ?? 0;
   try {
     sub.ai = await assess(sub);
     const others = await recentTitles(sub.id);
@@ -75,6 +77,7 @@ export async function processSubmission(sub) {
     sub.status = 'ai_error';
   }
   await saveSubmission(sub);
+  await addSpend((sub.kostnad?.usd ?? 0) - before).catch((e) => console.error('kostnad', e));
   // Bara utkast som klarat alla regler (eller tekniska fel) mejlas direkt. Underkända hamnar i dagens sammandrag.
   if (sub.status !== 'auto_rejected') await notifyEditor(sub).catch((e) => console.error('Mejl till redaktionen misslyckades', e));
 }
@@ -187,7 +190,7 @@ ${flags.length ? box(`${h('Att tänka på')}<p style="margin:0;color:${C.warn};f
 ${sub.type === 'redaktion' ? box(`${h('Källa')}<p style="margin:0;font-size:14px">${esc(sub.company)}${sub.publicerad ? ` · publicerad ${esc(sub.publicerad)}` : ''}<br><a href="${esc(sub.link)}" style="color:${C.brand}">${esc(sub.link)}</a></p>`) : ''}${sub.type === 'redaktion' ? '' : box(`${h('Avsändare')}<p style="margin:0;font-size:14px">${esc(sub.name)}${sub.role ? ', ' + esc(sub.role) : ''}${sub.company ? ', ' + esc(sub.company) + ' (' + esc(sub.orgnr) + (sub.country ? ', ' + esc(sub.country) : '') + ')' : ' (privatperson)'}<br>${esc(sub.email)} · ${esc(sub.phone)}${sub.link ? `<br><a href="${esc(sub.link)}" style="color:${C.brand}">${esc(sub.link)}</a>` : ''}</p>
 <p style="margin:10px 0 0;font-size:14px"><strong>Bilder:</strong> ${sub.images?.length ? sub.images.map((i) => `${esc(i.name)} (${i.width}×${i.height}, foto: ${esc(i.credit)})`).join(' · ') : 'inga'}</p>`)}
 ${box(`${h('Originaltext')}<p style="white-space:pre-wrap;font-size:14px;color:#333;margin:0">${esc(sub.body)}</p>${sub.facts ? `<p style="font-size:14px"><strong>Fakta:</strong> ${esc(sub.facts)}</p>` : ''}${sub.newsvalue ? `<p style="font-size:14px"><strong>Avsändarens motivering:</strong> ${esc(sub.newsvalue)}</p>` : ''}`)}
-<p style="font-size:12px;color:#999">${SITE}</p></div>` };
+<p style="font-size:12px;color:#999">${SITE}${sub.kostnad?.usd != null ? ` · AI-kostnad för den här artikeln: ${sub.kostnad.usd.toFixed(3)} USD` : ''}</p></div>` };
 }
 
 function notifyEditor(sub) {

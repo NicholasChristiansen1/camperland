@@ -5,6 +5,7 @@ import { json, esc, safeEqual, loadSubmission, saveSubmission, listSubmissionIds
 import { extractSource, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
 import { processSubmission } from './bekrafta.js';
 import { listArticles, fmtSv, articleUrl, rebuildSite } from './_lib/publicering.js';
+import { addSpend, loadSpend } from './_lib/claude.js';
 import { runWatch } from './bevaka.js';
 
 export const config = { maxDuration: 300 };
@@ -27,7 +28,7 @@ export async function GET(request) {
     const items = [];
     for (const { id } of ids.slice(0, Number(url.searchParams.get('limit') ?? 30))) {
       const s = await loadSubmission(id);
-      if (s) items.push({ id, status: s.status, createdAt: s.createdAt, type: s.type, from: s.company || s.name, headline: s.headline, score: s.ai?.score ?? null, scoreMax: s.ai?.scoreMax ?? (s.ai?.score != null ? 5 : null), title: s.ai?.utkast?.title ?? null });
+      if (s) items.push({ id, status: s.status, createdAt: s.createdAt, type: s.type, from: s.company || s.name, headline: s.headline, score: s.ai?.score ?? null, usd: s.kostnad?.usd ?? null, scoreMax: s.ai?.scoreMax ?? (s.ai?.score != null ? 5 : null), title: s.ai?.utkast?.title ?? null });
     }
     return json(200, { items });
   }
@@ -38,6 +39,7 @@ export async function GET(request) {
     return s ? json(200, publicView(s)) : json(404, { error: 'not found' });
   }
 
+  if (action === 'kostnad') return json(200, await loadSpend());
   if (action === 'ko') {
     const now = Date.now();
     const items = (await listArticles()).map((a) => ({ id: a.id.slice(0, 8), publishAt: a.publishAt, when: fmtSv(a.publishAt), live: new Date(a.publishAt).getTime() <= now, deployed: !!a.deployedAt, title: a.title, url: articleUrl(SITE, a) }));
@@ -121,7 +123,9 @@ async function resolveId(raw) {
 
 async function createFromSource(id, url, d) {
   let src;
-  try { src = await extractSource(url); } catch (e) {
+  const kostnad = {};
+  try { src = await extractSource(url, kostnad); } catch (e) {
+    await addSpend(kostnad.usd);
     // Släpp adressen så att bevakningen kan försöka igen en annan gång.
     const seen = await loadSeen();
     seen.urls = seen.urls.filter((u) => u !== normUrl(url));
@@ -135,9 +139,10 @@ async function createFromSource(id, url, d) {
     name: 'Redaktionens bevakning', email: '', phone: '',
     company: d.kalla || src.kalla || new URL(url).hostname, link: url,
     headline: d.titel || src.titel, publicerad: src.publicerad || d.publicerad || '', language: src.sprak,
-    body: src.text, images: [], token: randomToken(), reviewToken: randomToken(),
+    body: src.text, images: [], token: randomToken(), reviewToken: randomToken(), kostnad,
   };
   await saveSubmission(sub);
+  await addSpend(kostnad.usd);
   await keepForever(sub);
   const seen = await loadSeen();
   if (!seen.urls.includes(normUrl(url))) { seen.urls.push(normUrl(url)); await saveSeen(seen); }
