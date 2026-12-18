@@ -4,7 +4,7 @@ import { waitUntil } from '@vercel/functions';
 import { json, esc, safeEqual, loadSubmission, saveSubmission, listSubmissionIds, sendMail, keepForever, randomToken, SITE } from './_lib/common.js';
 import { extractSource, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
 import { processSubmission } from './bekrafta.js';
-import { listArticles, fmtSv, articleUrl } from './_lib/publicering.js';
+import { listArticles, fmtSv, articleUrl, rebuildSite } from './_lib/publicering.js';
 import { runWatch } from './bevaka.js';
 
 export const config = { maxDuration: 300 };
@@ -72,6 +72,10 @@ export async function POST(request) {
     if (!s) return json(404, { error: 'not found' });
     waitUntil(processSubmission(s));
     return json(202, { ok: true });
+  }
+  // Testar att sajten kan byggas om (kräver VERCEL_TOKEN).
+  if (d.action === 'rebuild') {
+    try { return json(200, { ok: true, deployment: await rebuildSite() }); } catch (e) { return json(500, { error: e.message }); }
   }
   if (d.action === 'bevaka') {
     waitUntil(runWatch({ dagar: Number(d.dagar) || 2, max: Number(d.max) || undefined }).then((r) => console.log('bevakning', JSON.stringify(r))).catch((e) => console.error('bevakning', e)));
