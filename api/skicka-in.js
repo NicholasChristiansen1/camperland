@@ -1,7 +1,7 @@
 // Tar emot inskick från camperland.se/skicka-in, sparar dem och mejlar en bekräftelselänk till avsändaren.
 import { json, esc, randomToken, saveSubmission, sendMail, SITE, ID_RE, FREE_MAIL, UNVERIFIED_TTL_DAYS } from './_lib/common.js';
 
-const TEXT_FIELDS = ['type', 'company', 'orgnr', 'name', 'role', 'email', 'phone', 'category', 'language', 'headline', 'body', 'newsvalue', 'facts', 'link', 'embargo'];
+const TEXT_FIELDS = ['type', 'sender', 'company', 'country', 'orgnr', 'name', 'role', 'email', 'phone', 'category', 'language', 'headline', 'body', 'newsvalue', 'facts', 'link', 'embargo'];
 const str = (v, max = 20000) => String(v ?? '').trim().slice(0, max);
 
 export async function POST(request) {
@@ -14,16 +14,20 @@ export async function POST(request) {
   const press = d.type === 'press';
   const f = Object.fromEntries(TEXT_FIELDS.map((k) => [k, str(d[k])]));
   f.type = press ? 'press' : 'tip';
+  const company = d.sender !== 'private';
+  f.sender = company ? 'company' : 'private';
+  if (!company) for (const k of ['company', 'country', 'orgnr', 'role']) f[k] = '';
 
-  const required = press
-    ? ['company', 'orgnr', 'name', 'role', 'email', 'phone', 'category', 'language', 'headline', 'body', 'newsvalue', 'facts', 'link']
-    : ['name', 'email', 'phone', 'headline', 'body'];
+  const required = ['name', 'email', 'phone', 'headline', 'body',
+    ...(company ? ['company', 'country', 'orgnr', 'role'] : []),
+    ...(press ? ['category', 'language', 'newsvalue', 'facts', 'link'] : [])];
   const errs = [];
   const missing = required.filter((k) => !f[k]);
   if (missing.length) errs.push(`Saknas: ${missing.join(', ')}.`);
   f.email = f.email.toLowerCase();
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email)) errs.push('Ogiltig e-post.');
-  if (press && FREE_MAIL.includes(f.email.split('@')[1])) errs.push('Företagsadress krävs för pressmeddelanden.');
+  if (company && FREE_MAIL.includes(f.email.split('@')[1])) errs.push('Som företag behöver du skicka från företagets e-postadress.');
+  if (company && f.country === 'Sverige' && f.orgnr && !/^\d{6}-?\d{4}$/.test(f.orgnr)) errs.push('Svenskt organisationsnummer ska skrivas som 556677-8899.');
   if (f.headline.length > 120) errs.push('Rubriken är för lång.');
   for (let i = 0; i < 6; i++) if (d[`term${i}`] !== 'on') { errs.push('Alla villkor måste godkännas.'); break; }
 
@@ -37,7 +41,7 @@ export async function POST(request) {
   if (images.length && !images.some((im) => im.width > im.height)) errs.push('Minst en bild måste vara liggande.');
   const logo = own(d.logo?.pathname, 'logo') ? { pathname: d.logo.pathname, name: str(d.logo.name, 200) } : null;
   const attachment = own(d.attachment?.pathname, 'bilaga') ? { pathname: d.attachment.pathname, name: str(d.attachment.name, 200) } : null;
-  if (press && !logo) errs.push('Logotyp saknas.');
+  if (press && company && !logo) errs.push('Logotyp saknas.');
   if (errs.length) return json(422, { message: errs.join(' ') });
 
   const sub = {

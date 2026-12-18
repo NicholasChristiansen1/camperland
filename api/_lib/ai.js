@@ -55,7 +55,7 @@ const SCHEMA = {
 
 export const materialOf = (sub) => [
     `Typ: ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'}`,
-    sub.company && `Företag: ${sub.company}`,
+    sub.company ? `Avsändare: företaget ${sub.company}${sub.country ? ` (${sub.country})` : ''}` : `Avsändare: privatperson`,
     sub.embargo && `Embargo: ${sub.embargo}`,
     `Rubrik från avsändaren: ${sub.headline}`,
     sub.newsvalue && `Avsändarens motivering av nyhetsvärdet: ${sub.newsvalue}`,
@@ -69,7 +69,7 @@ export async function assess(sub, feedback = null) {
   const now = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Stockholm' });
   const material = [
     `Typ: ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'}`,
-    sub.company && `Företag: ${sub.company}`,
+    sub.company ? `Avsändare: företaget ${sub.company}${sub.country ? ` (${sub.country})` : ''}` : `Avsändare: privatperson`,
     sub.category && `Kategori enligt avsändaren: ${sub.category}`,
     sub.language && `Språk: ${sub.language}`,
     sub.embargo && `Embargo: ${sub.embargo}`,

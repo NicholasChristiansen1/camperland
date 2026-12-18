@@ -57,7 +57,7 @@ if (cmd === 'list') {
     image && `image: ${q(image.src)}`,
     image && `imageAlt: ${q(u.image_caption)}`,
     image && `imageCredit: ${q(image.credit)}`,
-    `source: ${q(s.type === 'press' ? `Pressmeddelande från ${s.company}` : 'Läsartips')}`,
+    `source: ${q(s.type === 'press' ? `Pressmeddelande från ${s.company || s.name}` : 'Läsartips')}`,
     s.type === 'press' && s.link && `sourceUrl: ${q(s.link)}`,
     `translationKey: ${q(u.slug)}`,
     `inskick: ${q(s.id)}`,

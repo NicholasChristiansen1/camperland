@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { categories, languagesIn, limits, terms } from '../lib/submission';
+import { categories, languagesIn, limits, terms, countries, companyIdHint } from '../lib/submission';
 import { site } from '../site.config';
 ---
 <Base lang="sv" title="Skicka in pressmeddelande eller tips" description="Skicka pressmeddelanden och nyhetstips till camperland.se. Kompletta inskick med text och pressbilder publiceras snabbast.">
@@ -16,19 +16,28 @@ import { site } from '../site.config';
 
     <form id="submit-form" novalidate>
       <div class="type-switch" role="radiogroup" aria-label="Typ av inskick">
-        <label><input type="radio" name="type" value="press" checked /> Pressmeddelande <span class="hint">(företag)</span></label>
-        <label><input type="radio" name="type" value="tip" /> Läsartips <span class="hint">(privatperson)</span></label>
+        <label><input type="radio" name="type" value="press" checked /> Pressmeddelande</label>
+        <label><input type="radio" name="type" value="tip" /> Läsartips</label>
+      </div>
+      <div class="type-switch sender-switch" role="radiogroup" aria-label="Avsändare">
+        <span class="hint">Jag skickar som</span>
+        <label><input type="radio" name="sender" value="company" checked /> Företag</label>
+        <label><input type="radio" name="sender" value="private" /> Privatperson</label>
       </div>
 
       <fieldset>
         <legend>Avsändare</legend>
-        <div class="row2 press-only">
-          <div><label for="company">Företag</label><input id="company" name="company" type="text" required data-press /></div>
-          <div><label for="orgnr">Organisationsnummer</label><input id="orgnr" name="orgnr" type="text" placeholder="556677-8899" required data-press pattern="^\d{6}-?\d{4}$" /></div>
+        <div class="company-only">
+          <label for="company">Företag</label><input id="company" name="company" type="text" required data-company autocomplete="organization" />
+          <div class="row2">
+            <div><label for="country">Land där företaget är registrerat</label>
+              <select id="country" name="country" required data-company>{countries.map((c) => <option>{c}</option>)}</select></div>
+            <div><label for="orgnr">Organisationsnummer eller företags-ID</label><input id="orgnr" name="orgnr" type="text" required data-company placeholder={companyIdHint['Sverige']} /></div>
+          </div>
         </div>
         <div class="row2">
           <div><label for="name">För- och efternamn</label><input id="name" name="name" type="text" required autocomplete="name" /></div>
-          <div class="press-only"><label for="role">Roll</label><input id="role" name="role" type="text" required data-press placeholder="t.ex. Marknadschef" /></div>
+          <div class="company-only"><label for="role">Roll</label><input id="role" name="role" type="text" required data-company placeholder="t.ex. Marknadschef" /></div>
         </div>
         <div class="row2">
           <div><label for="email">E-post <span class="hint">(verifieras)</span></label><input id="email" name="email" type="email" required autocomplete="email" /></div>
@@ -72,8 +81,8 @@ import { site } from '../site.config';
         <input id="images" name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple required />
         <div id="image-list" class="thumbs"></div>
         <div class="press-only">
-          <label for="logo">Logotyp <span class="hint">(SVG eller PNG i hög upplösning)</span></label>
-          <input id="logo" name="logo" type="file" accept="image/svg+xml,image/png" required data-press />
+          <label for="logo" class="company-only">Logotyp <span class="hint">(SVG eller PNG i hög upplösning)</span></label>
+          <div class="company-only"><input id="logo" name="logo" type="file" accept="image/svg+xml,image/png" required data-press data-company /></div>
           <label for="attachment">Bilaga <span class="hint">(frivillig: originalet som Word eller PDF)</span></label>
           <input id="attachment" name="attachment" type="file" accept=".pdf,.doc,.docx,application/pdf" />
         </div>
@@ -81,8 +90,20 @@ import { site } from '../site.config';
 
       <fieldset>
         <legend>Villkor</legend>
+        <div class="privacy-box">
+          <strong>Så behandlar vi dina uppgifter</strong>
+          <ul>
+            <li><strong>Vad vi sparar:</strong> namn, e-post, telefon, roll och företagsuppgifter, samt texten, bilderna och filerna du skickar.</li>
+            <li><strong>Varför:</strong> för att kunna granska inskicket, skriva en nyhet och kontakta dig om den. Uppgifterna används inte för marknadsföring och säljs aldrig.</li>
+            <li><strong>Hur länge:</strong> obekräftade inskick raderas automatiskt efter 7 dagar. Kontaktuppgifter sparas i högst 24 månader.</li>
+            <li><strong>Vem som hanterar dem:</strong> inskicken lagras hos Vercel, mejl skickas via Resend och texten bearbetas av en AI-tjänst från Anthropic för att ta fram ett utkast. En människa på redaktionen godkänner alltid innan något publiceras.</li>
+            <li><strong>Vad som publiceras:</strong> bara nyheten, bilderna med fotografens namn och, för pressmeddelanden, företagets namn. Ditt telefonnummer och din e-post publiceras aldrig.</li>
+            <li><strong>Dina rättigheter:</strong> du kan när som helst begära utdrag, rättelse eller radering via <a href={`mailto:${site.emails.redaktion}`}>{site.emails.redaktion}</a>.</li>
+          </ul>
+          <a href="/integritetspolicy" target="_blank">Läs hela integritetspolicyn</a>
+        </div>
         {terms.map((text, i) => (
-          <label class="check"><input type="checkbox" name={`term${i}`} required /> <span>{i === 5 ? <>Jag har läst <a href="/integritetspolicy" target="_blank">integritetspolicyn</a> och godkänner att kontaktuppgifterna sparas för redaktionell kontakt.</> : text}</span></label>
+          <label class="check"><input type="checkbox" name={`term${i}`} required /> <span>{i === 5 ? <>Jag har läst sammanfattningen ovan och <a href="/integritetspolicy" target="_blank">integritetspolicyn</a> och godkänner att mina uppgifter behandlas så som beskrivs där.</> : text}</span></label>
         ))}
       </fieldset>
 
@@ -98,7 +119,7 @@ import { site } from '../site.config';
 
 <script>
   import { upload } from '@vercel/blob/client';
-  import { freeMailDomains, limits } from '../lib/submission';
+  import { freeMailDomains, limits, companyIdHint, swedishOrgnr } from '../lib/submission';
   const form = document.getElementById('submit-form') as HTMLFormElement;
   const errorsEl = document.getElementById('errors')!;
   const statusEl = document.getElementById('status')!;
@@ -110,15 +131,24 @@ import { site } from '../site.config';
   let images: Img[] = [];
 
   const isPress = () => (form.elements.namedItem('type') as RadioNodeList).value === 'press';
+  const isCompany = () => (form.elements.namedItem('sender') as RadioNodeList).value === 'company';
+  const country = document.getElementById('country') as HTMLSelectElement;
+  const orgnr = document.getElementById('orgnr') as HTMLInputElement;
 
   function applyType() {
     const press = isPress();
+    const company = isCompany();
     document.querySelectorAll<HTMLElement>('.press-only').forEach((el) => (el.hidden = !press));
     document.querySelectorAll<HTMLElement>('.tip-only').forEach((el) => (el.hidden = press));
-    document.querySelectorAll<HTMLInputElement>('[data-press]').forEach((el) => (el.required = press));
+    document.querySelectorAll<HTMLElement>('.company-only').forEach((el) => (el.hidden = !company));
+    document.querySelectorAll<HTMLInputElement>('[data-press], [data-company]').forEach((el) => {
+      el.required = (!el.hasAttribute('data-press') || press) && (!el.hasAttribute('data-company') || company);
+    });
+    orgnr.placeholder = companyIdHint[country.value] ?? '';
     updateCount();
   }
-  form.querySelectorAll('input[name=type]').forEach((r) => r.addEventListener('change', applyType));
+  form.querySelectorAll('input[name=type], input[name=sender]').forEach((r) => r.addEventListener('change', applyType));
+  country.addEventListener('change', applyType);
 
   function updateCount() {
     const n = body.value.trim().length;
@@ -163,7 +193,8 @@ import { site } from '../site.config';
       }
     });
     const email = String(fd.get('email') ?? '').toLowerCase();
-    if (isPress() && freeMailDomains.includes(email.split('@')[1] ?? '')) errs.push('Pressmeddelanden måste skickas från en företagsadress, inte Gmail, Hotmail eller liknande.');
+    if (isCompany() && freeMailDomains.includes(email.split('@')[1] ?? '')) errs.push('Som företag behöver du skicka från företagets e-postadress, inte Gmail, Hotmail eller liknande.');
+    if (isCompany() && country.value === 'Sverige' && orgnr.value.trim() && !swedishOrgnr.test(orgnr.value.trim())) errs.push('Svenskt organisationsnummer ska skrivas som 556677-8899.');
     if (images.length < limits.imagesMin) errs.push('Ladda upp minst en bild.');
     if (images.length > limits.imagesMax) errs.push(`Högst ${limits.imagesMax} bilder.`);
     images.forEach((im) => {
@@ -198,7 +229,7 @@ import { site } from '../site.config';
         return { pathname: r.pathname, name: im.file.name, size: im.file.size, width: im.width, height: im.height, credit: fd.get(`credit${i}`) };
       }));
       const logo = (document.getElementById('logo') as HTMLInputElement).files?.[0];
-      if (logo && isPress()) payload.logo = { pathname: (await send('logo', logo)).pathname, name: logo.name };
+      if (logo && isPress() && isCompany()) payload.logo = { pathname: (await send('logo', logo)).pathname, name: logo.name };
       const att = (document.getElementById('attachment') as HTMLInputElement).files?.[0];
       if (att && isPress()) payload.attachment = { pathname: (await send('bilaga', att)).pathname, name: att.name };
       statusEl.textContent = 'Skickar…';
