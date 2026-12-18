@@ -1,5 +1,5 @@
 ---
-title: "Nytt från Ahorn Camp – 7,5 meter med queensbett för 65 900 euro"
+title: "Ahorn Camp TL 740 – 7,5 meter för 65 900 euro"
 lead: "Ahorn Camp TL 740 Eclipse blir den första nyheten på CMT i januari. Badrummet går att göra till ett stort rum."
 date: "2026-12-18T09:45:00+01:00"
 section: "nyheter"

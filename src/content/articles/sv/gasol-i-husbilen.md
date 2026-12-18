@@ -1,5 +1,5 @@
 ---
-title: "Gasolen i husbilen – fem saker du ska ha koll på"
+title: "Gasol i husbilen – fem saker att ha koll på"
 lead: "Gasol driver värme, spis och ofta kylskåpet. Den är säker när systemet sköts rätt. Så här håller du koll."
 date: "2026-12-07T08:00:00+01:00"
 section: "teknik"

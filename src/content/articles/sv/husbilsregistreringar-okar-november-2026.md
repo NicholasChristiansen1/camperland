@@ -1,5 +1,5 @@
 ---
-title: "Husbilsboomen håller i sig – 19,8 procent fler nya husbilar i november"
+title: "Husbilsboomen fortsätter – plus 19,8 % i november"
 lead: "224 nya husbilar registrerades i Sverige i november. Hittills i år är ökningen över 40 procent, medan husvagnarna fortsätter att tappa."
 date: "2026-12-18T11:45:00+01:00"
 section: "statistik"

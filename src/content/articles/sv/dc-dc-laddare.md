@@ -1,5 +1,5 @@
 ---
-title: "Batteriet laddas inte under körning? Det kan vara därför du behöver en DC/DC-laddare"
+title: "Batteriet laddas inte – lösningen: DC/DC-laddare"
 lead: "Nyare bilar har smarta generatorer som inte alltid laddar boddelens batteri ordentligt. Så vet du om du behöver en DC/DC-laddare."
 date: "2026-12-09T08:00:00+01:00"
 section: "teknik"

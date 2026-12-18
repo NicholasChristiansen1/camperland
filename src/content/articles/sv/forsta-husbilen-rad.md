@@ -1,5 +1,5 @@
 ---
-title: "Ska du köpa din första husbil? Gör inte de här misstagen"
+title: "Första husbilen – undvik de här misstagen"
 lead: "Den första husbilen blir sällan den sista. Med rätt frågor redan i butiken ökar chansen att den passar i fler än en säsong."
 date: "2026-12-14T08:00:00+01:00"
 section: "kopguider"

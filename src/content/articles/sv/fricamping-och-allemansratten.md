@@ -1,5 +1,5 @@
 ---
-title: "Allemansrätten gäller inte husbilen – här får du faktiskt stå"
+title: "Allemansrätten gäller inte – här får husbilen stå"
 lead: "Många tror att allemansrätten ger rätt att ställa husbilen i naturen. Den gör det inte. Så här ser reglerna ut."
 date: "2026-12-13T08:00:00+01:00"
 section: "lagar"
