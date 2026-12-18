@@ -72,9 +72,12 @@ const SCHEMA = {
   },
 };
 
+const typLine = (sub) => `Typ: ${sub.type === 'redaktion' ? 'Källmaterial som redaktionens bevakning hämtat från förstahandskällan (pressmeddelande, myndighet, arrangör eller tillverkare)' : sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'}`;
+const senderLine = (sub) => sub.type === 'redaktion' ? `Källa: ${sub.company}` : sub.company ? `Avsändare: företaget ${sub.company}${sub.country ? ` (${sub.country})` : ''}` : `Avsändare: privatperson`;
+
 export const materialOf = (sub) => [
-    `Typ: ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'}`,
-    sub.company ? `Avsändare: företaget ${sub.company}${sub.country ? ` (${sub.country})` : ''}` : `Avsändare: privatperson`,
+    typLine(sub),
+    senderLine(sub),
     sub.embargo && `Embargo: ${sub.embargo}`,
     `Rubrik från avsändaren: ${sub.headline}`,
     sub.newsvalue && `Avsändarens motivering av nyhetsvärdet: ${sub.newsvalue}`,
@@ -87,8 +90,8 @@ export async function assess(sub, feedback = null) {
   const client = new Anthropic(); // läser ANTHROPIC_API_KEY
   const now = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/Stockholm' });
   const material = [
-    `Typ: ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'}`,
-    sub.company ? `Avsändare: företaget ${sub.company}${sub.country ? ` (${sub.country})` : ''}` : `Avsändare: privatperson`,
+    typLine(sub),
+    senderLine(sub),
     sub.category && `Kategori enligt avsändaren: ${sub.category}`,
     sub.language && `Språk: ${sub.language}`,
     sub.embargo && `Embargo: ${sub.embargo}`,
@@ -96,7 +99,7 @@ export async function assess(sub, feedback = null) {
     sub.newsvalue && `Avsändarens motivering av nyhetsvärdet: ${sub.newsvalue}`,
     sub.facts && `Fakta: ${sub.facts}`,
     sub.link && `Länk: ${sub.link}`,
-    `Bilder: ${sub.images.map((i) => `${i.name} (${i.width}×${i.height}, foto: ${i.credit})`).join('; ')}`,
+    `Bilder: ${(sub.images ?? []).map((i) => `${i.name} (${i.width}×${i.height}, foto: ${i.credit})`).join('; ')}`,
     '',
     'Text:',
     sub.body,

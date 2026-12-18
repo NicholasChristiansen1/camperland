@@ -1,11 +1,44 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { glob, type Loader } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { sectionKeys } from './i18n/config';
 
 // En artikel = en markdown-fil i src/content/articles/<språk>/<slug>.md
+// eller en godkänd AI-artikel i Vercel Blob (artiklar/<id>.json, se api/_lib/publicering.js).
+// Blob-artiklar tas bara med när deras publiceringstid har passerat.
+const files = glob({ pattern: '**/*.md', base: './src/content/articles' });
+const loader: Loader = {
+  name: 'artiklar',
+  load: async (ctx) => {
+    await files.load(ctx);
+    if (!process.env.BLOB_READ_WRITE_TOKEN) return;
+    const { list, get } = await import('@vercel/blob');
+    const now = new Date();
+    let cursor: string | undefined, n = 0;
+    do {
+      const page = await list({ prefix: 'artiklar/', cursor, limit: 1000 });
+      for (const b of page.blobs) {
+        const r = await get(b.pathname, { access: 'private', useCache: false }).catch(() => null);
+        if (!r || r.statusCode !== 200) continue;
+        const a = JSON.parse(await new Response(r.stream).text());
+        if (!a.publishAt || new Date(a.publishAt) > now) continue;
+        const id = `sv/${a.slug}`;
+        if (ctx.store.has(id)) continue; // en markdown-fil med samma adress vinner
+        const data = await ctx.parseData({ id, data: {
+          title: a.title, lead: a.lead, date: a.publishAt, updated: a.updatedAt, section: a.section, sub: a.sub || undefined,
+          image: a.image, imageAlt: a.imageAlt, imageCredit: a.imageCredit, source: a.source, sourceUrl: a.sourceUrl,
+          translationKey: a.slug, inskick: a.id,
+        } });
+        ctx.store.set({ id, data, body: a.body, rendered: await ctx.renderMarkdown(a.body), digest: ctx.generateDigest(a) });
+        n++;
+      }
+      cursor = page.hasMore ? page.cursor : undefined;
+    } while (cursor);
+    ctx.logger.info(`${n} schemalagda artiklar från Blob`);
+  },
+};
 const articles = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
+  loader,
   schema: z.object({
     title: z.string().max(140),
     lead: z.string(),

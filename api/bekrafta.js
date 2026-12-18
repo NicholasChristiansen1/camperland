@@ -1,6 +1,6 @@
 // Avsändaren klickar här från bekräftelsemejlet. Inskicket sparas för gott, Claude bedömer det och redaktionen får ett mejl.
 import { waitUntil } from '@vercel/functions';
-import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, listSubmissionIds, sendMail, TO, SITE } from './_lib/common.js';
+import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, listSubmissionIds, sendMail, randomToken, TO, SITE } from './_lib/common.js';
 import { hardChecks, aiReview, crossCheck, describe, RULES, BEVAKNING, realDiff } from './_lib/kvalitet.js';
 import { assess, MATRIS, MATRIS_MIN } from './_lib/ai.js';
 
@@ -56,7 +56,8 @@ async function check(sub, ai, others) {
 // Regler som en omskrivning kan rätta. Bild, avsändare, embargo, dubblett och nyhetsvärde går inte att skriva bort.
 const FIXABLE = new Set([3, 6, 7, 9, 10, 11, 13]);
 
-async function processSubmission(sub) {
+export async function processSubmission(sub) {
+  sub.reviewToken ??= randomToken();
   try {
     sub.ai = await assess(sub);
     const others = await recentTitles(sub.id);
@@ -173,22 +174,22 @@ export function renderEditorMail(sub) {
   const bodyHtml = u ? mdToHtml(u.body) : '';
   return { subject: `${head} ${u?.title ?? sub.headline}`, html: `<div style="font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;max-width:680px;margin:0 auto;color:#111">
 <p style="font-size:22px;font-weight:900;margin:0 0 4px">camper<span style="color:${C.brand}">land</span></p>
-<p style="font-size:13px;color:${C.muted};margin:0 0 16px">Inskick <code>${sub.id.slice(0, 8)}</code> · ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'} · ${esc(sub.company || sub.name)}${sub.company ? '' : ' (privatperson)'}</p>
+<p style="font-size:13px;color:${C.muted};margin:0 0 16px">Inskick <code>${sub.id.slice(0, 8)}</code> · ${sub.type === 'redaktion' ? 'Redaktionens bevakning' : sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'} · ${esc(sub.company || sub.name)}${sub.company ? '' : ' (privatperson)'}</p>
 ${a.error ? box(`<strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}`) : ''}
 ${u ? box(`${h('Utkast')}<p style="font-size:12px;text-transform:uppercase;color:${C.brand};font-weight:bold;margin:0">${esc(u.section)}${u.sub ? ' · ' + esc(u.sub) : ''}</p>
 <h1 style="font-size:28px;line-height:1.15;margin:4px 0 10px">${esc(u.title)}</h1><p style="font-size:17px;font-weight:bold;margin:0 0 12px">${esc(u.lead)}</p><p style="font-size:16px;line-height:1.55;margin:0 0 12px">${bodyHtml}</p>
 <p style="font-size:13px;color:${C.muted};margin:8px 0 0">Bildtext: ${esc(u.image_caption)}</p>`, 'border-width:2px;border-color:#111') : ''}
-<div style="background:#111;color:#fff;border-radius:8px;padding:14px 18px;margin:0 0 16px;font-size:15px"><strong>Publicera:</strong> säg till Claude: <em style="color:${C.gold}">publicera inskick ${sub.id.slice(0, 8)}</em>. Vill du ändra något, skriv vad.</div>
+${u && sub.reviewToken ? `<div style="text-align:center;margin:0 0 10px"><a href="${SITE}/api/granska?id=${sub.id}&t=${encodeURIComponent(sub.reviewToken)}" style="display:inline-block;background:#1a9f4a;color:#fff;font-size:18px;font-weight:bold;text-decoration:none;border-radius:8px;padding:16px 34px">Granska och godkänn</a></div><p style="text-align:center;font-size:13px;color:${C.muted};margin:0 0 16px">Du kan ändra texten innan du godkänner. Artikeln läggs på nästa lediga publiceringstid.</p>` : ''}
 ${a.error ? '' : totalHtml(a) + matrisHtml(a.matris, scoreColor(a.score))}
 ${avstamningHtml(sub.avstamning)}
 ${reglerHtml(sub)}
 ${flags.length ? box(`${h('Att tänka på')}<p style="margin:0;color:${C.warn};font-size:14px">${esc(flags.join(' · '))}</p>`) : ''}
-${box(`${h('Avsändare')}<p style="margin:0;font-size:14px">${esc(sub.name)}${sub.role ? ', ' + esc(sub.role) : ''}${sub.company ? ', ' + esc(sub.company) + ' (' + esc(sub.orgnr) + (sub.country ? ', ' + esc(sub.country) : '') + ')' : ' (privatperson)'}<br>${esc(sub.email)} · ${esc(sub.phone)}${sub.link ? `<br><a href="${esc(sub.link)}" style="color:${C.brand}">${esc(sub.link)}</a>` : ''}</p>
-<p style="margin:10px 0 0;font-size:14px"><strong>Bilder:</strong> ${sub.images.map((i) => `${esc(i.name)} (${i.width}×${i.height}, foto: ${esc(i.credit)})`).join(' · ')}</p>`)}
+${sub.type === 'redaktion' ? box(`${h('Källa')}<p style="margin:0;font-size:14px">${esc(sub.company)}${sub.publicerad ? ` · publicerad ${esc(sub.publicerad)}` : ''}<br><a href="${esc(sub.link)}" style="color:${C.brand}">${esc(sub.link)}</a></p>`) : ''}${sub.type === 'redaktion' ? '' : box(`${h('Avsändare')}<p style="margin:0;font-size:14px">${esc(sub.name)}${sub.role ? ', ' + esc(sub.role) : ''}${sub.company ? ', ' + esc(sub.company) + ' (' + esc(sub.orgnr) + (sub.country ? ', ' + esc(sub.country) : '') + ')' : ' (privatperson)'}<br>${esc(sub.email)} · ${esc(sub.phone)}${sub.link ? `<br><a href="${esc(sub.link)}" style="color:${C.brand}">${esc(sub.link)}</a>` : ''}</p>
+<p style="margin:10px 0 0;font-size:14px"><strong>Bilder:</strong> ${sub.images?.length ? sub.images.map((i) => `${esc(i.name)} (${i.width}×${i.height}, foto: ${esc(i.credit)})`).join(' · ') : 'inga'}</p>`)}
 ${box(`${h('Originaltext')}<p style="white-space:pre-wrap;font-size:14px;color:#333;margin:0">${esc(sub.body)}</p>${sub.facts ? `<p style="font-size:14px"><strong>Fakta:</strong> ${esc(sub.facts)}</p>` : ''}${sub.newsvalue ? `<p style="font-size:14px"><strong>Avsändarens motivering:</strong> ${esc(sub.newsvalue)}</p>` : ''}`)}
 <p style="font-size:12px;color:#999">${SITE}</p></div>` };
 }
 
 function notifyEditor(sub) {
-  return sendMail({ to: TO, replyTo: sub.email, ...renderEditorMail(sub) });
+  return sendMail({ to: TO, ...(sub.type === 'redaktion' ? {} : { replyTo: sub.email }), ...renderEditorMail(sub) });
 }

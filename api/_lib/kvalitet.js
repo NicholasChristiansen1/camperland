@@ -43,9 +43,11 @@ export function hardChecks(sub, utkast, others = [], now = new Date()) {
   const fail = [];
   const add = (nr, why) => fail.push({ nr, why });
   if (!sub.verifiedAt) add(1, 'e-posten är inte bekräftad');
-  if (sub.sender !== 'private' && (sub.type === 'press' || sub.company) && (!sub.company || !sub.orgnr)) add(1, 'företag eller organisationsnummer/företags-ID saknas');
-  if (sub.type === 'press' && !sub.link) add(1, 'länk till originalet saknas');
-  if (!sub.images?.some((i) => i.width > i.height && i.width >= 1600 && i.credit?.trim())) add(2, 'ingen liggande bild på minst 1600 px med angiven fotograf');
+  if (sub.type !== 'redaktion' && sub.sender !== 'private' && (sub.type === 'press' || sub.company) && (!sub.company || !sub.orgnr)) add(1, 'företag eller organisationsnummer/företags-ID saknas');
+  if ((sub.type === 'press' || sub.type === 'redaktion') && !sub.link) add(1, 'länk till originalet saknas');
+  // Redaktionens bevakning hämtar text, inte bilder. Där krävs bild bara om REDAKTION_KRAVER_BILD=1.
+  const needImage = sub.type !== 'redaktion' || process.env.REDAKTION_KRAVER_BILD === '1';
+  if (needImage && !sub.images?.some((i) => i.width > i.height && i.width >= 1600 && i.credit?.trim())) add(2, 'ingen liggande bild på minst 1600 px med angiven fotograf');
   const t = utkast.title ?? '';
   if (t.length < 20 || t.length > 50) add(3, `rubriken är ${t.length} tecken`);
   if (!/[–—:-]/.test(t)) add(3, 'rubriken saknar tankstreck eller kolon');
