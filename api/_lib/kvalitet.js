@@ -15,7 +15,7 @@ export const RULES = {
   9: 'Inget reklamspråk som framförs som fakta',
   10: 'Korrekt svenska utan engelska eller tyska rester',
   11: 'Rubriken lovar inte mer än texten håller',
-  12: 'Nyhetsmatrisen ger tillräckligt många poäng',
+  12: 'Nyhetsstjärnan ger tillräckligt många poäng',
   13: 'Avstämd mot andra sajter: inga motsägelser mot hur etablerade sajter rapporterat samma nyhet',
 };
 

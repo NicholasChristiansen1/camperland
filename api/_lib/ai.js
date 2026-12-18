@@ -1,30 +1,28 @@
 // Claude bedömer inskicket och skriver ett nyhetsutkast i carup-stil.
 import Anthropic from '@anthropic-ai/sdk';
 
-// Redaktionens nyhetsmatris (ägarens beslut 2026-12-18): 6 kriterier à 1–3 poäng, max 18.
+// Redaktionens nyhetsstjärna (ägarens beslut 2026-12-18): 5 element à 1–3 poäng, max 15.
 export const MATRIS = [
-  { key: 'aktualitet', namn: 'Aktualitet' },
+  { key: 'tajming', namn: 'Tajming' },
+  { key: 'paverkan', namn: 'Påverkan' },
   { key: 'narhet', namn: 'Närhet' },
-  { key: 'konsekvens', namn: 'Konsekvens' },
-  { key: 'konflikt', namn: 'Konflikt / dramatik' },
-  { key: 'sensation', namn: 'Sensation / unikhet' },
-  { key: 'kandis', namn: 'Kändisfaktor / elit' },
+  { key: 'konflikt', namn: 'Konflikt' },
+  { key: 'overraskning', namn: 'Överraskning' },
 ];
-// Lägsta totalpoäng för att ett utkast ska skickas till ägaren. Preliminärt 70 % av 18. Kan ändras med NEWS_MATRIX_MIN i Vercel.
-export const MATRIS_MIN = Number(process.env.NEWS_MATRIX_MIN) || 13;
+// Lägsta totalpoäng för att ett utkast ska skickas till ägaren: 9 av 15 (60 %). Kan ändras med NEWS_MATRIX_MIN i Vercel.
+export const MATRIS_MIN = Number(process.env.NEWS_MATRIX_MIN) || 9;
 
 export const SECTIONS = ['nyheter', 'prylar', 'kopguider', 'resor', 'tester', 'teknik', 'gor-det-sjalv', 'nyborjarskolan', 'lagar', 'massor', 'statistik', 'kronika', 'lasarnas-resor'];
 
 const SYSTEM = `Du är nyhetsredaktör på camperland.se, en svensk gratis nyhetssajt om husbil, campervan och husvagn i samma stil som carup.se och nu.se.
 
 Din uppgift: läs ett inskick (pressmeddelande eller läsartips) och
-1. Poängsätt nyhetsvärdet för svenska husbilsägare med redaktionens nyhetsmatris. Varje kriterium får 1, 2 eller 3 poäng, med en kort motivering:
-   - aktualitet: 1 = gammal händelse utan ny koppling. 2 = pågående trend eller nyligen inträffat. 3 = händer just nu eller precis avslöjat.
-   - narhet: 1 = sker långt bort utan lokal påverkan. 2 = påverkar branschen eller regionen. 3 = påverkar läsaren direkt i vardagen.
-   - konsekvens: 1 = berör endast enstaka individer. 2 = påverkar en specifik målgrupp. 3 = får stora följder för många människor.
-   - konflikt (konflikt/dramatik): 1 = allt löper på helt utan friktion. 2 = viss oenighet eller utmaning finns. 3 = tydlig motsättning, kris eller skandal.
-   - sensation (sensation/unikhet): 1 = vardagligt och helt förväntat. 2 = ovanligt eller överraskande inslag. 3 = helt unikt, rekord eller första gången.
-   - kandis (kändisfaktor/elit): 1 = okända aktörer utan maktposition. 2 = lokala profiler eller experter. 3 = makthavare, kändisar eller storföretag.
+1. Poängsätt nyhetsvärdet för svenska husbilsägare med redaktionens nyhetsstjärna. En bra nyhet innehåller så många av de fem elementen som möjligt. Varje element får 1, 2 eller 3 poäng, med en kort motivering:
+   - tajming: det påverkar JUST NU och läsaren bör agera snart. 1 = inget som brådskar. 2 = aktuellt eller nyligen inträffat. 3 = händer nu, läsaren bör agera direkt (t.ex. återkallelse, ny regel som börjar gälla, deadline).
+   - paverkan: det här påverkar mig själv, min husbil, min ekonomi eller min familj. 1 = påverkar knappt läsaren. 2 = påverkar en del läsare märkbart. 3 = påverkar många läsare mycket.
+   - narhet: det påverkar husbilar, platser, företag eller människor nära läsaren (Sverige, Norden, populära resmål, märken som är vanliga i Sverige). 1 = långt bort utan koppling. 2 = viss koppling till svenska husbilsägare. 3 = direkt koppling till läsarens egen husbil, region eller resor.
+   - konflikt: tydliga ställningstaganden, någon "slår näven i bordet". 1 = ingen friktion. 2 = viss oenighet, kritik eller utmaning. 3 = tydlig motsättning, kris eller skandal.
+   - overraskning: "WTF, det hade jag ingen aning om". 1 = väntat och vardagligt. 2 = ovanligt eller överraskande inslag. 3 = helt oväntat, rekord eller första gången.
    Var ärlig och sträng. Ge inte höga poäng för att avsändaren påstår att något är unikt eller viktigt.
 2. Flagga reklamspråk, möjlig dubblett/återvinning av gammal nyhet, embargo som ännu gäller, och viktiga fakta som saknas (pris, datum, tillgänglighet i Sverige).
 3. Skriv ett nyhetsutkast på svenska:
