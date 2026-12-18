@@ -3,11 +3,12 @@
 import { json, loadSubmission, listSubmissionIds, SITE } from './_lib/common.js';
 import { findCandidates, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
 import { similar } from './_lib/kvalitet.js';
+import { spentToday, addSpend, DAGSBUDGET } from './_lib/claude.js';
 
 export const config = { maxDuration: 300 };
 
 // Högst så här många nya nyheter per dygn går till AI-granskaren (styr kostnaden). Ändras med BEVAKA_MAX_PER_DAG.
-const MAX_PER_DAG = Number(process.env.BEVAKA_MAX_PER_DAG) || 20;
+const MAX_PER_DAG = Number(process.env.BEVAKA_MAX_PER_DAG) || 3;
 
 export async function runWatch({ dagar = 2, max } = {}) {
   const seen = await loadSeen();
@@ -15,8 +16,11 @@ export async function runWatch({ dagar = 2, max } = {}) {
   const used = seen.dagar?.[today] ?? 0;
   const room = Math.min(max ?? MAX_PER_DAG, MAX_PER_DAG - used);
   if (room <= 0) return { found: 0, started: 0, reason: 'dagens tak nått' };
+  if ((await spentToday()) >= DAGSBUDGET) return { found: 0, started: 0, reason: `dagsbudgeten ${DAGSBUDGET} USD är nådd` };
 
-  const candidates = await findCandidates({ dagar, max: Math.min(room + 5, 20), redanSett: seen.urls });
+  const meter = {};
+  const candidates = await findCandidates({ dagar, max: Math.min(room + 3, 10), redanSett: seen.urls, meter });
+  await addSpend(meter.usd);
   // Titlar från inskick de senaste 30 dagarna, för att inte ta samma nyhet från två källor.
   const since = Date.now() - 30 * 864e5;
   const recent = [];
@@ -38,7 +42,7 @@ export async function runWatch({ dagar = 2, max } = {}) {
   await saveSeen(seen);
   const H = { authorization: `Bearer ${process.env.ADMIN_TOKEN}`, 'content-type': 'application/json' };
   const started = await Promise.all(picked.map((p) => fetch(`${SITE}/api/admin`, { method: 'POST', headers: H, body: JSON.stringify({ action: 'redaktion', url: p.url, kalla: p.kalla, titel: p.titel, publicerad: p.publicerad }) }).then((r) => r.ok).catch(() => false)));
-  return { found: candidates.length, started: started.filter(Boolean).length, items: picked.map((p) => `${p.kalla}: ${p.titel}`) };
+  return { usd: meter.usd, found: candidates.length, started: started.filter(Boolean).length, items: picked.map((p) => `${p.kalla}: ${p.titel}`) };
 }
 
 export async function GET(request) {

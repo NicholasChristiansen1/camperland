@@ -1,6 +1,6 @@
 // Redaktionens automatiska bevakning: hittar nya nyheter hos förstahandskällor, hämtar originaltexten
 // och skickar den genom samma AI-granskare och kvalitetsregler som inskick via formuläret.
-import Anthropic from '@anthropic-ai/sdk';
+import { ask, textOf, jsonTail } from './claude.js';
 import { put, get } from '@vercel/blob';
 
 // Förstahandskällor som bevakas. Konkurrerande svenska husbilsmedier är inte källor (vi skriver aldrig om deras texter),
@@ -17,28 +17,8 @@ export const KALLOR = [
 
 const KONKURRENTER = ['alltomhusbilen.se', 'husvagnochcamping.se', 'campingsverige.se', 'vibilagare.se', 'dagensps.se', 'husbilsklubben.se', 'promobil.de', 'campingcar-magazine.fr'];
 
-const tail = (text) => {
-  const m = text.match(/```json\s*([\s\S]*?)```/g);
-  if (!m) return null;
-  return JSON.parse(m[m.length - 1].replace(/```json|```/g, ''));
-};
-
-async function loop(params, maxTurns = 5) {
-  const client = new Anthropic();
-  const messages = [...params.messages];
-  let response, container;
-  for (let i = 0; i < maxTurns; i++) {
-    response = await client.beta.messages.create({
-      model: 'claude-opus-5-5', max_tokens: 16000, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default',
-      output_config: { effort: 'medium' }, ...params, ...(container ? { container } : {}), messages,
-    });
-    if (response.container?.id) container = response.container.id;
-    if (response.stop_reason !== 'pause_turn') break;
-    messages.push({ role: 'assistant', content: response.content });
-  }
-  if (response.stop_reason === 'refusal') throw new Error(`avböjdes (${response.stop_details?.category ?? 'okänd'})`);
-  return response.content.filter((b) => b.type === 'text').map((b) => b.text).join('\n');
-}
+const tail = jsonTail;
+const loop = async (steg, params, meter) => textOf(await ask(steg, params, meter));
 
 const FIND_SYSTEM = `Du är nyhetsbevakare på camperland.se, en svensk gratis nyhetssajt om husbil, campervan och husvagn i samma stil som carup.se. Leta upp färska nyheter som svenska husbils-, campervan- och husvagnsägare bryr sig om: nya modeller och priser, återkallelser, nya regler och skatter, statistik, mässor, resmål och ställplatser, branschnyheter (konkurser, uppköp, fabriker), och nytt från tillbehörstillverkare.
 
@@ -50,21 +30,23 @@ Regler:
 - Svara med varje nyhet bara en gång, även om flera källor tar upp den.`;
 
 // Hittar nya nyheter hos förstahandskällorna. En sökning per källgrupp, parallellt. dagar = hur långt bakåt.
-async function findInGroup(k, { dagar, max, redanSett }) {
+async function findInGroup(k, { dagar, max, redanSett, meter }) {
   const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Stockholm' });
-  const text = await loop({
+  const text = await loop('hitta', {
     system: FIND_SYSTEM,
-    tools: [{ type: 'web_search_20260318', name: 'web_search', max_uses: 8, blocked_domains: KONKURRENTER }],
+    tools: [{ type: 'web_search_20260318', name: 'web_search', max_uses: 3, blocked_domains: KONKURRENTER }],
     messages: [{ role: 'user', content: `Dagens datum: ${today}. Leta efter nyheter publicerade de senaste ${dagar} dagarna inom området "${k.grupp}": ${k.namn} (t.ex. ${k.domaner}). Gör flera sökningar, på svenska, tyska och engelska, och titta i nyhetsrum och pressarkiv.\n\nDe här adresserna har vi redan, ta inte med dem:\n${redanSett.slice(-150).join('\n') || '(inga)'}\n\nAvsluta med enbart ett JSON-objekt i ett \`\`\`json-block: {"nyheter": [{"url": "förstahandskällans adress", "kalla": "organisationens eller företagets namn", "titel": "kort beskrivning på svenska", "publicerad": "ÅÅÅÅ-MM-DD", "varfor": "en mening om varför svenska läsare bryr sig", "vikt": 1-3}]}. Högst ${max} nyheter. Hittar du inget, svara med en tom lista.` }],
-  });
+  }, meter);
   return (tail(text)?.nyheter ?? []).map((n) => ({ ...n, grupp: k.grupp }));
 }
 
-export async function findCandidates({ dagar = 2, max = 15, redanSett = [] } = {}) {
-  const per = Math.max(3, Math.ceil(max / 2));
-  const res = await Promise.all(KALLOR.map((k) => findInGroup(k, { dagar, max: per, redanSett }).catch((e) => { console.error('bevakning', k.grupp, e.message); return []; })));
+// Två källgrupper per körning, roterande per dag, så att kostnaden hålls nere men alla grupper täcks varannan–var fjärde dag.
+export async function findCandidates({ dagar = 2, max = 15, redanSett = [], meter = {}, grupper = 2 } = {}) {
+  const day = Math.floor(Date.now() / 864e5);
+  const picks = Array.from({ length: Math.min(grupper, KALLOR.length) }, (_, i) => KALLOR[(day * grupper + i) % KALLOR.length]);
+  const res = await Promise.all(picks.map((k) => findInGroup(k, { dagar, max, redanSett, meter }).catch((e) => { console.error('bevakning', k.grupp, e.message); return []; })));
   return res.flat()
-    .filter((n) => /^https?:\/\//.test(n?.url) && !KONKURRENTER.some((d) => n.url.includes(d)))
+    .filter((n) => /^https?:\/\//.test(n?.url) && !KONKURRENTER.some((d) => n.url.includes(d)) && (Number(n.vikt) || 2) >= 2)
     .sort((a, b) => (Number(b.vikt) || 1) - (Number(a.vikt) || 1))
     .slice(0, max);
 }
@@ -74,12 +56,12 @@ const EXTRACT_SYSTEM = `Du hämtar källmaterial åt redaktionen på camperland.
 Avsluta med enbart ett JSON-objekt i ett \`\`\`json-block: {"ok": true|false, "url": "adressen du faktiskt hämtade texten från", "titel": "sidans rubrik", "kalla": "organisationens eller företagets namn", "publicerad": "ÅÅÅÅ-MM-DD eller tom sträng", "sprak": "sv|de|en|...", "text": "hela nyhetsinnehållet", "fel": "varför det inte gick, annars tom sträng"}`;
 
 // Hämtar originaltexten från förstahandskällan.
-export async function extractSource(url) {
-  const text = await loop({
+export async function extractSource(url, meter = {}) {
+  const text = await loop('hamta', {
     system: EXTRACT_SYSTEM,
-    tools: [{ type: 'web_fetch_20260318', name: 'web_fetch', max_uses: 4 }, { type: 'web_search_20260318', name: 'web_search', max_uses: 4 }],
+    tools: [{ type: 'web_fetch_20260318', name: 'web_fetch', max_uses: 3 }, { type: 'web_search_20260318', name: 'web_search', max_uses: 2 }],
     messages: [{ role: 'user', content: `Hämta och återge: ${url}` }],
-  });
+  }, meter);
   const out = tail(text);
   if (!out?.ok || !out.text?.trim()) throw new Error(out?.fel || 'kunde inte hämta källan');
   return out;

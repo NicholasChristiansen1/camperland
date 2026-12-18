@@ -29,7 +29,7 @@ const [cmd, id, arg] = process.argv.slice(2);
 
 if (cmd === 'list') {
   const { items } = await (await api('action=list')).json();
-  for (const i of items) console.log(`${i.id.slice(0, 8)}  ${i.status.padEnd(10)} ${i.score ?? '-'}/${i.scoreMax ?? '-'}  ${i.createdAt.slice(0, 16)}  ${i.from}: ${i.title ?? i.headline}`);
+  for (const i of items) console.log(`${i.id.slice(0, 8)}  ${i.status.padEnd(10)} ${i.score ?? '-'}/${i.scoreMax ?? '-'}  ${i.usd != null ? '$' + i.usd.toFixed(3) : '      '}  ${i.createdAt.slice(0, 16)}  ${i.from}: ${i.title ?? i.headline}`);
 } else if (cmd === 'show') {
   console.log(JSON.stringify(await (await api(`action=get&id=${id}`)).json(), null, 2));
 } else if (cmd === 'publish') {
@@ -78,6 +78,8 @@ if (cmd === 'list') {
 } else if (cmd === 'tips') {
   // Egen nyhet från en förstahandskälla: node scripts/inskick.mjs tips <url> [källans namn]
   console.log(await post({ action: 'redaktion', url: id, kalla: arg }));
+} else if (cmd === 'kostnad') {
+  console.log(await (await api('action=kostnad')).json());
 } else if (cmd === 'ko') {
   const { items } = await (await api('action=ko')).json();
   for (const i of items) console.log(`${i.id}  ${i.when.padEnd(18)} ${i.live ? 'publicerad' : 'väntar   '}  ${i.title}`);
