@@ -1,23 +1,34 @@
 ---
-title: "Ställplats eller camping? Skillnaderna du behöver känna till"
-lead: "Pris, service och regler skiljer sig mycket. Här är vad som gäller på respektive plats."
-date: "2026-12-14T09:00:00+01:00"
+title: "Ställplats eller camping? Så väljer du rätt för natten"
+lead: "Ställplatsen är ofta billigare och mer centralt belägen, men campingen ger mer service. Så här skiljer de sig åt."
+date: "2026-12-12T08:00:00+01:00"
 section: "nyborjarskolan"
-views: 700
-pick: false
-example: true
-translationKey: "stellplatz-vs-camping"
+sub: "Grunderna"
+translationKey: "stallplats-eller-camping"
 ---
 
-Utkast till evergreen-guide. Kontrolläses innan publicering.
+För den som är ny med husbil kan skillnaden mellan ställplats och camping vara förvirrande. Båda är platser där du får sova i husbilen, men upplevelsen är ganska olika.
 
-En ställplats är en enklare uppställningsplats för husbilar, ofta med tömning och vatten men utan större service. En camping erbjuder mer, som servicehus, el och aktiviteter, men kostar oftast mer.
+## Ställplatsen: enkelt och nära
 
-## Ställplats
-- Ofta kortare vistelser
-- Enklare service
-- Vanligtvis lägre pris
+En ställplats är en plats för husbilar att stå uppställda en eller några nätter. Ofta finns det inget mer än en plan yta och ibland el, vatten och tömning. Ställplatser finns vid gästhamnar, i stadskärnor, vid gårdar och vid sevärdheter.
 
-## Camping
-- Servicehus, el och ofta aktiviteter
-- Bokning rekommenderas under högsäsong
+**Fördelar:** Ofta billigare, ofta centralt läge, du kan komma och gå som du vill.
+
+**Nackdelar:** Inga duschar eller toaletter i många fall, mindre plats, och du får oftast inte ställa ut möbler och markis som på en camping.
+
+## Campingen: service och plats
+
+På en camping hyr du en tomt där du får "campa", alltså ställa ut bord, stolar och markis. Där finns servicehus med duschar, toaletter, disk och tvättstuga, och ofta lekplats och butik.
+
+**Fördelar:** Bekvämt för längre vistelser, bra med barn, el på tomten.
+
+**Nackdelar:** Dyrare, ofta längre från centrum, ibland krav på förbokning på sommaren.
+
+## Tumregel
+
+Reser du och vill se mycket på kort tid passar ställplatser. Vill du stanna några dagar och ta det lugnt passar campingen bättre. Många blandar: ställplats på vägen, camping när det är dags att tvätta och ladda.
+
+## Kolla reglerna på plats
+
+Regler och avgifter varierar mellan platser. Läs skyltarna när du kommer fram och betala enligt anvisningarna.

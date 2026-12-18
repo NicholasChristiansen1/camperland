@@ -1,27 +1,51 @@
 ---
-title: "Vinterförvaring av husbilen – steg för steg"
-lead: "Så förbereder du husbilen för vintervila och slipper dyra överraskningar i vår."
-date: "2026-12-15T09:00:00+01:00"
-section: "kopguider"
-views: 820
+title: "Ställ av husbilen rätt – checklistan som sparar dyra reparationer"
+lead: "Frostsprängda rör, döda batterier och fukt är de vanligaste vinterskadorna. Så gör du för att husbilen ska klara sig till våren."
+date: "2026-12-15T08:00:00+01:00"
+section: "gor-det-sjalv"
+sub: "Säsong och skötsel"
+translationKey: "vinterforvaring-steg-for-steg"
 pick: true
-example: true
-translationKey: "winter-storage"
 ---
 
-Utkast till evergreen-guide. Kontrolläses innan publicering.
+En husbil som ställs av slarvigt kan kosta tusentals kronor i reparationer på våren. Med en timmes arbete på hösten slipper du de flesta problemen.
 
-## 1. Töm vattensystemet
-Töm färskvattentank, gråvattentank och varmvattenberedare. Öppna alla kranar och låt dem stå öppna.
+## 1. Töm allt vatten
 
-## 2. Ta hand om batterierna
-Ladda batterierna fullt. Koppla ur dem eller håll dem underhållsladdade under vintern.
+Det här är viktigast. Vatten som fryser spränger rör, kranar, pumpar och varmvattenberedare.
 
-## 3. Vädra och håll torrt
-Ställ upp skåpsluckor och dynor så att luften kan cirkulera. En fuktslukare minskar risken för mögel.
+- Töm färskvattentanken och gråvattentanken.
+- Öppna alla kranar, både varmt och kallt, och ställ blandare i mittläge.
+- Töm varmvattenberedaren via dess avtappningsventil. På många husbilar sitter en frostskyddsventil som öppnar automatiskt, men kontrollera att den verkligen har tömt.
+- Låt kranarna stå öppna under vintern.
 
-## 4. Avlasta däcken
-Flytta fordonet en bit någon gång under vintern, eller ställ det på stödben enligt tillverkarens anvisningar.
+Läs i manualen för din husbil. Var avtappningsventilerna sitter skiljer sig mellan modeller.
 
-## 5. Stäng gasolen
-Stäng huvudkranen och förvara gasolflaskor enligt gällande regler.
+## 2. Töm och rengör toaletten
+
+Töm kassetten, skölj den och låt den torka. Låt luckan stå öppen så att packningarna inte torkar ihop.
+
+## 3. Ta hand om batterierna
+
+Ett urladdat batteri kan frysa och förstöras. Ladda batterierna fullt. Har du landström där husbilen står kan du låta laddaren sköta underhållsladdningen. Annars, koppla bort batterierna och ladda dem några gånger under vintern. Litiumbatterier har ofta egna regler för förvaring. Kolla tillverkarens anvisningar.
+
+## 4. Stäng av gasolen
+
+Stäng gasolflaskan och huvudkranen. Förvara flaskorna enligt reglerna där du ställer husbilen.
+
+## 5. Håll fukten borta
+
+Fukt är husbilens värsta fiende under vintern.
+
+- Töm kylskåpet, torka ur och låt dörren stå på glänt.
+- Ta ut madrasser, dynor och textilier om du kan, eller ställ dem på högkant.
+- Ställ ut fuktslukare och kontrollera dem under vintern.
+- Låt någon takventil stå på ventilationsläge om det går utan att det regnar in.
+
+## 6. Avlasta däcken
+
+Pumpa däcken till det högre trycket i manualen och flytta gärna husbilen en bit någon gång under vintern så att däcken inte får platta partier.
+
+## 7. Kolla innan du lämnar
+
+Gå runt husbilen och se att alla luckor och fönster är stängda och att inget lockar till sig möss. Ta bort all mat.

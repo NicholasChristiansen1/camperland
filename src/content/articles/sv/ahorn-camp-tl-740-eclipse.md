@@ -1,0 +1,26 @@
+---
+title: "Nytt från Ahorn Camp – 7,5 meter med queensbett för 65 900 euro"
+lead: "Ahorn Camp TL 740 Eclipse blir den första nyheten på CMT i januari. Badrummet går att göra till ett stort rum."
+date: "2026-12-18T09:45:00+01:00"
+section: "nyheter"
+sub: "Nya modeller"
+source: "promobil"
+sourceUrl: "https://www.promobil.de/neuheiten/erste-cmt-neuheit-ahorn-camp-tl-740-eclipse/"
+translationKey: "ahorn-camp-tl-740-eclipse"
+---
+
+Tyska Ahorn Camp visar en ny halvintegrerad husbil på CMT i Stuttgart i januari. TL 740 Eclipse bygger på Renault Master och är 7,48 meter lång, 2,32 meter bred och 2,85 meter hög.
+
+## Badrum som blir ett
+
+Bak finns enkelsängar som kan byggas ihop till en stor säng, och som tillval finns en sänkbar säng. Dusch och toalett ligger på varsin sida av mittgången. Med dörrarna kan de stängas till ett enda stort badrum.
+
+Fram finns en L-soffa med en extra pall och ett skjutbart bord, med plats för fyra. Köket har gasolspis med tre lågor och ett kylskåp på 136 liter. Husbilen har 4–5 sittplatser och 2–5 sovplatser.
+
+## Motor och pris
+
+Grundmotorn ger 130 hk med sexväxlad manuell låda. Som tillval finns upp till 170 hk med niostegad automat.
+
+Priset börjar på 65 900 euro i Tyskland. Eclipse-paketet kostar 4 490 euro extra. Svenska priser är inte klara.
+
+*Källa: promobil, 19 november 2026.*
