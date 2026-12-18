@@ -26,7 +26,7 @@ const [cmd, id, arg] = process.argv.slice(2);
 
 if (cmd === 'list') {
   const { items } = await (await api('action=list')).json();
-  for (const i of items) console.log(`${i.id.slice(0, 8)}  ${i.status.padEnd(10)} ${i.score ?? '-'}/5  ${i.createdAt.slice(0, 16)}  ${i.from}: ${i.title ?? i.headline}`);
+  for (const i of items) console.log(`${i.id.slice(0, 8)}  ${i.status.padEnd(10)} ${i.score ?? '-'}/${i.scoreMax ?? '-'}  ${i.createdAt.slice(0, 16)}  ${i.from}: ${i.title ?? i.headline}`);
 } else if (cmd === 'show') {
   console.log(JSON.stringify(await (await api(`action=get&id=${id}`)).json(), null, 2));
 } else if (cmd === 'publish') {

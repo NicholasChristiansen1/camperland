@@ -2,7 +2,7 @@
 import { waitUntil } from '@vercel/functions';
 import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, listSubmissionIds, sendMail, TO, SITE } from './_lib/common.js';
 import { hardChecks, aiReview, crossCheck, describe } from './_lib/kvalitet.js';
-import { assess } from './_lib/ai.js';
+import { assess, MATRIS, MATRIS_MIN } from './_lib/ai.js';
 
 export const config = { maxDuration: 300 };
 
@@ -43,7 +43,7 @@ async function recentTitles(selfId) {
 
 async function check(sub, ai, others) {
   const fails = hardChecks(sub, ai.utkast, others);
-  if (ai.score < 3) fails.push({ nr: 12, why: `nyhetsvärde ${ai.score}/5` });
+  if (ai.score < MATRIS_MIN) fails.push({ nr: 12, why: `nyhetsmatrisen gav ${ai.score} av ${ai.scoreMax} poäng, minst ${MATRIS_MIN} krävs` });
   else {
     const [review, cross] = await Promise.all([aiReview(sub, ai.utkast), crossCheck(sub, ai.utkast)]);
     fails.push(...review, ...cross.fails);
@@ -86,7 +86,7 @@ function notifyEditor(sub) {
     a.flaggor.embargo_galler && `embargo gäller (${sub.embargo})`,
     a.flaggor.saknade_fakta?.length && `saknas: ${a.flaggor.saknade_fakta.join(', ')}`,
   ].filter(Boolean) : [];
-  const head = sub.status === 'draft' ? `[Klar för godkännande ${a.score}/5]` : '[Fel i AI]';
+  const head = sub.status === 'draft' ? `[Klar för godkännande ${a.score}/${a.scoreMax ?? 18}]` : '[Fel i AI]';
   const bodyHtml = u ? esc(u.body).replace(/^## (.*)$/gm, '<h3>$1</h3>').replace(/\n\n/g, '</p><p>').replace(/\n- /g, '<br>• ') : '';
   return sendMail({
     to: TO,
@@ -94,7 +94,7 @@ function notifyEditor(sub) {
     subject: `${head} ${u?.title ?? sub.headline}`,
     html: `
 <p style="font-size:13px;color:#666">Inskick <code>${sub.id}</code> · ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'} · ${esc(sub.company || sub.name)}</p>
-${a.error ? `<p><strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}</p>` : `<p><strong>Nyhetsvärde ${a.score}/5.</strong> ${esc(a.motivering)}</p>`}
+${a.error ? `<p><strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}</p>` : `<p><strong>Nyhetsmatris ${a.score} av ${a.scoreMax ?? 18} poäng</strong> (minst ${MATRIS_MIN} krävs). ${esc(a.motivering)}</p>${matrisHtml(a.matris)}`}
 ${sub.kvalitet?.godkand ? '<p style="color:#1a7f37"><strong>Klarar alla 13 kvalitetsregler.</strong></p>' : ''}
 ${avstamningHtml(sub.avstamning)}
 ${flags.length ? `<p style="color:#a8170f"><strong>Flaggor:</strong> ${esc(flags.join(' · '))}</p>` : ''}
@@ -119,4 +119,12 @@ function avstamningHtml(a) {
     : `<p><strong>Svenska sajter som skrivit om samma sak:</strong></p><ul>${a.svenska.map((k) => `<li>${esc(k.sajt || '')}: ${link(k)}${k.avvikelser ? `<br><span style="color:#a8170f">Avvikelse: ${esc(k.avvikelser)}</span>` : ' – sakuppgifterna stämmer'}</li>`).join('')}</ul>`;
   const other = a.kallor?.length ? `<p><strong>Övriga källor:</strong> ${a.kallor.map((k) => link(k) + (k.avvikelser ? ` (avvikelse: ${esc(k.avvikelser)})` : '')).join(' · ')}</p>` : '';
   return sv + other;
+}
+
+function matrisHtml(m) {
+  if (!m) return '';
+  return `<table style="border-collapse:collapse;font-size:14px;margin:6px 0 12px">${MATRIS.map((k) => {
+    const r = m[k.key] ?? {};
+    return `<tr><td style="padding:3px 10px 3px 0;white-space:nowrap"><strong>${esc(k.namn)}</strong></td><td style="padding:3px 10px 3px 0;color:#d7261e;white-space:nowrap">${'●'.repeat(r.poang ?? 0)}${'○'.repeat(3 - (r.poang ?? 0))} ${r.poang ?? '?'}/3</td><td style="padding:3px 0;color:#444">${esc(r.motivering ?? '')}</td></tr>`;
+  }).join('')}</table>`;
 }
