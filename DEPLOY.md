@@ -20,8 +20,11 @@ One.com kontrollpanel → **DNS-inställningar** för camperland.se. Ta bort bef
 
 | Typ | Värdnamn | Värde (exempel, ta det Vercel visar) |
 |---|---|---|
-| A | @ (tomt) | `216.198.79.1` (äldre projekt: `76.76.21.21`) |
-| CNAME | www | `cname.vercel-dns.com` eller den projektadress Vercel visar |
+| A | @ (tomt) | `216.198.79.1` |
+| A | @ (tomt) | `64.29.17.1` |
+| CNAME | www | `0e6e2fd9c048e73f.vercel-dns-017.com` |
+
+Värdena ovan är de Vercel angav för projektet camperland den 18 december 2026. Projektet och domänerna är redan skapade i Vercel (via CLI).
 
 Rör inte MX-posterna, de styr e-posten (press@, tips@ osv.).
 Det tar oftast 10 minuter till några timmar innan Vercel visar **Valid Configuration** och har skapat SSL-certifikat.
