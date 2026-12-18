@@ -126,7 +126,7 @@ export const BEVAKNING = [
 ];
 
 const JSON_TAIL = `Avsluta ditt svar med enbart ett JSON-objekt i ett \`\`\`json-block, exakt i formen:
-{"ok": true|false, "forst": true|false, "problem": "vad som motsägs, tom sträng om ok", "kallor": [{"titel": "...", "url": "https://...", "sajt": "...", "avvikelser": "skillnader i sakuppgifter mot utkastet, tom sträng om allt stämmer"}]}
+{"ok": true|false, "forst": true|false, "problem": "vad som motsägs, tom sträng om ok", "kallor": [{"titel": "...", "url": "https://...", "sajt": "...", "avvikelser": "bara sakuppgifter i utkastet som källan motsäger (fel siffra, datum, namn), annars tom sträng. Skriv inte vad källan har som utkastet saknar."}]}
 "forst" är true om du inte hittade någon annan som rapporterat nyheten. "ok" är false bara om en källa tydligt visar att en sakuppgift i utkastet är fel eller att nyheten är gammal.`;
 
 const CROSS_BASE = `Du är faktagranskare på camperland.se, en svensk nyhetssajt om husbil, campervan och husvagn. Du får ett nyhetsutkast och originalinskicket det bygger på. Jämför sakuppgifterna i utkastet (siffror, priser, datum, namn, modellnamn och vad som faktiskt har hänt) med hur andra har rapporterat samma nyhet. Kopiera aldrig text från andra sajter, du jämför bara fakta. Om du inte hittar någon annan bevakning är det ok: då kan camperland.se vara först.`;
