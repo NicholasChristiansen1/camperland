@@ -1,5 +1,6 @@
 ---
 import AdSlot from './AdSlot.astro';
+import Newsletter from './Newsletter.astro';
 import { articlePath, mostRead, type Article } from '../lib/articles';
 import { t, type Lang } from '../i18n/config';
 interface Props { lang: Lang; all: Article[] }
@@ -12,6 +13,7 @@ const guides = all.filter((a) => a.data.section === 'kopguider' || a.data.sectio
 <aside class="side">
   <h2>{t(lang, 'home.popular')}</h2>
   <ol>{popular.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ol>
+  {lang === 'sv' && <Newsletter source="sidokolumn" compact />}
   <AdSlot pos="sidebar" lang={lang} />
   {picks.length > 0 && (<>
     <h2>{t(lang, 'home.picks')}</h2>

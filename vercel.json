@@ -67,6 +67,10 @@
     {
       "path": "/api/bevaka",
       "schedule": "0 5 * * *"
+    },
+    {
+      "path": "/api/veckobrev",
+      "schedule": "0 6 * * 5"
     }
   ]
 }

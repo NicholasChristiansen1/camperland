@@ -15,6 +15,7 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
     <ul>
       <li>Du kan läsa camperland.se utan att lämna några personuppgifter, och sajten sätter i dag inga cookies.</li>
       <li>Skickar du in ett pressmeddelande eller tips sparar vi dina kontaktuppgifter för att kunna hantera inskicket. Vi säljer dem aldrig, använder dem aldrig för marknadsföring och publicerar aldrig din e-post eller ditt telefonnummer.</li>
+      <li>Prenumererar du på veckobrevet sparar vi din e-postadress och när du gav ditt samtycke. Du avslutar med ett klick i varje utskick.</li>
       <li>Texten du skickar in bearbetas med hjälp av AI, men inget publiceras utan att en människa har godkänt det.</li>
       <li>Du kan när som helst be oss visa, rätta eller radera dina uppgifter: <a href={`mailto:${mail}`}>{mail}</a>.</li>
     </ul>
@@ -36,6 +37,8 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
       <li>det du skickar in: text, länkar, bilder, logotyp och bilagor samt uppgift om fotograf</li>
       <li>tidpunkt, IP-adress och om du har bekräftat din e-post, för att kunna stoppa missbruk och falska inskick</li>
     </ul>
+    <h3 id="nyhetsbrev">När du prenumererar på veckobrevet</h3>
+    <p>Anmäler du dig till veckobrevet sparar vi din e-postadress, tidpunkten för anmälan och bekräftelsen, IP-adressen du anmälde dig från, var på sajten du anmälde dig och vilken samtyckestext du godkände. Vi skickar först ett mejl med en bekräftelselänk, och först när du har klickat på den börjar du få veckobrevet. På så vis kan ingen anmäla någon annan. Vår e-postleverantör registrerar också om utskicken levereras, öppnas och om länkar klickas, så att vi kan se vad läsarna tycker är intressant och sluta skicka till adresser som inte fungerar.</p>
     <h3>När du mejlar oss</h3>
     <p>Mejl till redaktionen sparas i vår e-post så länge det behövs för att hantera ärendet.</p>
 
@@ -46,6 +49,7 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
         <tr><td>Ta emot, bedöma och publicera nyheter du skickat in, och kontakta dig om dem</td><td>Berättigat intresse: att kunna bedriva nyhetsjournalistik och kontrollera källor</td></tr>
         <tr><td>Bekräfta din e-postadress och meddela dig när en nyhet publicerats</td><td>Berättigat intresse</td></tr>
         <tr><td>Förhindra spam, bedrägerier och missbruk av formuläret</td><td>Berättigat intresse: att skydda sajten och läsarna</td></tr>
+        <tr><td>Skicka veckobrevet till dig som anmält dig, och spara bevis på ditt samtycke</td><td>Ditt samtycke. Du kan ta tillbaka det när som helst via länken i varje utskick eller genom att mejla oss.</td></tr>
         <tr><td>Mäta hur sajten används, utan att identifiera dig</td><td>Berättigat intresse</td></tr>
         <tr><td>Annonser och cookies när vi börjar visa annonser</td><td>Ditt samtycke</td></tr>
         <tr><td>Uppfylla krav i lag, till exempel bokföring vid annonsköp</td><td>Rättslig förpliktelse</td></tr>
@@ -60,7 +64,7 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
     <p>Vi säljer aldrig personuppgifter. Vi delar dem bara med de leverantörer som behövs för att driva sajten, och de får bara använda uppgifterna för vår räkning:</p>
     <ul>
       <li><strong>Vercel</strong> (USA): webbhotell, lagring av inskick och bilder, besöksstatistik</li>
-      <li><strong>Resend</strong> (USA): utskick av bekräftelsemejl och meddelanden från sajten</li>
+      <li><strong>Resend</strong> (USA): utskick av bekräftelsemejl, meddelanden från sajten och veckobrevet, samt lagring av prenumeranternas e-postadresser</li>
       <li><strong>Anthropic</strong> (USA): AI-bearbetning av inskickad text</li>
       <li><strong>Google</strong> (Irland/USA): redaktionens e-post och, när vi börjar visa annonser, Google AdSense</li>
     </ul>
@@ -73,6 +77,8 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
     <ul>
       <li>Inskick där e-posten aldrig bekräftats: raderas automatiskt efter 7 dagar.</li>
       <li>Bekräftade inskick och kontaktuppgifter: högst 24 månader, sedan raderas de.</li>
+      <li>Anmälningar till veckobrevet som aldrig bekräftats: raderas automatiskt efter 7 dagar.</li>
+      <li>Prenumeranter: så länge du prenumererar. Avslutar du sparar vi din e-postadress på en spärrlista, så att du inte får fler utskick av misstag, och beviset på ditt samtycke i högst 24 månader efter att du avslutat. Vill du att vi raderar allt, mejla oss.</li>
       <li>Publicerade artiklar: ligger kvar som en del av vårt nyhetsarkiv. Ditt namn eller företag står bara med om det är en del av nyheten.</li>
       <li>Uppgifter vi måste spara enligt lag, till exempel för bokföring: så länge lagen kräver.</li>
     </ul>
