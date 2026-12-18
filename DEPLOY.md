@@ -35,8 +35,8 @@ Vercel → Settings → Environment Variables:
 
 | Namn | Värde |
 |---|---|
-| `RESEND_API_KEY` | API-nyckel från resend.com (verifiera domänen camperland.se där) |
+| `RESEND_API_KEY` | API-nyckel från resend.com (domänen mail.camperland.se, region EU, skapad 18 dec 2026) |
 | `SUBMISSIONS_TO` | adressen inskicken ska mejlas till, t.ex. redaktion@camperland.se |
-| `SUBMISSIONS_FROM` | frivillig, standard `camperland.se <inskick@camperland.se>` |
+| `SUBMISSIONS_FROM` | frivillig, standard `camperland.se <inskick@mail.camperland.se>` |
 
 Utan dessa svarar formuläret att det inte är i drift och hänvisar till press@.

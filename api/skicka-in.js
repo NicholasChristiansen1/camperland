@@ -42,7 +42,7 @@ export async function POST(request) {
     method: 'POST',
     headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
     body: JSON.stringify({
-      from: process.env.SUBMISSIONS_FROM ?? 'camperland.se <inskick@camperland.se>',
+      from: process.env.SUBMISSIONS_FROM ?? 'camperland.se <inskick@mail.camperland.se>',
       to: [to], reply_to: email,
       subject: `[${press ? 'Press' : 'Tips'}] ${String(d.headline).slice(0, 120)}`,
       html: `<table>${rows}</table><h3>Bilder</h3><ul>${imgRows}</ul>`,
