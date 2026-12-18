@@ -114,16 +114,26 @@ export async function aiReview(sub, utkast) {
 export const describe = (fails) => fails.map((f) => `Regel ${f.nr} (${RULES[f.nr]}): ${f.why}`);
 
 
-const CROSS_SYSTEM = `Du är faktagranskare på camperland.se, en svensk nyhetssajt om husbil, campervan och husvagn. Du får ett nyhetsutkast. Sök på webben efter hur andra etablerade sajter (nyhetssajter, motortidningar, husbilsmedier, tillverkarens och myndigheters egna sidor, svenska och utländska) har rapporterat samma nyhet.
+// Svenska sajter som ägaren vill att varje utkast stäms av mot (beslut 2026-12-18).
+export const BEVAKNING = [
+  { namn: 'Allt om husbilen', domain: 'alltomhusbilen.se' },
+  { namn: 'Husvagn & Camping', domain: 'husvagnochcamping.se' },
+  { namn: 'Camping Sverige', domain: 'campingsverige.se' },
+  { namn: 'Vi Bilägare', domain: 'vibilagare.se' },
+  { namn: 'Dagens PS', domain: 'dagensps.se' },
+  { namn: 'HRF på Mynewsdesk', domain: 'mynewsdesk.com' },
+];
 
-Jämför sakuppgifterna: siffror, priser, datum, namn, modellnamn och vad som faktiskt har hänt. Underkänn bara om andra källor tydligt motsäger utkastet eller visar att nyheten är gammal och redan inaktuell. Om du inte hittar någon annan bevakning är det ok: då kan camperland.se vara först. Kopiera aldrig text från andra sajter.
+const JSON_TAIL = `Avsluta ditt svar med enbart ett JSON-objekt i ett \`\`\`json-block, exakt i formen:
+{"ok": true|false, "forst": true|false, "problem": "vad som motsägs, tom sträng om ok", "kallor": [{"titel": "...", "url": "https://...", "sajt": "...", "avvikelser": "skillnader i sakuppgifter mot utkastet, tom sträng om allt stämmer"}]}
+"forst" är true om du inte hittade någon annan som rapporterat nyheten. "ok" är false bara om en källa tydligt visar att en sakuppgift i utkastet är fel eller att nyheten är gammal.`;
 
-Avsluta ditt svar med enbart ett JSON-objekt i ett \`\`\`json-block, exakt i formen:
-{"ok": true|false, "forst": true|false, "problem": "vad som motsägs, tom sträng om ok", "kallor": [{"titel": "...", "url": "https://..."}]}
-"forst" är true om du inte hittade någon annan som rapporterat nyheten.`;
+const CROSS_BASE = `Du är faktagranskare på camperland.se, en svensk nyhetssajt om husbil, campervan och husvagn. Du får ett nyhetsutkast och originalinskicket det bygger på. Jämför sakuppgifterna i utkastet (siffror, priser, datum, namn, modellnamn och vad som faktiskt har hänt) med hur andra har rapporterat samma nyhet. Kopiera aldrig text från andra sajter, du jämför bara fakta. Om du inte hittar någon annan bevakning är det ok: då kan camperland.se vara först.`;
 
-// Regel 13: stämmer av utkastet mot andra sajters bevakning med Claudes webbsökning.
-export async function crossCheck(sub, utkast) {
+const CROSS_GENERAL = `${CROSS_BASE}\n\nSök brett på webben: nyhetssajter, motortidningar, husbilsmedier och tillverkarens eller myndighetens egna sidor, svenska och utländska.\n\n${JSON_TAIL}`;
+const CROSS_SVENSKA = `${CROSS_BASE}\n\nSök bara på dessa svenska sajter och gör minst en sökning per sajt: ${BEVAKNING.map((b) => `${b.namn} (${b.domain})`).join(', ')}. Ta med varje artikel du hittar om samma nyhet i "kallor" och ange sajtens namn i "sajt".\n\n${JSON_TAIL}`;
+
+async function searchCheck(sub, utkast, system, tool) {
   const client = new Anthropic();
   const messages = [{
     role: 'user',
@@ -137,8 +147,8 @@ export async function crossCheck(sub, utkast) {
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
       output_config: { effort: 'medium' },
-      system: CROSS_SYSTEM,
-      tools: [{ type: 'web_search_20260318', name: 'web_search', max_uses: 6 }],
+      system,
+      tools: [tool],
       ...(container ? { container } : {}),
       messages,
     });
@@ -151,9 +161,24 @@ export async function crossCheck(sub, utkast) {
   const m = text.match(/```json\s*([\s\S]*?)```/g);
   if (!m) throw new Error(`Avstämningen gav inget resultat (stop_reason ${response.stop_reason})`);
   const out = JSON.parse(m[m.length - 1].replace(/```json|```/g, ''));
+  out.kallor = (Array.isArray(out.kallor) ? out.kallor : []).filter((k) => /^https?:\/\//.test(k?.url)).slice(0, 8);
+  return out;
+}
+
+// Regel 13: stämmer av utkastet mot andra sajters bevakning, dels brett på webben, dels på ägarens sex svenska sajter.
+export async function crossCheck(sub, utkast) {
+  const [bred, svenska] = await Promise.all([
+    searchCheck(sub, utkast, CROSS_GENERAL, { type: 'web_search_20260318', name: 'web_search', max_uses: 6 }),
+    searchCheck(sub, utkast, CROSS_SVENSKA, { type: 'web_search_20260318', name: 'web_search', max_uses: 8, allowed_domains: BEVAKNING.map((b) => b.domain) }),
+  ]);
+  const fails = [];
+  if (!bred.ok) fails.push({ nr: 13, why: bred.problem || 'motsägs av andra källor' });
+  if (!svenska.ok) fails.push({ nr: 13, why: `svenska sajter: ${svenska.problem || 'motsägs'}` });
   return {
-    fails: out.ok ? [] : [{ nr: 13, why: out.problem || 'motsägs av andra källor' }],
-    forst: !!out.forst,
-    kallor: (Array.isArray(out.kallor) ? out.kallor : []).filter((k) => /^https?:\/\//.test(k?.url)).slice(0, 6),
+    fails,
+    forst: !!bred.forst && !!svenska.forst,
+    svenskaForst: !!svenska.forst,
+    svenska: svenska.kallor,
+    kallor: bred.kallor,
   };
 }

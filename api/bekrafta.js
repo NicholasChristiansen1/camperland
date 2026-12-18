@@ -47,7 +47,7 @@ async function check(sub, ai, others) {
   else {
     const [review, cross] = await Promise.all([aiReview(sub, ai.utkast), crossCheck(sub, ai.utkast)]);
     fails.push(...review, ...cross.fails);
-    sub.avstamning = { forst: cross.forst, kallor: cross.kallor };
+    sub.avstamning = { forst: cross.forst, svenskaForst: cross.svenskaForst, svenska: cross.svenska, kallor: cross.kallor };
   }
   return fails.sort((a, b) => a.nr - b.nr);
 }
@@ -96,7 +96,7 @@ function notifyEditor(sub) {
 <p style="font-size:13px;color:#666">Inskick <code>${sub.id}</code> · ${sub.type === 'press' ? 'Pressmeddelande' : 'Läsartips'} · ${esc(sub.company || sub.name)}</p>
 ${a.error ? `<p><strong>AI-bedömningen misslyckades:</strong> ${esc(a.error)}</p>` : `<p><strong>Nyhetsvärde ${a.score}/5.</strong> ${esc(a.motivering)}</p>`}
 ${sub.kvalitet?.godkand ? '<p style="color:#1a7f37"><strong>Klarar alla 13 kvalitetsregler.</strong></p>' : ''}
-${sub.avstamning ? (sub.avstamning.forst ? '<p><strong>Avstämning:</strong> ingen annan sajt verkar ha skrivit om detta ännu.</p>' : `<p><strong>Avstämd mot:</strong> ${sub.avstamning.kallor.map((k) => `<a href="${esc(k.url)}">${esc(k.titel || k.url)}</a>`).join(' · ')}</p>`) : ''}
+${avstamningHtml(sub.avstamning)}
 ${flags.length ? `<p style="color:#a8170f"><strong>Flaggor:</strong> ${esc(flags.join(' · '))}</p>` : ''}
 ${u ? `<hr><p style="font-size:12px;text-transform:uppercase;color:#d7261e;font-weight:bold">${esc(u.section)}${u.sub ? ' · ' + esc(u.sub) : ''}</p>
 <h2 style="font-size:26px;margin:4px 0">${esc(u.title)}</h2><p><strong>${esc(u.lead)}</strong></p><p>${bodyHtml}</p>
@@ -109,4 +109,14 @@ ${u ? `<hr><p style="font-size:12px;text-transform:uppercase;color:#d7261e;font-
 ${sub.facts ? `<p><strong>Fakta:</strong> ${esc(sub.facts)}</p>` : ''}${sub.newsvalue ? `<p><strong>Avsändarens motivering:</strong> ${esc(sub.newsvalue)}</p>` : ''}
 <p style="font-size:12px;color:#999">${SITE}</p>`,
   });
+}
+
+function avstamningHtml(a) {
+  if (!a) return '';
+  const link = (k) => `<a href="${esc(k.url)}">${esc(k.titel || k.url)}</a>`;
+  const sv = a.svenskaForst || !a.svenska?.length
+    ? '<p><strong>Svenska sajter:</strong> ingen av de sex bevakade sajterna har skrivit om detta ännu. camperland.se är först.</p>'
+    : `<p><strong>Svenska sajter som skrivit om samma sak:</strong></p><ul>${a.svenska.map((k) => `<li>${esc(k.sajt || '')}: ${link(k)}${k.avvikelser ? `<br><span style="color:#a8170f">Avvikelse: ${esc(k.avvikelser)}</span>` : ' – sakuppgifterna stämmer'}</li>`).join('')}</ul>`;
+  const other = a.kallor?.length ? `<p><strong>Övriga källor:</strong> ${a.kallor.map((k) => link(k) + (k.avvikelser ? ` (avvikelse: ${esc(k.avvikelser)})` : '')).join(' · ')}</p>` : '';
+  return sv + other;
 }
