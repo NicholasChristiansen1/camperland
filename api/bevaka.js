@@ -8,7 +8,7 @@ import { spentToday, addSpend, DAGSBUDGET } from './_lib/claude.js';
 export const config = { maxDuration: 300 };
 
 // Högst så här många nya nyheter per dygn går till AI-granskaren (styr kostnaden). Ändras med BEVAKA_MAX_PER_DAG.
-const MAX_PER_DAG = Number(process.env.BEVAKA_MAX_PER_DAG) || 3;
+const MAX_PER_DAG = Number(process.env.BEVAKA_MAX_PER_DAG) || 2;
 
 export async function runWatch({ dagar = 2, max } = {}) {
   const seen = await loadSeen();
@@ -29,13 +29,16 @@ export async function runWatch({ dagar = 2, max } = {}) {
     const s = await loadSubmission(id).catch(() => null);
     if (s) recent.push(s.ai?.utkast?.title ?? '', s.headline ?? '');
   }
+  // Starta bara nyheter om det finns budget kvar i dag (en nyhet kostar ungefär 0,04–0,10 USD).
+  const left = DAGSBUDGET - (await spentToday());
+  const budgetRoom = left <= 0 ? 0 : Math.max(1, Math.floor(left / 0.06));
   const picked = [];
   for (const c of candidates) {
     const u = normUrl(c.url);
     if (seen.urls.includes(u) || picked.some((p) => normUrl(p.url) === u)) continue;
     if (recent.some((t) => t && similar(t, c.titel) >= 0.6)) { seen.urls.push(u); continue; }
     picked.push(c);
-    if (picked.length >= room) break;
+    if (picked.length >= Math.min(room, budgetRoom)) break;
   }
   seen.urls.push(...picked.map((p) => normUrl(p.url)));
   seen.dagar = { ...Object.fromEntries(Object.entries(seen.dagar ?? {}).slice(-14)), [today]: used + picked.length };

@@ -41,7 +41,7 @@ async function findInGroup(k, { dagar, max, redanSett, meter }) {
 }
 
 // Två källgrupper per körning, roterande per dag, så att kostnaden hålls nere men alla grupper täcks varannan–var fjärde dag.
-export async function findCandidates({ dagar = 2, max = 15, redanSett = [], meter = {}, grupper = 2 } = {}) {
+export async function findCandidates({ dagar = 2, max = 15, redanSett = [], meter = {}, grupper = 1 } = {}) {
   const day = Math.floor(Date.now() / 864e5);
   const picks = Array.from({ length: Math.min(grupper, KALLOR.length) }, (_, i) => KALLOR[(day * grupper + i) % KALLOR.length]);
   const res = await Promise.all(picks.map((k) => findInGroup(k, { dagar, max, redanSett, meter }).catch((e) => { console.error('bevakning', k.grupp, e.message); return []; })));
