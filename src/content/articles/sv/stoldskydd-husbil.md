@@ -1,5 +1,5 @@
 ---
-title: "Så skyddar du husbilen mot tjuvar – sju enkla åtgärder"
+title: "Stoppa tjuven – sju sätt att skydda husbilen"
 lead: "Husbilar är dyra och fulla med utrustning. Med några enkla vanor och rätt prylar gör du det svårare för tjuven."
 date: "2026-12-04T08:00:00+01:00"
 section: "prylar"

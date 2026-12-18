@@ -1,5 +1,5 @@
 ---
-title: "Vintercamping med husbil – fem myter som stoppar många i onödan"
+title: "Vintercamping med husbil – fem myter avlivade"
 lead: "Kallt, krångligt och bara för proffs? Med rätt förberedelser kan vintern vara husbilens bästa säsong."
 date: "2026-12-05T08:00:00+01:00"
 section: "resor"

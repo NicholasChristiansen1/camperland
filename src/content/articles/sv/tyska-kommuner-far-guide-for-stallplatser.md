@@ -1,5 +1,5 @@
 ---
-title: "Fler ställplatser på väg? Tyska kommuner får en ny guide"
+title: "Fler ställplatser på väg – tyska kommuner får stöd"
 lead: "Tyska husbilsbranschen vill få fler kommuner att bygga ställplatser och har tagit fram ett underlag för politiker och tjänstemän."
 date: "2026-12-18T11:15:00+01:00"
 section: "resor"

@@ -1,5 +1,5 @@
 ---
-title: "Kompressor eller absorption – så väljer du rätt kyl till husbilen"
+title: "Kompressor eller absorption – välj rätt kyl"
 lead: "Kylskåpet avgör hur länge du klarar dig utan el och gasol. Här är skillnaderna, och vem som ska välja vad."
 date: "2026-12-16T08:00:00+01:00"
 section: "kopguider"

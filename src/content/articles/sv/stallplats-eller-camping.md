@@ -1,5 +1,5 @@
 ---
-title: "Ställplats eller camping? Så väljer du rätt för natten"
+title: "Ställplats eller camping – så väljer du rätt"
 lead: "Ställplatsen är ofta billigare och mer centralt belägen, men campingen ger mer service. Så här skiljer de sig åt."
 date: "2026-12-12T08:00:00+01:00"
 section: "nyborjarskolan"

@@ -1,5 +1,5 @@
 ---
-title: "Första mässan 2027 – 1 200 husbilar i Stuttgart"
+title: "Första mässan 2027 – 1 200 fordon i Stuttgart"
 lead: "CMT i Stuttgart öppnar den 16 januari och brukar bli första chansen att se årets nyheter. Här är det du behöver veta."
 date: "2026-12-18T09:00:00+01:00"
 section: "massor"

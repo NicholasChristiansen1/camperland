@@ -1,5 +1,5 @@
 ---
-title: "Plåtis, alkov och tjänstevikt – husbilsordlistan för nybörjare"
+title: "Plåtis, alkov, tjänstevikt – ordlistan du behöver"
 lead: "Husbilsvärlden har ett eget språk. Här är orden du behöver kunna innan du börjar leta husbil."
 date: "2026-12-11T08:00:00+01:00"
 section: "nyborjarskolan"

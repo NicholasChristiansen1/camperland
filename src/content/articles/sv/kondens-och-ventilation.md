@@ -1,5 +1,5 @@
 ---
-title: "Imma på rutorna varje morgon? Så stoppar du kondensen i husbilen"
+title: "Imma varje morgon – så stoppar du kondensen"
 lead: "Två personer som sover avger mycket fukt på en natt. Utan rätt ventilation hamnar den på fönster och i hörn."
 date: "2026-12-10T08:00:00+01:00"
 section: "teknik"

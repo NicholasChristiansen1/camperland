@@ -1,5 +1,5 @@
 ---
-title: "Glöm fordonsskatten – husvagnen har varit skattefri sedan februari"
+title: "Glöm skatten – husvagnen skattefri sedan februari"
 lead: "Sedan den 1 februari 2026 betalar du ingen fordonsskatt för husvagnar upp till 3 000 kg. Har du betalat för mycket får du pengarna tillbaka."
 date: "2026-12-17T08:00:00+01:00"
 section: "lagar"

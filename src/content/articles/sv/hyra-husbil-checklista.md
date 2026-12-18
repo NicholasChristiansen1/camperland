@@ -1,5 +1,5 @@
 ---
-title: "Hyra husbil i sommar? Kolla det här innan du betalar"
+title: "Hyra husbil – kolla det här innan du betalar"
 lead: "Att hyra är ett bra sätt att prova husbilslivet. Men villkoren varierar mycket. Här är frågorna du bör ställa."
 date: "2026-12-08T08:00:00+01:00"
 section: "kopguider"
