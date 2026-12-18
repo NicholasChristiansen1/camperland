@@ -64,7 +64,7 @@ export const jsonTail = (text) => {
 
 // Dagsbudget för AI-anrop (USD). Bevakningen startar inget nytt när dagens kostnad nått taket. Ändras med AI_DAGSBUDGET_USD.
 import { put, get } from '@vercel/blob';
-export const DAGSBUDGET = Number(process.env.AI_DAGSBUDGET_USD) || 0.5;
+export const DAGSBUDGET = Number(process.env.AI_DAGSBUDGET_USD) || 0.1;
 const BUDGET = 'kostnad/dagar.json';
 const today = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Stockholm' });
 export async function loadSpend() {

@@ -1,13 +1,14 @@
 // Vercel Cron vid varje publiceringstid: bygger om sajten när en godkänd artikels tid har passerat,
 // och mejlar avsändaren länken när artikeln syns.
 import { json, esc, loadSubmission, saveSubmission, sendMail, SITE } from './_lib/common.js';
-import { listArticles, saveArticle, rebuildSite, articleUrl } from './_lib/publicering.js';
+import { listArticles, saveArticle, rebuildSite, articleUrl, LAUNCH_AT } from './_lib/publicering.js';
 
 export async function runPublish(now = new Date()) {
   const all = await listArticles();
   const due = all.filter((a) => new Date(a.publishAt) <= now && !a.deployedAt);
   let deployment = null;
-  if (due.length) {
+  // Efter lanseringen byggs sajten om vid varje publiceringstid, så att även schemalagda guider i repot (framtida date) kommer ut.
+  if (due.length || now >= LAUNCH_AT) {
     deployment = await rebuildSite();
     for (const a of due) { a.deployedAt = now.toISOString(); await saveArticle(a); }
   }
