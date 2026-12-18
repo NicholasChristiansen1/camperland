@@ -20,7 +20,7 @@ export async function GET(request) {
     const items = [];
     for (const { id } of ids.slice(0, Number(url.searchParams.get('limit') ?? 30))) {
       const s = await loadSubmission(id);
-      if (s) items.push({ id, status: s.status, createdAt: s.createdAt, type: s.type, from: s.company || s.name, headline: s.headline, score: s.ai?.score ?? null, title: s.ai?.utkast?.title ?? null });
+      if (s) items.push({ id, status: s.status, createdAt: s.createdAt, type: s.type, from: s.company || s.name, headline: s.headline, score: s.ai?.score ?? null, scoreMax: s.ai?.scoreMax ?? (s.ai?.score != null ? 5 : null), title: s.ai?.utkast?.title ?? null });
     }
     return json(200, { items });
   }

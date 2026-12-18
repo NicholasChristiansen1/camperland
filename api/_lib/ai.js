@@ -1,17 +1,31 @@
 // Claude bedömer inskicket och skriver ett nyhetsutkast i carup-stil.
 import Anthropic from '@anthropic-ai/sdk';
 
+// Redaktionens nyhetsmatris (ägarens beslut 2026-12-18): 6 kriterier à 1–3 poäng, max 18.
+export const MATRIS = [
+  { key: 'aktualitet', namn: 'Aktualitet' },
+  { key: 'narhet', namn: 'Närhet' },
+  { key: 'konsekvens', namn: 'Konsekvens' },
+  { key: 'konflikt', namn: 'Konflikt / dramatik' },
+  { key: 'sensation', namn: 'Sensation / unikhet' },
+  { key: 'kandis', namn: 'Kändisfaktor / elit' },
+];
+// Lägsta totalpoäng för att ett utkast ska skickas till ägaren. Preliminärt 70 % av 18. Kan ändras med NEWS_MATRIX_MIN i Vercel.
+export const MATRIS_MIN = Number(process.env.NEWS_MATRIX_MIN) || 13;
+
 export const SECTIONS = ['nyheter', 'prylar', 'kopguider', 'resor', 'tester', 'teknik', 'gor-det-sjalv', 'nyborjarskolan', 'lagar', 'massor', 'statistik', 'kronika', 'lasarnas-resor'];
 
 const SYSTEM = `Du är nyhetsredaktör på camperland.se, en svensk gratis nyhetssajt om husbil, campervan och husvagn i samma stil som carup.se och nu.se.
 
 Din uppgift: läs ett inskick (pressmeddelande eller läsartips) och
-1. Bedöm nyhetsvärdet för svenska husbilsägare på en skala 1–5:
-   5 = stor nyhet många pratar om (priser, regler, böter, återkallelser, stora nyheter från stora märken)
-   4 = tydlig nyhet med konsumentnytta
-   3 = intressant produkt- eller branschnytt, värd en kort notis
-   2 = smal eller mest reklam
-   1 = ointressant, irrelevant eller skräp
+1. Poängsätt nyhetsvärdet för svenska husbilsägare med redaktionens nyhetsmatris. Varje kriterium får 1, 2 eller 3 poäng, med en kort motivering:
+   - aktualitet: 1 = gammal händelse utan ny koppling. 2 = pågående trend eller nyligen inträffat. 3 = händer just nu eller precis avslöjat.
+   - narhet: 1 = sker långt bort utan lokal påverkan. 2 = påverkar branschen eller regionen. 3 = påverkar läsaren direkt i vardagen.
+   - konsekvens: 1 = berör endast enstaka individer. 2 = påverkar en specifik målgrupp. 3 = får stora följder för många människor.
+   - konflikt (konflikt/dramatik): 1 = allt löper på helt utan friktion. 2 = viss oenighet eller utmaning finns. 3 = tydlig motsättning, kris eller skandal.
+   - sensation (sensation/unikhet): 1 = vardagligt och helt förväntat. 2 = ovanligt eller överraskande inslag. 3 = helt unikt, rekord eller första gången.
+   - kandis (kändisfaktor/elit): 1 = okända aktörer utan maktposition. 2 = lokala profiler eller experter. 3 = makthavare, kändisar eller storföretag.
+   Var ärlig och sträng. Ge inte höga poäng för att avsändaren påstår att något är unikt eller viktigt.
 2. Flagga reklamspråk, möjlig dubblett/återvinning av gammal nyhet, embargo som ännu gäller, och viktiga fakta som saknas (pris, datum, tillgänglighet i Sverige).
 3. Skriv ett nyhetsutkast på svenska:
    - Rubrik: kort och laddad som carup.se. Lockbete, sedan tankstreck (–) eller kolon och detaljen. Gärna pris eller siffra. 20–50 tecken. Inga ord i versaler, högst ett utropstecken. Rubriken får inte lova mer än texten håller.
@@ -27,9 +41,16 @@ Skriv utkastet även när betyget är lågt.`;
 const SCHEMA = {
   type: 'object',
   additionalProperties: false,
-  required: ['score', 'motivering', 'flaggor', 'utkast'],
+  required: ['matris', 'motivering', 'flaggor', 'utkast'],
   properties: {
-    score: { type: 'integer', description: 'Nyhetsvärde 1–5' },
+    matris: {
+      type: 'object', additionalProperties: false,
+      required: MATRIS.map((m) => m.key),
+      properties: Object.fromEntries(MATRIS.map((m) => [m.key, {
+        type: 'object', additionalProperties: false, required: ['poang', 'motivering'],
+        properties: { poang: { type: 'integer', enum: [1, 2, 3] }, motivering: { type: 'string' } },
+      }])),
+    },
     motivering: { type: 'string', description: 'En eller två meningar om varför' },
     flaggor: {
       type: 'object', additionalProperties: false,
@@ -100,7 +121,9 @@ export async function assess(sub, feedback = null) {
   const text = response.content.find((b) => b.type === 'text')?.text;
   if (!text) throw new Error(`Inget svar (stop_reason ${response.stop_reason})`);
   const out = JSON.parse(text);
-  out.score = Math.max(1, Math.min(5, Math.round(out.score)));
+  for (const m of MATRIS) out.matris[m.key].poang = Math.max(1, Math.min(3, Math.round(out.matris[m.key].poang)));
+  out.score = MATRIS.reduce((n, m) => n + out.matris[m.key].poang, 0);
+  out.scoreMax = MATRIS.length * 3;
   out.utkast.slug = String(out.utkast.slug).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80) || 'nyhet';
   out.model = response.model;
   return out;
