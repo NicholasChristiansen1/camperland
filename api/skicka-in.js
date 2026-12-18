@@ -32,7 +32,7 @@ export async function POST(request) {
   const key = process.env.RESEND_API_KEY;
   const to = process.env.SUBMISSIONS_TO;
   if (!key || !to) {
-    return json(503, { message: 'Formuläret är inte i drift ännu. Mejla tills vidare till press@camperland.se med text och bilder.' });
+    return json(503, { message: 'Formuläret är inte i drift ännu. Mejla tills vidare till redaktion@camperland.se med text och bilder.' });
   }
 
   const rows = Object.entries(d).filter(([k]) => !k.startsWith('term') && k !== 'images' && k !== 'website')

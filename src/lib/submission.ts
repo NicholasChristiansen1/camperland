@@ -8,6 +8,6 @@ export const terms = [
   'camperland.se får redigera, korta, översätta och skriva om texten, med hjälp av AI.',
   'Inskick garanterar inte publicering, och redaktionen bestämmer själv vinkel och rubrik.',
   'Ofullständiga inskick, särskilt utan bilder, hanteras inte.',
-  'Betalt eller sponsrat innehåll skickas via annons@camperland.se och märks som annons.',
+  'Betalt eller sponsrat innehåll skickas via redaktion@camperland.se och märks som annons.',
   'Jag har läst integritetspolicyn och godkänner att kontaktuppgifterna sparas för redaktionell kontakt.',
 ];

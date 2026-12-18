@@ -4,11 +4,11 @@ export const site = {
   domain: 'camperland.se',
   publisher: 'Fylls i när utgivningsbevis finns',
   emails: {
-    press: 'press@camperland.se',
-    tips: 'tips@camperland.se',
+    press: 'redaktion@camperland.se',
+    tips: 'redaktion@camperland.se',
     redaktion: 'redaktion@camperland.se',
-    annons: 'annons@camperland.se',
-    info: 'info@camperland.se',
+    annons: 'redaktion@camperland.se',
+    info: 'redaktion@camperland.se',
   },
   facebook: '', // t.ex. https://www.facebook.com/camperland.se
   // Google AdSense: sätt t.ex. 'ca-pub-1234567890123456'. Tom sträng = grå platshållare visas.
