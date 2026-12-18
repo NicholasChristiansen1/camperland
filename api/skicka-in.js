@@ -1,53 +1,64 @@
-// Vercel Function: tar emot inskick från camperland.se/skicka-in.
-// Steg 1 (nu): kontrollerar fälten igen på servern och mejlar inskicket till redaktionen via Resend,
-//   om RESEND_API_KEY och SUBMISSIONS_TO är satta i Vercel. Annars svarar den att formuläret inte är i drift.
-// Steg 2 (nästa): bilduppladdning till Vercel Blob, e-postverifiering med länk, AI-bedömning och utkastlista.
+// Tar emot inskick från camperland.se/skicka-in, sparar dem och mejlar en bekräftelselänk till avsändaren.
+import { json, esc, randomToken, saveSubmission, sendMail, SITE, ID_RE, FREE_MAIL, UNVERIFIED_TTL_DAYS } from './_lib/common.js';
 
-const FREE = ['gmail.com', 'googlemail.com', 'hotmail.com', 'hotmail.se', 'outlook.com', 'outlook.se', 'live.com', 'live.se', 'msn.com', 'yahoo.com', 'yahoo.se', 'icloud.com', 'me.com', 'aol.com', 'gmx.de', 'gmx.net', 'web.de', 'proton.me', 'protonmail.com'];
-const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8' } });
-const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const TEXT_FIELDS = ['type', 'company', 'orgnr', 'name', 'role', 'email', 'phone', 'category', 'language', 'headline', 'body', 'newsvalue', 'facts', 'link', 'embargo'];
+const str = (v, max = 20000) => String(v ?? '').trim().slice(0, max);
 
 export async function POST(request) {
   let d;
   try { d = await request.json(); } catch { return json(400, { message: 'Ogiltigt inskick.' }); }
   if (d.website) return json(200, { message: 'Tack!' }); // honungsfälla för spam
 
+  const id = str(d.id, 64);
+  if (!ID_RE.test(id)) return json(400, { message: 'Ogiltigt inskick.' });
   const press = d.type === 'press';
+  const f = Object.fromEntries(TEXT_FIELDS.map((k) => [k, str(d[k])]));
+  f.type = press ? 'press' : 'tip';
+
   const required = press
     ? ['company', 'orgnr', 'name', 'role', 'email', 'phone', 'category', 'language', 'headline', 'body', 'newsvalue', 'facts', 'link']
     : ['name', 'email', 'phone', 'headline', 'body'];
-  const missing = required.filter((k) => !String(d[k] ?? '').trim());
   const errs = [];
-  if (missing.length) errs.push(`Saknas: ${missing.join(', ')}`);
-  const email = String(d.email ?? '').toLowerCase();
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) errs.push('Ogiltig e-post.');
-  if (press && FREE.includes(email.split('@')[1])) errs.push('Företagsadress krävs för pressmeddelanden.');
-  if (String(d.headline ?? '').length > 120) errs.push('Rubriken är för lång.');
-  if (press && String(d.body ?? '').trim().length < 800) errs.push('Texten är för kort.');
-  const imgs = Array.isArray(d.images) ? d.images : [];
-  if (imgs.length < 1 || imgs.length > 10) errs.push('1–10 bilder krävs.');
+  const missing = required.filter((k) => !f[k]);
+  if (missing.length) errs.push(`Saknas: ${missing.join(', ')}.`);
+  f.email = f.email.toLowerCase();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email)) errs.push('Ogiltig e-post.');
+  if (press && FREE_MAIL.includes(f.email.split('@')[1])) errs.push('Företagsadress krävs för pressmeddelanden.');
+  if (f.headline.length > 120) errs.push('Rubriken är för lång.');
+  if (press && f.body.length < 800) errs.push('Texten är för kort.');
   for (let i = 0; i < 6; i++) if (d[`term${i}`] !== 'on') { errs.push('Alla villkor måste godkännas.'); break; }
+
+  const own = (p, kind) => typeof p === 'string' && p.startsWith(`inskick/${id}/${kind}/`);
+  const images = (Array.isArray(d.images) ? d.images : []).slice(0, 10).filter((im) => own(im?.pathname, 'bild')).map((im) => ({
+    pathname: im.pathname, name: str(im.name, 200), width: Number(im.width) || 0, height: Number(im.height) || 0,
+    size: Number(im.size) || 0, credit: str(im.credit, 200),
+  }));
+  if (images.length < 1) errs.push('Minst en bild krävs.');
+  if (images.some((im) => !im.credit)) errs.push('Ange fotograf eller källa för varje bild.');
+  if (images.length && !images.some((im) => im.width > im.height)) errs.push('Minst en bild måste vara liggande.');
+  const logo = own(d.logo?.pathname, 'logo') ? { pathname: d.logo.pathname, name: str(d.logo.name, 200) } : null;
+  const attachment = own(d.attachment?.pathname, 'bilaga') ? { pathname: d.attachment.pathname, name: str(d.attachment.name, 200) } : null;
+  if (press && !logo) errs.push('Logotyp saknas.');
   if (errs.length) return json(422, { message: errs.join(' ') });
 
-  const key = process.env.RESEND_API_KEY;
-  const to = process.env.SUBMISSIONS_TO;
-  if (!key || !to) {
-    return json(503, { message: 'Formuläret är inte i drift ännu. Mejla tills vidare till redaktion@camperland.se med text och bilder.' });
-  }
+  const sub = {
+    id, ...f, images, logo, attachment,
+    token: randomToken(), status: 'unverified', createdAt: new Date().toISOString(),
+    ip: request.headers.get('x-forwarded-for')?.split(',')[0] ?? null,
+  };
+  await saveSubmission(sub, { ttlDays: UNVERIFIED_TTL_DAYS });
 
-  const rows = Object.entries(d).filter(([k]) => !k.startsWith('term') && k !== 'images' && k !== 'website')
-    .map(([k, v]) => `<tr><th align="left" valign="top">${esc(k)}</th><td style="white-space:pre-wrap">${esc(v)}</td></tr>`).join('');
-  const imgRows = imgs.map((im) => `<li>${esc(im.name)} – ${esc(im.width)}×${esc(im.height)} – foto: ${esc(im.credit)}</li>`).join('');
-  const res = await fetch('https://api.resend.com/emails', {
-    method: 'POST',
-    headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
-    body: JSON.stringify({
-      from: process.env.SUBMISSIONS_FROM ?? 'camperland.se <inskick@mail.camperland.se>',
-      to: [to], reply_to: email,
-      subject: `[${press ? 'Press' : 'Tips'}] ${String(d.headline).slice(0, 120)}`,
-      html: `<table>${rows}</table><h3>Bilder</h3><ul>${imgRows}</ul>`,
-    }),
-  });
-  if (!res.ok) return json(502, { message: 'Kunde inte ta emot inskicket just nu. Försök igen om en stund.' });
-  return json(200, { message: 'Tack! Vi har tagit emot ditt inskick. Redaktionen hör av sig om vi behöver bilderna i full upplösning.' });
+  const link = `${SITE}/api/bekrafta?id=${id}&t=${sub.token}`;
+  try {
+    await sendMail({
+      to: f.email,
+      subject: 'Bekräfta ditt inskick till camperland.se',
+      html: `<p>Hej ${esc(f.name)}!</p><p>Tack för ditt inskick <strong>"${esc(f.headline)}"</strong>. Klicka på länken för att bekräfta din e-postadress, så går inskicket vidare till redaktionen:</p><p><a href="${link}">${link}</a></p><p>Bekräftar du inte inom ${UNVERIFIED_TTL_DAYS} dagar raderas inskicket automatiskt.</p><p>Hälsningar<br>Redaktionen, camperland.se</p>`,
+      text: `Hej ${f.name}!\n\nTack för ditt inskick "${f.headline}". Bekräfta din e-postadress här:\n${link}\n\nBekräftar du inte inom ${UNVERIFIED_TTL_DAYS} dagar raderas inskicket.\n\nRedaktionen, camperland.se`,
+    });
+  } catch (e) {
+    console.error(e);
+    return json(502, { message: 'Vi kunde inte skicka bekräftelsemejlet. Kontrollera adressen och försök igen.' });
+  }
+  return json(200, { message: `Tack! Vi har skickat en bekräftelselänk till ${f.email}. Klicka på den så går inskicket vidare till redaktionen.` });
 }

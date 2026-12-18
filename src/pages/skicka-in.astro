@@ -97,6 +97,7 @@ import { site } from '../site.config';
 </Base>
 
 <script>
+  import { upload } from '@vercel/blob/client';
   import { freeMailDomains, limits } from '../lib/submission';
   const form = document.getElementById('submit-form') as HTMLFormElement;
   const errorsEl = document.getElementById('errors')!;
@@ -182,15 +183,39 @@ import { site } from '../site.config';
     if (errs.length) { errorsEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
 
     const fd = new FormData(form);
-    const payload: Record<string, unknown> = {};
+    const btn = form.querySelector('button[type=submit]') as HTMLButtonElement;
+    btn.disabled = true;
+    const id = crypto.randomUUID();
+    const safe = (n: string) => n.toLowerCase().replace(/[^a-z0-9.]+/g, '-').slice(-80);
+    const send = (kind: string, file: File) =>
+      upload(`inskick/${id}/${kind}/${safe(file.name)}`, file, { access: 'private', handleUploadUrl: '/api/upload', contentType: file.type || undefined });
+    const payload: Record<string, unknown> = { id };
     for (const [k, v] of fd.entries()) if (typeof v === 'string') payload[k] = v;
-    payload.images = images.map((im, i) => ({ name: im.file.name, size: im.file.size, width: im.width, height: im.height, credit: fd.get(`credit${i}`) }));
+    try {
+      statusEl.className = 'form-status ok';
+      statusEl.textContent = 'Laddar upp bilder…';
+      payload.images = await Promise.all(images.map(async (im, i) => {
+        const r = await send('bild', im.file);
+        return { pathname: r.pathname, name: im.file.name, size: im.file.size, width: im.width, height: im.height, credit: fd.get(`credit${i}`) };
+      }));
+      const logo = (document.getElementById('logo') as HTMLInputElement).files?.[0];
+      if (logo && isPress()) payload.logo = { pathname: (await send('logo', logo)).pathname, name: logo.name };
+      const att = (document.getElementById('attachment') as HTMLInputElement).files?.[0];
+      if (att && isPress()) payload.attachment = { pathname: (await send('bilaga', att)).pathname, name: att.name };
+      statusEl.textContent = 'Skickar…';
+    } catch (err) {
+      statusEl.className = 'form-status bad';
+      statusEl.textContent = 'Uppladdningen av filerna misslyckades. Försök igen, eller prova med mindre bilder.';
+      btn.disabled = false;
+      return;
+    }
     try {
       const res = await fetch('/api/skicka-in', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
       const data = await res.json().catch(() => ({}));
       if (res.ok) {
         statusEl.className = 'form-status ok';
         statusEl.textContent = data.message ?? 'Tack! Kolla din inkorg och bekräfta din e-post.';
+        statusEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
         form.reset(); images = []; list.innerHTML = '';
       } else {
         statusEl.className = 'form-status bad';
@@ -200,6 +225,7 @@ import { site } from '../site.config';
       statusEl.className = 'form-status bad';
       statusEl.textContent = 'Kunde inte skicka. Kontrollera uppkopplingen och försök igen.';
     }
+    btn.disabled = false;
   });
 
   applyType();

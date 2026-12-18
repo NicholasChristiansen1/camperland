@@ -27,6 +27,8 @@ const articles = defineCollection({
     example: z.boolean().default(false),
     draft: z.boolean().default(false),
     sponsored: z.boolean().default(false),
+    // Id för inskicket artikeln bygger på (camperland.se/skicka-in)
+    inskick: z.string().optional(),
   }),
 });
 
