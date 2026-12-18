@@ -1,7 +1,7 @@
 // Avsändaren klickar här från bekräftelsemejlet. Inskicket sparas för gott, Claude bedömer det och redaktionen får ett mejl.
 import { waitUntil } from '@vercel/functions';
 import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, listSubmissionIds, sendMail, TO, SITE } from './_lib/common.js';
-import { hardChecks, aiReview, crossCheck, describe, RULES, BEVAKNING } from './_lib/kvalitet.js';
+import { hardChecks, aiReview, crossCheck, describe, RULES, BEVAKNING, realDiff } from './_lib/kvalitet.js';
 import { assess, MATRIS, MATRIS_MIN } from './_lib/ai.js';
 
 export const config = { maxDuration: 300 };
@@ -48,7 +48,7 @@ async function check(sub, ai, others) {
   else {
     const [review, cross] = await Promise.all([aiReview(sub, ai.utkast), crossCheck(sub, ai.utkast)]);
     fails.push(...review, ...cross.fails);
-    sub.avstamning = { forst: cross.forst, svenskaForst: cross.svenskaForst, svenska: cross.svenska, kallor: cross.kallor };
+    sub.avstamning = { forst: cross.forst, svenskaForst: cross.svenskaForst, svenska: cross.svenska, kallor: cross.kallor, utredda: cross.utredda };
   }
   return fails.sort((a, b) => a.nr - b.nr);
 }
@@ -78,6 +78,8 @@ async function processSubmission(sub) {
   if (sub.status !== 'auto_rejected') await notifyEditor(sub).catch((e) => console.error('Mejl till redaktionen misslyckades', e));
 }
 
+// Färg efter totalpoäng i nyhetsstjärnan (ägarens beslut): 1–4 röd, 5–8 orange, 9–13 gul, 14–15 grön.
+const scoreColor = (n) => (n >= 14 ? '#1a9f4a' : n >= 9 ? '#f2b705' : n >= 5 ? '#f08a24' : '#d7261e');
 const C = { brand: '#d7261e', gold: '#f2b705', empty: '#e6e6e6', ok: '#1a7f37', warn: '#b26b00', muted: '#666', line: '#e3e3e3' };
 const ELEMENT_TEXT = {
   tajming: 'Påverkar det JUST NU? Bör läsaren agera snart?',
@@ -97,9 +99,6 @@ function mdToHtml(md) {
     return `<p style="${P}">${lines.map(inline).join('<br>')}</p>`;
   }).join('');
 }
-// En avvikelse räknas bara om det finns en faktisk motsägelse, inte en kommentar om att allt stämmer.
-const realDiff = (t) => t && !/^\s*(inga?|ingen|inte några)\s+(motstridiga|avvikelser|motsägelser|skillnader)/i.test(t);
-
 const box = (inner, extra = '') => `<div style="border:1px solid ${C.line};border-radius:8px;padding:16px 18px;margin:0 0 16px;${extra}">${inner}</div>`;
 const h = (t) => `<p style="margin:0 0 10px;font-size:13px;font-weight:bold;letter-spacing:.06em;text-transform:uppercase;color:${C.muted}">${t}</p>`;
 
@@ -109,25 +108,25 @@ function totalHtml(a) {
   const pass = a.score >= MATRIS_MIN;
   const cells = Array.from({ length: max }, (_, i) => {
     const n = i + 1;
-    const bg = n <= a.score ? (pass ? C.gold : '#f08a80') : C.empty;
+    const bg = n <= a.score ? scoreColor(a.score) : C.empty;
     return `<td style="width:${100 / max}%;height:22px;background:${bg};border-right:2px solid #fff;${n === MATRIS_MIN ? `border-right:3px solid #222;` : ''}"></td>`;
   }).join('');
   const labels = Array.from({ length: max }, (_, i) => `<td style="font-size:11px;color:${i + 1 === MATRIS_MIN ? '#222' : '#aaa'};text-align:right;padding-top:2px;${i + 1 === MATRIS_MIN ? 'font-weight:bold' : ''}">${i + 1 === MATRIS_MIN ? `gräns ${MATRIS_MIN}` : i + 1 === max ? max : ''}</td>`).join('');
   return box(`${h('Nyhetsstjärnan – totalt')}
 <p style="margin:0 0 8px"><span style="font-size:40px;font-weight:900;color:#111">${a.score}</span><span style="font-size:20px;color:${C.muted}"> / ${max} poäng</span>
-&nbsp;<span style="display:inline-block;padding:3px 10px;border-radius:20px;font-size:13px;font-weight:bold;color:#fff;background:${pass ? C.ok : C.brand}">${pass ? 'Godkänd' : 'Under gränsen'}</span></p>
+&nbsp;<span style="display:inline-block;padding:3px 10px;border-radius:20px;font-size:13px;font-weight:bold;color:#fff;background:${scoreColor(a.score)}">${pass ? 'Godkänd' : 'Under gränsen'}</span></p>
 <table style="width:100%;border-collapse:collapse;table-layout:fixed"><tr>${cells}</tr><tr>${labels}</tr></table>
 <p style="margin:10px 0 0;font-size:14px;color:#333">${esc(a.motivering ?? '')}</p>`);
 }
 
 // Varje element i nyhetsstjärnan med stjärnor, stapel och motivering.
-function matrisHtml(m) {
+function matrisHtml(m, color = C.gold) {
   if (!m) return '';
   const rows = MATRIS.map((k) => {
     const p = m[k.key]?.poang ?? 0;
-    const bar = [1, 2, 3].map((n) => `<td style="width:34px;height:10px;background:${n <= p ? C.gold : C.empty};border-right:2px solid #fff"></td>`).join('');
+    const bar = [1, 2, 3].map((n) => `<td style="width:34px;height:10px;background:${n <= p ? color : C.empty};border-right:2px solid #fff"></td>`).join('');
     return `<tr>
-<td style="padding:10px 12px 10px 0;vertical-align:top;width:150px;border-top:1px solid ${C.line}"><strong style="font-size:15px">${esc(k.namn)}</strong><br><span style="font-size:20px;color:${C.gold};letter-spacing:2px">${'★'.repeat(p)}</span><span style="font-size:20px;color:#ccc;letter-spacing:2px">${'★'.repeat(3 - p)}</span><br><table style="border-collapse:collapse;margin-top:2px"><tr>${bar}</tr></table></td>
+<td style="padding:10px 12px 10px 0;vertical-align:top;width:150px;border-top:1px solid ${C.line}"><strong style="font-size:15px">${esc(k.namn)}</strong><br><span style="font-size:20px;color:${color};letter-spacing:2px">${'★'.repeat(p)}</span><span style="font-size:20px;color:#ccc;letter-spacing:2px">${'★'.repeat(3 - p)}</span><br><table style="border-collapse:collapse;margin-top:2px"><tr>${bar}</tr></table></td>
 <td style="padding:10px 0;vertical-align:top;border-top:1px solid ${C.line}"><span style="font-size:12px;color:${C.muted}">${esc(ELEMENT_TEXT[k.key] ?? '')}</span><br><span style="font-size:14px;color:#222">${esc(m[k.key]?.motivering ?? '')}</span></td>
 </tr>`;
   }).join('');
@@ -157,7 +156,8 @@ function avstamningHtml(a) {
   }).join('');
   const first = a.svenskaForst || !a.svenska?.length;
   const other = a.kallor?.length ? `<p style="margin:12px 0 0;font-size:13px;color:#333"><strong>Övriga källor:</strong> ${a.kallor.map((k) => `<a href="${esc(k.url)}" style="color:${C.brand}">${esc(k.sajt || k.titel || k.url)}</a>${realDiff(k.avvikelser) ? ` <span style="color:${C.warn}">(⚠ ${esc(k.avvikelser)})</span>` : ''}`).join(' · ')}</p>` : '';
-  return box(`${h('Avstämning mot dina sex sajter')}${first ? `<p style="margin:0 0 8px;font-size:14px"><strong style="color:${C.ok}">camperland.se är först</strong> – ingen av sajterna har skrivit om detta ännu.</p>` : ''}<table style="width:100%;border-collapse:collapse">${rows}</table>${other}`);
+  const utr = (a.utredda ?? []).length ? `<div style="margin-top:14px;padding-top:12px;border-top:1px solid ${C.line}"><p style="margin:0 0 6px;font-size:13px;font-weight:bold">Utredda avvikelser</p>${a.utredda.map((u) => `<p style="margin:0 0 8px;font-size:13px">${u.slutsats === 'utkastet_stammer' ? `<span style="color:${C.ok};font-weight:bold">✓ Utkastet stämmer</span>` : u.slutsats === 'kallan_stammer' ? `<span style="color:${C.brand};font-weight:bold">✗ Utkastet var fel</span>` : `<span style="color:${C.warn};font-weight:bold">? Oklart, uppgiften ströks</span>`} · ${esc(u.kalla)}: ${esc(u.text)}<br><span style="color:#333">${esc(u.forklaring)}</span>${u.kallor?.length ? `<br>${u.kallor.map((k) => `<a href="${esc(k.url)}" style="color:${C.brand}">${esc(k.titel || k.url)}</a>`).join(' · ')}` : ''}</p>`).join('')}</div>` : '';
+  return box(`${h('Avstämning mot sex externa sajter')}${first ? `<p style="margin:0 0 8px;font-size:14px"><strong style="color:${C.ok}">camperland.se är först</strong> – ingen av sajterna har skrivit om detta ännu.</p>` : ''}<table style="width:100%;border-collapse:collapse">${rows}</table>${other}${utr}`);
 }
 
 export function renderEditorMail(sub) {
@@ -179,7 +179,7 @@ ${u ? box(`${h('Utkast')}<p style="font-size:12px;text-transform:uppercase;color
 <h1 style="font-size:28px;line-height:1.15;margin:4px 0 10px">${esc(u.title)}</h1><p style="font-size:17px;font-weight:bold;margin:0 0 12px">${esc(u.lead)}</p><p style="font-size:16px;line-height:1.55;margin:0 0 12px">${bodyHtml}</p>
 <p style="font-size:13px;color:${C.muted};margin:8px 0 0">Bildtext: ${esc(u.image_caption)}</p>`, 'border-width:2px;border-color:#111') : ''}
 <div style="background:#111;color:#fff;border-radius:8px;padding:14px 18px;margin:0 0 16px;font-size:15px"><strong>Publicera:</strong> säg till Claude: <em style="color:${C.gold}">publicera inskick ${sub.id.slice(0, 8)}</em>. Vill du ändra något, skriv vad.</div>
-${a.error ? '' : totalHtml(a) + matrisHtml(a.matris)}
+${a.error ? '' : totalHtml(a) + matrisHtml(a.matris, scoreColor(a.score))}
 ${avstamningHtml(sub.avstamning)}
 ${reglerHtml(sub)}
 ${flags.length ? box(`${h('Att tänka på')}<p style="margin:0;color:${C.warn};font-size:14px">${esc(flags.join(' · '))}</p>`) : ''}
