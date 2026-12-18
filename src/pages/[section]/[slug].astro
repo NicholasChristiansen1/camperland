@@ -1,0 +1,14 @@
+---
+import ArticleView from '../../views/ArticleView.astro';
+import { getArticles, slugOf } from '../../lib/articles';
+import { sections, type SectionKey } from '../../i18n/config';
+export async function getStaticPaths() {
+  const list = await getArticles('sv');
+  return list.map((article) => ({
+    params: { section: sections[article.data.section as SectionKey].slug.sv, slug: slugOf(article) },
+    props: { article },
+  }));
+}
+const { article } = Astro.props;
+---
+<ArticleView article={article} />

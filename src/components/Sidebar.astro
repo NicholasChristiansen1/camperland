@@ -1,0 +1,28 @@
+---
+import AdSlot from './AdSlot.astro';
+import { articlePath, mostRead, type Article } from '../lib/articles';
+import { t, type Lang } from '../i18n/config';
+interface Props { lang: Lang; all: Article[] }
+const { lang, all } = Astro.props;
+const popular = mostRead(all, 5);
+const picks = all.filter((a) => a.data.pick).slice(0, 5);
+const tests = all.filter((a) => a.data.section === 'tester').slice(0, 5);
+const guides = all.filter((a) => a.data.section === 'kopguider' || a.data.section === 'nyborjarskolan').slice(0, 5);
+---
+<aside class="side">
+  <h2>{t(lang, 'home.popular')}</h2>
+  <ol>{popular.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ol>
+  <AdSlot pos="sidebar" lang={lang} />
+  {picks.length > 0 && (<>
+    <h2>{t(lang, 'home.picks')}</h2>
+    <ul>{picks.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ul>
+  </>)}
+  {tests.length > 0 && (<>
+    <h2>{t(lang, 'home.tests')}</h2>
+    <ul>{tests.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ul>
+  </>)}
+  {guides.length > 0 && (<>
+    <h2>{t(lang, 'home.guides')}</h2>
+    <ul>{guides.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ul>
+  </>)}
+</aside>

@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config';
+---
+<Base lang="sv" title="Om camperland.se">
+  <div class="page">
+    <h1>Om camperland.se</h1>
+    <p>camperland.se är en oberoende nyhetssajt för alla som reser med husbil, campervan eller husvagn. Vi skriver om nya modeller, prylar, regler, priser och resmål, varje dag och gratis att läsa. Sajten finansieras med annonser.</p>
+    <p>Redaktionen använder AI som hjälp för att sammanfatta och översätta pressmaterial. Varje text granskas och publiceras av en människa. Texter som bygger på pressmeddelanden anger källan.</p>
+    <h2>Kontakt</h2>
+    <ul>
+      <li>Redaktionen och rättelser: <a href={`mailto:${site.emails.redaktion}`}>{site.emails.redaktion}</a></li>
+      <li>Pressmeddelanden och tips: <a href="/skicka-in">camperland.se/skicka-in</a></li>
+      <li>Annonser: <a href={`mailto:${site.emails.annons}`}>{site.emails.annons}</a></li>
+      <li>Övrigt: <a href={`mailto:${site.emails.info}`}>{site.emails.info}</a></li>
+    </ul>
+    <p>Ansvarig utgivare: {site.publisher}</p>
+  </div>
+</Base>

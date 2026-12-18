@@ -1,0 +1,9 @@
+---
+// Tysk startsida på /de. Byggs först när 'de' finns i liveLangs (src/i18n/config.ts).
+import Home from '../../views/Home.astro';
+import { liveLangs } from '../../i18n/config';
+export function getStaticPaths() {
+  return liveLangs.includes('de') ? [{ params: { home: undefined } }] : [];
+}
+---
+<Home lang="de" />

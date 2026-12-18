@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { site } from '../site.config';
+import { t, type Lang, type SectionKey } from '../i18n/config';
+interface Props {
+  lang: Lang; title?: string; description?: string; current?: SectionKey;
+  image?: string; type?: 'website' | 'article'; alternates?: { lang: Lang; href: string }[];
+}
+const { lang, title, description = t(lang, 'site.description'), current, image, type = 'website', alternates = [] } = Astro.props;
+const fullTitle = title ? `${title} | camperland` : `camperland – ${t(lang, 'site.tagline')}`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.href, Astro.site)} />)}
+    <meta property="og:site_name" content="camperland" />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title ?? fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {site.adsenseClient && (
+      <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossorigin="anonymous"></script>
+    )}
+  </head>
+  <body>
+    <Header lang={lang} current={current} />
+    <main class="wrap"><slot /></main>
+    <Footer lang={lang} />
+  </body>
+</html>

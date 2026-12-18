@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import Feed from '../components/Feed.astro';
+import Sidebar from '../components/Sidebar.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getArticles, articlePath } from '../lib/articles';
+import { sections, t, type Lang, type SectionKey } from '../i18n/config';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const all = await getArticles(lang);
+const [top, ...rest] = all;
+---
+<Base lang={lang}>
+  <AdSlot pos="top" lang={lang} />
+  <div class="grid">
+    <div>
+      {top && (
+        <article class="top-story">
+          <a href={articlePath(top)}>
+            {top.data.image && <img src={top.data.image} alt={top.data.imageAlt ?? ''} />}
+            <span class="kicker">{sections[top.data.section as SectionKey].label[lang]}</span>
+            <h2>{top.data.title}</h2>
+            <p>{top.data.lead}</p>
+          </a>
+        </article>
+      )}
+      <Feed lang={lang} items={rest} title={t(lang, 'home.latest')} />
+    </div>
+    <Sidebar lang={lang} all={all} />
+  </div>
+</Base>

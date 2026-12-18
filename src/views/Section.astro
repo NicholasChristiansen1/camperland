@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Feed from '../components/Feed.astro';
+import Sidebar from '../components/Sidebar.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { getArticles } from '../lib/articles';
+import { sections, t, type Lang, type SectionKey } from '../i18n/config';
+interface Props { lang: Lang; section: SectionKey }
+const { lang, section } = Astro.props;
+const all = await getArticles(lang);
+const items = all.filter((a) => a.data.section === section);
+const def = sections[section];
+---
+<Base lang={lang} title={def.label[lang]} current={section}>
+  <AdSlot pos="top" lang={lang} />
+  <div class="grid">
+    <div>
+      <div class="section-head">
+        <h1>{def.label[lang]}</h1>
+        {def.subs && <div class="subs">{def.subs[lang].map((s) => <span>{s}</span>)}</div>}
+      </div>
+      {items.length ? <Feed lang={lang} items={items} showSection={false} /> : <p>{t(lang, 'empty.section')}</p>}
+    </div>
+    <Sidebar lang={lang} all={all} />
+  </div>
+</Base>

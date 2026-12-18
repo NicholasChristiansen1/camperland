@@ -1,0 +1,16 @@
+---
+import { site } from '../site.config';
+import { t, type Lang } from '../i18n/config';
+interface Props { pos: 'top' | 'sidebar' | 'feed' | 'article'; lang: Lang }
+const { pos: slot, lang } = Astro.props;
+const slotId = site.adSlots[slot];
+const live = Boolean(site.adsenseClient && slotId);
+---
+{live ? (
+  <div class={`ad ad-${slot} live`}>
+    <ins class="adsbygoogle" style="display:block" data-ad-client={site.adsenseClient} data-ad-slot={slotId} data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+) : (
+  <div class={`ad ad-${slot}`} data-label={t(lang, 'ad.label')} aria-hidden="true">{slot}</div>
+)}

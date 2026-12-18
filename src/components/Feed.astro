@@ -1,0 +1,35 @@
+---
+import AdSlot from './AdSlot.astro';
+import { articlePath, fmtTime, fmtDay, groupByDay, type Article } from '../lib/articles';
+import { sections, t, type Lang, type SectionKey } from '../i18n/config';
+interface Props { lang: Lang; items: Article[]; title?: string; adEvery?: number; showSection?: boolean }
+const { lang, items, title, adEvery = 10, showSection = true } = Astro.props;
+let count = 0;
+const groups = groupByDay(items);
+---
+<section class="feed">
+  {title && <h2 class="block-title">{title}</h2>}
+  {groups.map((g) => (
+    <>
+      <div class="day">{fmtDay(g.date, lang)}</div>
+      <ul>
+        {g.items.map((a) => {
+          count++;
+          return (
+            <>
+              <li>
+                <time datetime={a.data.date.toISOString()}>{fmtTime(a.data.date, lang)}</time>
+                <div>
+                  {a.data.example && <span class="tag example">{t(lang, 'article.example')}</span>}
+                  {showSection && <span class="tag">{sections[a.data.section as SectionKey].label[lang]}</span>}
+                  <a href={articlePath(a)}>{a.data.title}</a>
+                </div>
+              </li>
+              {count % adEvery === 0 && <li style="display:block;border:0"><AdSlot pos="feed" lang={lang} /></li>}
+            </>
+          );
+        })}
+      </ul>
+    </>
+  ))}
+</section>

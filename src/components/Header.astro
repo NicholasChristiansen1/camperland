@@ -1,0 +1,17 @@
+---
+import { sections, sectionKeys, sectionPath, pagePath, homePath, t, type Lang, type SectionKey } from '../i18n/config';
+interface Props { lang: Lang; current?: SectionKey }
+const { lang, current } = Astro.props;
+const menu = sectionKeys.filter((k) => sections[k].inMenu);
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href={homePath(lang)}>camper<span>land</span><small>{t(lang, 'site.tagline')}</small></a>
+    <nav class="nav" aria-label="Huvudmeny">
+      {menu.map((k) => (
+        <a href={sectionPath(lang, k)} aria-current={k === current ? 'page' : undefined}>{sections[k].label[lang]}</a>
+      ))}
+    </nav>
+    <a class="tips-btn" href={pagePath(lang, 'submit')}>{t(lang, 'nav.tips')}</a>
+  </div>
+</header>

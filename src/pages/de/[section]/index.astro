@@ -1,0 +1,10 @@
+---
+import Section from '../../../views/Section.astro';
+import { sections, sectionKeys, liveLangs } from '../../../i18n/config';
+export function getStaticPaths() {
+  if (!liveLangs.includes('de')) return [];
+  return sectionKeys.map((key) => ({ params: { section: sections[key].slug.de }, props: { key } }));
+}
+const { key } = Astro.props;
+---
+<Section lang="de" section={key} />

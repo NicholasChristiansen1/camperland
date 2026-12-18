@@ -1,0 +1,9 @@
+---
+import Section from '../../views/Section.astro';
+import { sections, sectionKeys } from '../../i18n/config';
+export function getStaticPaths() {
+  return sectionKeys.map((key) => ({ params: { section: sections[key].slug.sv }, props: { key } }));
+}
+const { key } = Astro.props;
+---
+<Section lang="sv" section={key} />

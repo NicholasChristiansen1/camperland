@@ -1,0 +1,206 @@
+---
+import Base from '../layouts/Base.astro';
+import { categories, languagesIn, limits, terms } from '../lib/submission';
+import { site } from '../site.config';
+---
+<Base lang="sv" title="Skicka in pressmeddelande eller tips" description="Skicka pressmeddelanden och nyhetstips till camperland.se. Kompletta inskick med text och pressbilder publiceras snabbast.">
+  <div class="page">
+    <h1>Skicka in pressmeddelande eller tips</h1>
+    <p>Vi tar emot pressmeddelanden och nyhetstips via det här formuläret. Kompletta inskick, med hela texten och pressbilder, hanteras först. Alla fält är obligatoriska om inget annat står.</p>
+    <ol class="steps">
+      <li>Fyll i formuläret, klistra in texten och ladda upp bilderna.</li>
+      <li>Bekräfta din e-post via länken du får. Overifierade inskick raderas efter 7 dagar.</li>
+      <li>Redaktionen granskar inskicket och skriver en nyhet.</li>
+      <li>Du får ett mejl med länk när nyheten är publicerad.</li>
+    </ol>
+
+    <form id="submit-form" novalidate>
+      <div class="type-switch" role="radiogroup" aria-label="Typ av inskick">
+        <label><input type="radio" name="type" value="press" checked /> Pressmeddelande <span class="hint">(företag)</span></label>
+        <label><input type="radio" name="type" value="tip" /> Läsartips <span class="hint">(privatperson)</span></label>
+      </div>
+
+      <fieldset>
+        <legend>Avsändare</legend>
+        <div class="row2 press-only">
+          <div><label for="company">Företag</label><input id="company" name="company" type="text" required data-press /></div>
+          <div><label for="orgnr">Organisationsnummer</label><input id="orgnr" name="orgnr" type="text" placeholder="556677-8899" required data-press pattern="^\d{6}-?\d{4}$" /></div>
+        </div>
+        <div class="row2">
+          <div><label for="name">För- och efternamn</label><input id="name" name="name" type="text" required autocomplete="name" /></div>
+          <div class="press-only"><label for="role">Roll</label><input id="role" name="role" type="text" required data-press placeholder="t.ex. Marknadschef" /></div>
+        </div>
+        <div class="row2">
+          <div><label for="email">E-post <span class="hint">(verifieras)</span></label><input id="email" name="email" type="email" required autocomplete="email" /></div>
+          <div><label for="phone">Telefon</label><input id="phone" name="phone" type="tel" required autocomplete="tel" /></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Nyheten</legend>
+        <div class="row2 press-only">
+          <div><label for="category">Kategori</label>
+            <select id="category" name="category" required data-press><option value="">Välj…</option>{categories.map((c) => <option>{c}</option>)}</select></div>
+          <div><label for="language">Språk</label>
+            <select id="language" name="language" required data-press>{languagesIn.map((l) => <option>{l}</option>)}</select></div>
+        </div>
+        <label for="headline">Rubrik <span class="hint">(max {limits.headlineMax} tecken)</span></label>
+        <input id="headline" name="headline" type="text" maxlength={limits.headlineMax} required />
+        <label for="body"><span class="press-only">Pressmeddelandet, hela texten inklistrad <span class="hint">(minst {limits.bodyMin} tecken, bara länk eller PDF godtas inte)</span></span><span class="tip-only" hidden>Beskriv ditt tips</span></label>
+        <textarea id="body" name="body" required></textarea>
+        <div class="hint" id="body-count" style="font-size:13px;color:#666"></div>
+        <div class="press-only">
+          <label for="newsvalue">Nyhetsvärde <span class="hint">(2–3 meningar: varför är det här intressant för husbilsägare i Sverige?)</span></label>
+          <textarea id="newsvalue" name="newsvalue" required data-press style="min-height:90px"></textarea>
+          <label for="facts">Fakta <span class="hint">(pris i SEK eller EUR, tillgänglighet i Sverige, datum, återförsäljare)</span></label>
+          <textarea id="facts" name="facts" required data-press style="min-height:90px"></textarea>
+          <div class="row2">
+            <div><label for="link">Länk <span class="hint">(produktsida eller original)</span></label><input id="link" name="link" type="url" required data-press placeholder="https://" /></div>
+            <div><label for="embargo">Embargo <span class="hint">(frivilligt)</span></label><input id="embargo" name="embargo" type="datetime-local" /></div>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Bilder</legend>
+        <p class="hint" style="font-size:14px;margin:0">
+          {limits.imagesMin}–{limits.imagesMax} bilder, JPG, PNG eller WebP, minst {limits.imageMinWidth} px breda och högst 15 MB.
+          Huvudbilden helst 2400×1350 px (16:9). Minst en liggande bild. Inga logotyper, collage eller text över bilden som huvudbild.
+          Ange fotograf eller bildkälla för varje bild.
+        </p>
+        <label for="images">Pressbilder</label>
+        <input id="images" name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple required />
+        <div id="image-list" class="thumbs"></div>
+        <div class="press-only">
+          <label for="logo">Logotyp <span class="hint">(SVG eller PNG i hög upplösning)</span></label>
+          <input id="logo" name="logo" type="file" accept="image/svg+xml,image/png" required data-press />
+          <label for="attachment">Bilaga <span class="hint">(frivillig: originalet som Word eller PDF)</span></label>
+          <input id="attachment" name="attachment" type="file" accept=".pdf,.doc,.docx,application/pdf" />
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Villkor</legend>
+        {terms.map((text, i) => (
+          <label class="check"><input type="checkbox" name={`term${i}`} required /> <span>{i === 5 ? <>Jag har läst <a href="/integritetspolicy" target="_blank">integritetspolicyn</a> och godkänner att kontaktuppgifterna sparas för redaktionell kontakt.</> : text}</span></label>
+        ))}
+      </fieldset>
+
+      <!-- Plats för spamskydd (Cloudflare Turnstile) när det kopplas in -->
+      <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true" />
+      <div id="errors" class="err" role="alert"></div>
+      <button class="btn" type="submit">Skicka in</button>
+      <div id="status" class="form-status" role="status"></div>
+    </form>
+    <p style="font-size:14px;color:#666;margin-top:24px">Betalt eller sponsrat innehåll? Kontakta <a href={`mailto:${site.emails.annons}`}>{site.emails.annons}</a>.</p>
+  </div>
+</Base>
+
+<script>
+  import { freeMailDomains, limits } from '../lib/submission';
+  const form = document.getElementById('submit-form') as HTMLFormElement;
+  const errorsEl = document.getElementById('errors')!;
+  const statusEl = document.getElementById('status')!;
+  const imagesInput = document.getElementById('images') as HTMLInputElement;
+  const list = document.getElementById('image-list')!;
+  const body = document.getElementById('body') as HTMLTextAreaElement;
+  const count = document.getElementById('body-count')!;
+  type Img = { file: File; width: number; height: number };
+  let images: Img[] = [];
+
+  const isPress = () => (form.elements.namedItem('type') as RadioNodeList).value === 'press';
+
+  function applyType() {
+    const press = isPress();
+    document.querySelectorAll<HTMLElement>('.press-only').forEach((el) => (el.hidden = !press));
+    document.querySelectorAll<HTMLElement>('.tip-only').forEach((el) => (el.hidden = press));
+    document.querySelectorAll<HTMLInputElement>('[data-press]').forEach((el) => (el.required = press));
+    updateCount();
+  }
+  form.querySelectorAll('input[name=type]').forEach((r) => r.addEventListener('change', applyType));
+
+  function updateCount() {
+    const n = body.value.trim().length;
+    count.textContent = isPress() ? `${n} / minst ${limits.bodyMin} tecken` : `${n} tecken`;
+  }
+  body.addEventListener('input', updateCount);
+
+  const readSize = (file: File) => new Promise<Img>((resolve) => {
+    const url = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => { resolve({ file, width: img.naturalWidth, height: img.naturalHeight }); URL.revokeObjectURL(url); };
+    img.onerror = () => resolve({ file, width: 0, height: 0 });
+    img.src = url;
+  });
+
+  imagesInput.addEventListener('change', async () => {
+    images = await Promise.all([...(imagesInput.files ?? [])].map(readSize));
+    list.innerHTML = '';
+    images.forEach((im, i) => {
+      const div = document.createElement('div');
+      const thumb = document.createElement('img');
+      thumb.src = URL.createObjectURL(im.file);
+      const info = document.createElement('div');
+      info.textContent = `${im.width}×${im.height}`;
+      const credit = document.createElement('input');
+      credit.type = 'text'; credit.name = `credit${i}`; credit.placeholder = 'Foto/källa'; credit.required = true;
+      div.append(thumb, info, credit);
+      list.append(div);
+    });
+  });
+
+  function validate(): string[] {
+    const errs: string[] = [];
+    const fd = new FormData(form);
+    form.querySelectorAll<HTMLInputElement>('input[required], textarea[required], select[required]').forEach((el) => {
+      if (el.closest('[hidden]')) return;
+      if (el.type === 'checkbox' ? !el.checked : el.type === 'file' ? !el.files?.length : !el.value.trim()) {
+        const label = el.type === 'checkbox' ? 'Alla villkor måste godkännas' : (form.querySelector(`label[for="${el.id}"]`)?.textContent?.split('(')[0].trim() ?? el.placeholder ?? el.name);
+        if (!errs.includes(`Fyll i: ${label}`) && !errs.includes(label)) errs.push(el.type === 'checkbox' ? label : `Fyll i: ${label}`);
+      } else if (!el.checkValidity()) {
+        errs.push(`Kontrollera fältet: ${form.querySelector(`label[for="${el.id}"]`)?.textContent?.split('(')[0].trim() ?? el.name}`);
+      }
+    });
+    const email = String(fd.get('email') ?? '').toLowerCase();
+    if (isPress() && freeMailDomains.includes(email.split('@')[1] ?? '')) errs.push('Pressmeddelanden måste skickas från en företagsadress, inte Gmail, Hotmail eller liknande.');
+    if (isPress() && body.value.trim().length < limits.bodyMin) errs.push(`Pressmeddelandet måste vara minst ${limits.bodyMin} tecken. Klistra in hela texten.`);
+    if (images.length < limits.imagesMin) errs.push('Ladda upp minst en bild.');
+    if (images.length > limits.imagesMax) errs.push(`Högst ${limits.imagesMax} bilder.`);
+    images.forEach((im) => {
+      if (im.file.size > limits.imageMaxBytes) errs.push(`${im.file.name} är större än 15 MB.`);
+      if (isPress() && im.width < limits.imageMinWidth) errs.push(`${im.file.name} är ${im.width} px bred, minst ${limits.imageMinWidth} px krävs.`);
+    });
+    if (images.length && !images.some((im) => im.width > im.height)) errs.push('Minst en bild måste vara liggande (den blir artikelns toppbild).');
+    return errs;
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    statusEl.className = 'form-status';
+    const errs = validate();
+    errorsEl.innerHTML = errs.length ? `<strong>Inskicket är inte komplett:</strong><ul>${errs.map((x) => `<li>${x}</li>`).join('')}</ul>` : '';
+    if (errs.length) { errorsEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
+
+    const fd = new FormData(form);
+    const payload: Record<string, unknown> = {};
+    for (const [k, v] of fd.entries()) if (typeof v === 'string') payload[k] = v;
+    payload.images = images.map((im, i) => ({ name: im.file.name, size: im.file.size, width: im.width, height: im.height, credit: fd.get(`credit${i}`) }));
+    try {
+      const res = await fetch('/api/skicka-in', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok) {
+        statusEl.className = 'form-status ok';
+        statusEl.textContent = data.message ?? 'Tack! Kolla din inkorg och bekräfta din e-post.';
+        form.reset(); images = []; list.innerHTML = '';
+      } else {
+        statusEl.className = 'form-status bad';
+        statusEl.textContent = data.message ?? 'Något gick fel. Försök igen senare.';
+      }
+    } catch {
+      statusEl.className = 'form-status bad';
+      statusEl.textContent = 'Kunde inte skicka. Kontrollera uppkopplingen och försök igen.';
+    }
+  });
+
+  applyType();
+</script>

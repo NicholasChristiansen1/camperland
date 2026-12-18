@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config';
+---
+<Base lang="sv" title="Annonsera på camperland.se">
+  <div class="page">
+    <h1>Annonsera på camperland.se</h1>
+    <p>camperland.se når svenska husbils-, campervan- och husvagnsägare varje dag med korta nyheter, köpguider och tips om ställplatser. Våra läsare är mitt i köpbeslut om fordon, tillbehör, försäkringar och resor.</p>
+    <h2>Annonsformat</h2>
+    <ul>
+      <li><strong>Toppbanner</strong> 980×240 (mobil 320×320) på startsidan, vinjetter och artiklar</li>
+      <li><strong>Sidobanner</strong> 300×600 bredvid nyhetsflödet</li>
+      <li><strong>Banner i flödet</strong> 640×360 mellan nyheterna</li>
+      <li><strong>Partnerpaket</strong> för handlare, verkstäder och tillverkare: synlighet i köpguider och temasidor</li>
+      <li><strong>Annonssamarbete</strong>: sponsrade artiklar, alltid tydligt märkta som annons</li>
+    </ul>
+    <p>Mediakit och priser skickas på förfrågan: <a href={`mailto:${site.emails.annons}`}>{site.emails.annons}</a></p>
+  </div>
+</Base>

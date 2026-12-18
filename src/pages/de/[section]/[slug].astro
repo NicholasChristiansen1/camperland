@@ -1,0 +1,15 @@
+---
+import ArticleView from '../../../views/ArticleView.astro';
+import { getArticles, slugOf } from '../../../lib/articles';
+import { sections, liveLangs, type SectionKey } from '../../../i18n/config';
+export async function getStaticPaths() {
+  if (!liveLangs.includes('de')) return [];
+  const list = await getArticles('de');
+  return list.map((article) => ({
+    params: { section: sections[article.data.section as SectionKey].slug.de, slug: slugOf(article) },
+    props: { article },
+  }));
+}
+const { article } = Astro.props;
+---
+<ArticleView article={article} />

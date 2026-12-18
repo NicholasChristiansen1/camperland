@@ -1,0 +1,30 @@
+---
+import { sections, sectionKeys, sectionPath, pagePath, t, type Lang } from '../i18n/config';
+import { site } from '../site.config';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <h3>camperland.se</h3>
+      <p>{t(lang, 'site.tagline')}.</p>
+      <p>{t(lang, 'footer.publisher')}: {site.publisher}</p>
+    </div>
+    <div>
+      <h3>{t(lang, 'nav.more')}</h3>
+      <ul>{sectionKeys.map((k) => <li><a href={sectionPath(lang, k)}>{sections[k].label[lang]}</a></li>)}</ul>
+    </div>
+    <div>
+      <h3>Kontakt</h3>
+      <ul>
+        <li><a href={pagePath(lang, 'submit')}>{t(lang, 'footer.submit')}</a></li>
+        <li><a href={pagePath(lang, 'advertise')}>{t(lang, 'footer.advertise')}</a></li>
+        <li><a href={pagePath(lang, 'about')}>{t(lang, 'footer.about')}</a></li>
+        <li><a href={pagePath(lang, 'privacy')}>{t(lang, 'footer.privacy')}</a></li>
+        <li><a href={`mailto:${site.emails.redaktion}`}>{site.emails.redaktion}</a></li>
+        {site.facebook && <li><a href={site.facebook}>Facebook</a></li>}
+      </ul>
+    </div>
+  </div>
+</footer>
