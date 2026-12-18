@@ -10,7 +10,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const SITE = process.env.SITE_URL ?? 'https://camperland.se';
-const env = fs.existsSync('.env.local') ? Object.fromEntries(fs.readFileSync('.env.local', 'utf8').split('\n').filter((l) => l.includes('=')).map((l) => { const i = l.indexOf('='); return [l.slice(0, i).trim(), l.slice(i + 1).trim().replace(/^"|"$/g, '')]; })) : {};
+const envFile = ['.admin-token.local', '.env.local'].find((f) => fs.existsSync(f));
+const env = envFile ? Object.fromEntries(fs.readFileSync(envFile, 'utf8').split('\n').filter((l) => l.includes('=')).map((l) => { const i = l.indexOf('='); return [l.slice(0, i).trim(), l.slice(i + 1).trim().replace(/^"|"$/g, '')]; })) : {};
 const TOKEN = process.env.ADMIN_TOKEN ?? env.ADMIN_TOKEN;
 if (!TOKEN) { console.error('ADMIN_TOKEN saknas. Kör: vercel env pull .env.local --environment production'); process.exit(1); }
 const H = { authorization: `Bearer ${TOKEN}` };
