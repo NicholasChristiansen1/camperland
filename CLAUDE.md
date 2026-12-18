@@ -20,3 +20,10 @@ Hantera inskick med `node scripts/inskick.mjs` (kräver `.admin-token.local` med
 - `list` / `show <id>` – id kan vara de 8 första tecknen.
 - När ägaren säger "publicera inskick <id>": `publish <id>` skriver artikeln och bilden, `npm run build`, committa, pusha, `vercel deploy --prod`, och därefter `notify <id> <url>` så att avsändaren får länken.
 - `reject <id>` – avslå.
+
+## Bevakning, godkännande och schemaläggning (mål: ca 50 artiklar i veckan)
+- `api/bevaka.js` (Vercel Cron 05, 10, 15 UTC): Claude söker nya nyheter hos förstahandskällor (`KALLOR` i `api/_lib/bevakning.js`: tillverkare, HRF, CIVD, myndigheter, återkallelser, mässor). Konkurrenter är aldrig källor. Varje ny adress hämtas med web_fetch och går som inskick av typen `redaktion` genom samma AI-granskare och 13 regler. Bild krävs inte för `redaktion` (sätt REDAKTION_KRAVER_BILD=1 för att kräva). Tak: BEVAKA_MAX_PER_DAG (standard 20).
+- Mejlet [Klar för godkännande] har knappen "Granska och godkänn" (`api/granska.js`): ägaren kan ändra rubrik, ingress och text och godkänner med en knapp. Artikeln sparas i Blob (`artiklar/<id>.json`) på nästa lediga publiceringstid.
+- Publiceringstider: PUBLISH_SLOTS (standard 07, 09, 11, 13, 15, 17, 19 svensk tid), tidigast LAUNCH_AT (standard 2026-12-28 07:00). `src/content.config.ts` läser Blob-artiklarna vid bygget och tar bara med de vars tid passerat. Markdown-artiklar med framtida `date` döljs på samma sätt.
+- `api/publicera.js` (Vercel Cron 06–18 UTC varannan timme) bygger om sajten via Vercels API när en tid passerats och mejlar avsändaren länken. Kräver VERCEL_TOKEN i Vercel (skapas av ägaren).
+- `node scripts/inskick.mjs bevaka [dagar] [max]` kör bevakningen direkt, `tips <url> [källa]` granskar en egen källa, `ko` visar schemat.

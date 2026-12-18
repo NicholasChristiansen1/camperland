@@ -5,6 +5,9 @@
 //   node scripts/inskick.mjs publish <id>        skriver artikeln + bild till repot (sedan: bygg, commit, push, deploy)
 //   node scripts/inskick.mjs notify <id> <url>   markerar som publicerad och mejlar avsändaren
 //   node scripts/inskick.mjs reject <id>
+//   node scripts/inskick.mjs bevaka [dagar] [max]  kör bevakningen av förstahandskällor nu
+//   node scripts/inskick.mjs tips <url> [källa]   granska en nyhet från en förstahandskälla
+//   node scripts/inskick.mjs ko                   godkända artiklar och deras publiceringstider
 // Kräver ADMIN_TOKEN (hämtas med: vercel env pull .env.local --environment production).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -69,8 +72,17 @@ if (cmd === 'list') {
 } else if (cmd === 'notify') {
   const s = await (await api(`action=get&id=${id}`)).json();
   console.log(await post({ action: 'published', id: s.id, url: arg, title: process.argv[5] }));
+} else if (cmd === 'bevaka') {
+  // Startar bevakningen direkt: node scripts/inskick.mjs bevaka [dagar bakåt] [max antal]
+  console.log(await post({ action: 'bevaka', dagar: Number(id) || 2, max: Number(arg) || undefined }));
+} else if (cmd === 'tips') {
+  // Egen nyhet från en förstahandskälla: node scripts/inskick.mjs tips <url> [källans namn]
+  console.log(await post({ action: 'redaktion', url: id, kalla: arg }));
+} else if (cmd === 'ko') {
+  const { items } = await (await api('action=ko')).json();
+  for (const i of items) console.log(`${i.id}  ${i.when.padEnd(18)} ${i.live ? 'publicerad' : 'väntar   '}  ${i.title}`);
 } else if (cmd === 'reject') {
   console.log(await post({ action: 'reject', id }));
 } else {
-  console.log('Användning: list | show <id> | publish <id> | notify <id> <url> [titel] | reject <id>');
+  console.log('Användning: list | show <id> | publish <id> | notify <id> <url> [titel] | reject <id> | bevaka [dagar] [max] | tips <url> [källa] | ko');
 }

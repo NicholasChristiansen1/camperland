@@ -49,27 +49,35 @@ Regler:
 - Hellre färre och bättre: hoppa över rena reklamkampanjer, rabatter, jobbannonser och sådant som saknar koppling till Sverige eller Norden om det inte är riktigt stort.
 - Svara med varje nyhet bara en gång, även om flera källor tar upp den.`;
 
-// Hittar nya nyheter hos förstahandskällorna. dagar = hur långt bakåt.
-export async function findCandidates({ dagar = 2, max = 15, redanSett = [] } = {}) {
+// Hittar nya nyheter hos förstahandskällorna. En sökning per källgrupp, parallellt. dagar = hur långt bakåt.
+async function findInGroup(k, { dagar, max, redanSett }) {
   const today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Stockholm' });
   const text = await loop({
     system: FIND_SYSTEM,
-    tools: [{ type: 'web_search_20260318', name: 'web_search', max_uses: 20, blocked_domains: KONKURRENTER }],
-    messages: [{ role: 'user', content: `Dagens datum: ${today}. Leta efter nyheter publicerade de senaste ${dagar} dagarna. Sök igenom källorna grupp för grupp, gärna på svenska, tyska och engelska:\n${KALLOR.map((k) => `- ${k.grupp}: ${k.namn} (t.ex. ${k.domaner})`).join('\n')}\n\nDe här adresserna har vi redan, ta inte med dem:\n${redanSett.slice(-150).join('\n') || '(inga)'}\n\nAvsluta med enbart ett JSON-objekt i ett \`\`\`json-block: {"nyheter": [{"url": "förstahandskällans adress", "kalla": "organisationens eller företagets namn", "titel": "kort beskrivning på svenska", "publicerad": "ÅÅÅÅ-MM-DD", "varfor": "en mening om varför svenska läsare bryr sig"}]}. Högst ${max} nyheter, de viktigaste först.` }],
+    tools: [{ type: 'web_search_20260318', name: 'web_search', max_uses: 8, blocked_domains: KONKURRENTER }],
+    messages: [{ role: 'user', content: `Dagens datum: ${today}. Leta efter nyheter publicerade de senaste ${dagar} dagarna inom området "${k.grupp}": ${k.namn} (t.ex. ${k.domaner}). Gör flera sökningar, på svenska, tyska och engelska, och titta i nyhetsrum och pressarkiv.\n\nDe här adresserna har vi redan, ta inte med dem:\n${redanSett.slice(-150).join('\n') || '(inga)'}\n\nAvsluta med enbart ett JSON-objekt i ett \`\`\`json-block: {"nyheter": [{"url": "förstahandskällans adress", "kalla": "organisationens eller företagets namn", "titel": "kort beskrivning på svenska", "publicerad": "ÅÅÅÅ-MM-DD", "varfor": "en mening om varför svenska läsare bryr sig", "vikt": 1-3}]}. Högst ${max} nyheter. Hittar du inget, svara med en tom lista.` }],
   });
-  const out = tail(text);
-  return (out?.nyheter ?? []).filter((n) => /^https?:\/\//.test(n?.url) && !KONKURRENTER.some((d) => n.url.includes(d))).slice(0, max);
+  return (tail(text)?.nyheter ?? []).map((n) => ({ ...n, grupp: k.grupp }));
 }
 
-const EXTRACT_SYSTEM = `Du hämtar källmaterial åt redaktionen på camperland.se. Öppna adressen med web_fetch och återge sidans nyhetsinnehåll så fullständigt och exakt som möjligt på originalspråket: alla sakuppgifter, siffror, priser, datum, modellnamn, namn och citat ordagrant med vem som sa dem. Ta inte med menyer, cookietexter eller annat runt omkring. Lägg inte till något som inte står på sidan. Om sidan inte går att öppna, eller inte är en nyhet, säg det.
+export async function findCandidates({ dagar = 2, max = 15, redanSett = [] } = {}) {
+  const per = Math.max(3, Math.ceil(max / 2));
+  const res = await Promise.all(KALLOR.map((k) => findInGroup(k, { dagar, max: per, redanSett }).catch((e) => { console.error('bevakning', k.grupp, e.message); return []; })));
+  return res.flat()
+    .filter((n) => /^https?:\/\//.test(n?.url) && !KONKURRENTER.some((d) => n.url.includes(d)))
+    .sort((a, b) => (Number(b.vikt) || 1) - (Number(a.vikt) || 1))
+    .slice(0, max);
+}
 
-Avsluta med enbart ett JSON-objekt i ett \`\`\`json-block: {"ok": true|false, "titel": "sidans rubrik", "kalla": "organisationens eller företagets namn", "publicerad": "ÅÅÅÅ-MM-DD eller tom sträng", "sprak": "sv|de|en|...", "text": "hela nyhetsinnehållet", "fel": "varför det inte gick, annars tom sträng"}`;
+const EXTRACT_SYSTEM = `Du hämtar källmaterial åt redaktionen på camperland.se. Öppna adressen med web_fetch och återge sidans nyhetsinnehåll så fullständigt och exakt som möjligt på originalspråket: alla sakuppgifter, siffror, priser, datum, modellnamn, namn och citat ordagrant med vem som sa dem. Ta inte med menyer, cookietexter eller annat runt omkring. Lägg inte till något som inte står på sidan. Om web_fetch inte kan öppna adressen: sök upp samma pressmeddelande med web_search (till exempel på företagets nyhetsrum, presseportal.de, businesswire.com, globenewswire.com, prnewswire.com eller mynewsdesk.com) och hämta det därifrån, och ange då den adressen i "url". Om du ändå inte hittar originaltexten, eller om sidan inte är en nyhet, säg det.
+
+Avsluta med enbart ett JSON-objekt i ett \`\`\`json-block: {"ok": true|false, "url": "adressen du faktiskt hämtade texten från", "titel": "sidans rubrik", "kalla": "organisationens eller företagets namn", "publicerad": "ÅÅÅÅ-MM-DD eller tom sträng", "sprak": "sv|de|en|...", "text": "hela nyhetsinnehållet", "fel": "varför det inte gick, annars tom sträng"}`;
 
 // Hämtar originaltexten från förstahandskällan.
 export async function extractSource(url) {
   const text = await loop({
     system: EXTRACT_SYSTEM,
-    tools: [{ type: 'web_fetch_20260318', name: 'web_fetch', max_uses: 3 }],
+    tools: [{ type: 'web_fetch_20260318', name: 'web_fetch', max_uses: 4 }, { type: 'web_search_20260318', name: 'web_search', max_uses: 4 }],
     messages: [{ role: 'user', content: `Hämta och återge: ${url}` }],
   });
   const out = tail(text);

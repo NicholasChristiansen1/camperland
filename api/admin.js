@@ -116,7 +116,15 @@ async function resolveId(raw) {
 }
 
 async function createFromSource(id, url, d) {
-  const src = await extractSource(url);
+  let src;
+  try { src = await extractSource(url); } catch (e) {
+    // Släpp adressen så att bevakningen kan försöka igen en annan gång.
+    const seen = await loadSeen();
+    seen.urls = seen.urls.filter((u) => u !== normUrl(url));
+    await saveSeen(seen);
+    throw e;
+  }
+  if (/^https:\/\//.test(src.url ?? '') && normUrl(src.url) !== normUrl(url)) d = { ...d, original: url }, url = src.url;
   const sub = {
     id, type: 'redaktion', sender: 'redaktion', status: 'verified',
     createdAt: new Date().toISOString(), verifiedAt: new Date().toISOString(),

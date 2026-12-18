@@ -10,6 +10,8 @@ export const site = {
     annons: 'redaktion@camperland.se',
     info: 'redaktion@camperland.se',
   },
+  // Personuppgiftsansvarig i integritetspolicyn. Tomma fält visas som "fylls i".
+  controller: { name: '', orgnr: '', address: '', country: 'Spanien' },
   facebook: '', // t.ex. https://www.facebook.com/camperland.se
   // Google AdSense: sätt t.ex. 'ca-pub-1234567890123456'. Tom sträng = grå platshållare visas.
   adsenseClient: '',
