@@ -16,7 +16,7 @@
       "permanent": true
     },
     {
-      "source": "/((?!api/|skicka-in|integritetspolicy|artiklar\\.json|_astro/|_vercel/|favicon).+)",
+      "source": "/((?!api/|skicka-in|integritetspolicy|artiklar\\.json|_astro/|_vercel/|favicon|logo-).+)",
       "destination": "/",
       "permanent": false
     }
