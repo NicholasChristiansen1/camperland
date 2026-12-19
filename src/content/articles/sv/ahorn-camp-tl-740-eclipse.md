@@ -1,5 +1,5 @@
 ---
-title: "Ahorn Camp TL 740 – 7,5 meter för 65 900 euro"
+title: "Ahorn TL 740 – 7,5 meter för cirka 745 000 kr"
 lead: "Ahorn Camp TL 740 Eclipse blir den första nyheten på CMT i januari. Badrummet går att göra till ett stort rum."
 date: "2026-12-19T08:00:00+01:00"
 section: "nyheter"
@@ -24,6 +24,6 @@ Fram finns en L-soffa med en extra pall och ett skjutbart bord, med plats för f
 
 Grundmotorn ger 130 hk med sexväxlad manuell låda. Som tillval finns upp till 170 hk med niostegad automat.
 
-Priset börjar på 65 900 euro i Tyskland. Eclipse-paketet kostar 4 490 euro extra. Något svenskt pris är inte presenterat.
+Priset börjar på cirka 745 000 kronor (65 900 euro) i Tyskland. Eclipse-paketet kostar cirka 51 000 kronor (4 490 euro) extra, omräknat med kursen 11,30 kronor per euro den 18 december 2026. Något svenskt pris är inte presenterat.
 
 *Källa: promobil, 19 november 2026.*
