@@ -5,6 +5,9 @@ date: "2026-12-03T08:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "campervan-eller-husbil"
+image: "/bilder/campervan-eller-husbil.jpg"
+imageAlt: "Campingbilar på en parkering med snöklädda alptoppar bakom"
+imageCredit: "Paolo Bici / Unsplash"
 ---
 
 Campervans, även kallade plåtisar, är ombyggda skåpbilar. De har blivit väldigt populära. Men passar de dig, eller ska du välja en traditionell husbil?

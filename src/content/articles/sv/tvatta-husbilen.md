@@ -5,6 +5,9 @@ date: "2026-12-24T11:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "tvatta-husbilen"
+image: "/bilder/tvatta-husbilen.jpg"
+imageAlt: "Husbil i ett torrt landskap under blå himmel"
+imageCredit: "Kevin Schmid / Unsplash"
 ---
 
 Smuts, fågelspillning och svarta ränder under takkanten är vardag för husbilsägare. Regelbunden tvätt skyddar ytorna och gör det lättare att upptäcka skador.

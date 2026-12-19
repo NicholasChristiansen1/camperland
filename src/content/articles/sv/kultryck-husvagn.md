@@ -5,6 +5,9 @@ date: "2026-12-21T17:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"
 translationKey: "kultryck-husvagn"
+image: "/bilder/kultryck-husvagn.jpg"
+imageAlt: "Bil med husvagn på släp vid en sjö med berg"
+imageCredit: "Zihao Wang / Unsplash"
 ---
 
 En husvagn som slingrar vid högre fart är obehagligt och farligt. Ofta handlar det om hur vagnen är lastad. Kultrycket, alltså hur mycket vagnens dragstång trycker ner på bilens dragkula, är en nyckel.

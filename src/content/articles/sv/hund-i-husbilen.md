@@ -5,6 +5,9 @@ date: "2026-12-24T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "hund-i-husbilen"
+image: "/bilder/hund-i-husbilen.jpg"
+imageAlt: "Hund sitter i gräset vid en husvagn"
+imageCredit: "Zendure Power Station / Unsplash"
 ---
 
 Många väljer husbil just för att hunden kan följa med. Hunden har sin säng, sin vattenskål och sin familj med sig hela tiden. Här är det du behöver tänka på.

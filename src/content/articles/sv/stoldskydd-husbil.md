@@ -5,6 +5,9 @@ date: "2026-12-04T08:00:00+01:00"
 section: "prylar"
 sub: "Säkerhet"
 translationKey: "stoldskydd-husbil"
+image: "/bilder/stoldskydd-husbil.jpg"
+imageAlt: "Husbil parkerad i mörkret under en gatlykta"
+imageCredit: "peter bucks / Unsplash"
 ---
 
 Ingen åtgärd gör husbilen helt stöldsäker. Men tjuvar väljer ofta det enklaste målet, och några enkla steg kan räcka för att de väljer något annat.

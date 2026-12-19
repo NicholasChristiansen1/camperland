@@ -8,6 +8,9 @@ source: "Naturvårdsverket"
 sourceUrl: "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
 translationKey: "fricamping-allemansratten"
 pick: true
+image: "/bilder/fricamping-och-allemansratten.jpg"
+imageAlt: "Folkabuss parkerad vid en sjö med berg i bakgrunden"
+imageCredit: "Hasse Lossius / Unsplash"
 ---
 
 Att kunna stanna där det är vackert är en stor del av charmen med husbil. Men den svenska allemansrätten fungerar inte som många tror när det gäller motorfordon.

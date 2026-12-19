@@ -5,6 +5,9 @@ date: "2026-12-25T11:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Kyl"
 translationKey: "kylen-kyler-daligt"
+image: "/bilder/kylen-kyler-daligt.jpg"
+imageAlt: "Inredning med kök och bädd i en campingbil"
+imageCredit: "Balkan Campers / Unsplash"
 ---
 
 Det finns två huvudtyper av kylskåp i husbilar: absorptionskylar, som kan gå på gasol, 12 volt och 230 volt, och kompressorkylar, som går på el. Felsökningen skiljer sig lite åt.

@@ -5,6 +5,9 @@ date: "2026-12-23T09:00:00+01:00"
 section: "kopguider"
 sub: "Begagnat"
 translationKey: "fukt-begagnad-husbil"
+image: "/bilder/fukt-begagnad-husbil.jpg"
+imageAlt: "Äldre husvagn under träd i kvällsljus"
+imageCredit: "Olena Bohovyk / Unsplash"
 ---
 
 Motor och chassi går att kontrollera på en verkstad. Det som oftast blir dyrt i en begagnad husbil är i stället boddelen, och värst av allt är fukt. Vatten som läckt in genom fönster, takluckor eller skarvar kan ha ruttnat trä och isolering inifrån utan att det syns utanpå.

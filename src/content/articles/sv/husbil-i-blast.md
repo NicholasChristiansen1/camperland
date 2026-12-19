@@ -5,6 +5,9 @@ date: "2026-12-22T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Körning"
 translationKey: "husbil-i-blast"
+image: "/bilder/husbil-i-blast.jpg"
+imageAlt: "Husbil på en kurvig väg genom ett blåsigt landskap"
+imageCredit: "SR LEE / Unsplash"
 ---
 
 Den som kört husbil över en bro eller längs kusten en blåsig dag vet hur det känns. Vinden tar tag i hela sidan av bilen. Med lite förberedelse och rätt teknik går det ändå bra.

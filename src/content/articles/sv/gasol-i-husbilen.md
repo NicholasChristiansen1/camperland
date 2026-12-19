@@ -5,6 +5,9 @@ date: "2026-12-07T08:00:00+01:00"
 section: "teknik"
 sub: "Gasol"
 translationKey: "gasol-i-husbilen"
+image: "/bilder/gasol-i-husbilen.jpg"
+imageAlt: "Gasolspis och diskho i ett litet husbilskök"
+imageCredit: "Silvan Schuppisser / Unsplash"
 ---
 
 Gasol är praktiskt: lite plats, mycket energi. Men ett gasolsystem behöver skötas.

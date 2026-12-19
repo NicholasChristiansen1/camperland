@@ -5,6 +5,9 @@ date: "2026-12-22T17:00:00+01:00"
 section: "teknik"
 sub: "Värme"
 translationKey: "gasol-eller-dieselvarme"
+image: "/bilder/gasol-eller-dieselvarme.jpg"
+imageAlt: "Campingbil med tända strålkastare i snöfall"
+imageCredit: "lucas Favre / Unsplash"
 ---
 
 De flesta husbilar och husvagnar har en värmare som drivs med gasol, ibland kompletterad med el. I campervans är dieselvärmare vanliga. Båda fungerar bra, men på olika sätt.

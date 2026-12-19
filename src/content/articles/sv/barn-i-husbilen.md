@@ -5,6 +5,9 @@ date: "2026-12-22T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "barn-i-husbilen"
+image: "/bilder/barn-i-husbilen.jpg"
+imageAlt: "Sittgrupp och bädd inne i en campingbil"
+imageCredit: "Balkan Campers / Unsplash"
 ---
 
 Att resa med barn i husbil är populärt av goda skäl: sängen är alltid med, toaletten finns ombord och pauserna blir enklare. Men säkerheten under färd behöver planeras.

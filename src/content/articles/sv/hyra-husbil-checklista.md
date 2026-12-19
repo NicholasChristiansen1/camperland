@@ -5,6 +5,9 @@ date: "2026-12-08T08:00:00+01:00"
 section: "kopguider"
 sub: "Hyra"
 translationKey: "hyra-husbil-checklista"
+image: "/bilder/hyra-husbil-checklista.jpg"
+imageAlt: "Hyrhusbil parkerad under stjärnhimmel"
+imageCredit: "Hanson Lu / Unsplash"
 ---
 
 Att hyra husbil några dagar är det bästa sättet att ta reda på om husbilslivet passar dig. Men priset på första sidan säger inte allt.

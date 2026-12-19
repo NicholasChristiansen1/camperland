@@ -5,6 +5,9 @@ date: "2026-12-26T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "laga-mat-i-husbilen"
+image: "/bilder/laga-mat-i-husbilen.jpg"
+imageAlt: "Gryta på en campingkök med matvaror bredvid"
+imageCredit: "Erik Fabian / Unsplash"
 ---
 
 Husbilsköket har ofta två eller tre gaslågor, en liten diskho och minimal bänkyta. Det räcker långt om du planerar rätt.

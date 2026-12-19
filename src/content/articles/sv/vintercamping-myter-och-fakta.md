@@ -5,6 +5,9 @@ date: "2026-12-05T08:00:00+01:00"
 section: "resor"
 sub: "Vinter"
 translationKey: "vintercamping-myter-och-fakta"
+image: "/bilder/vintercamping-myter-och-fakta.jpg"
+imageAlt: "Husvagn uppställd i snön vid en skogskant"
+imageCredit: "Kirill Sh / Unsplash"
 ---
 
 Många ställer av husbilen i oktober och tar fram den igen i april. Men allt fler upptäcker att vintern kan vara en fantastisk tid att resa, med skidspår, tomma ställplatser och mörka stjärnhimlar.

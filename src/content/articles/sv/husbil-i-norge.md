@@ -5,6 +5,9 @@ date: "2026-12-27T09:00:00+01:00"
 section: "resor"
 sub: "Resmål"
 translationKey: "husbil-i-norge"
+image: "/bilder/husbil-i-norge.jpg"
+imageAlt: "Husbil vid en fjord i kvällsljus"
+imageCredit: "synek / Unsplash"
 ---
 
 Norge är ett drömresmål för många svenska husbilsägare. Här är det du bör tänka på innan resan.

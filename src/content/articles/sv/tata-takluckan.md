@@ -5,6 +5,9 @@ date: "2026-12-23T17:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "tata-takluckan"
+image: "/bilder/tata-takluckan.jpg"
+imageAlt: "Husbil parkerad på en grusväg vid havet"
+imageCredit: "Rodrigo Curi / Unsplash"
 ---
 
 Takluckor, solcellsgenomföringar, antenner och skarvar i taket utsätts för sol, kyla och regn hela året. Tätningsmassan torkar och spricker med tiden, och då kan vatten tränga in.

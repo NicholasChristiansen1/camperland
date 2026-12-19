@@ -5,6 +5,9 @@ date: "2026-12-26T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "varstart-husbil"
+image: "/bilder/varstart-husbil.jpg"
+imageAlt: "Husbil på en camping omgiven av skog och berg"
+imageCredit: "Rafael Peier / Unsplash"
 ---
 
 Efter en vinter på uppställning har bilen stått still länge. Det är lätt att missa något, och de flesta problem upptäcks enklast hemma, inte på väg till första campingen.
