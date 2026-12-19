@@ -1,0 +1,23 @@
+---
+// Kortlista för vinjetten Reportage: stor bild, rubrik, ingress och lästid.
+import { articlePath, fmtDate, readMinutes, type Article } from '../lib/reportage';
+import type { Lang } from '../i18n/config';
+import '../styles/reportage.css';
+interface Props { lang: Lang; items: Article[] }
+const { lang, items } = Astro.props;
+const min = lang === 'de' ? 'Min. Lesezeit' : 'min läsning';
+---
+<ul class="rep-list">
+  {items.map((a, i) => (
+    <li class={i === 0 ? 'rep-card rep-first' : 'rep-card'}>
+      <a href={articlePath(a)}>
+        {a.data.image ? <img src={a.data.image} alt={a.data.imageAlt ?? ''} loading={i === 0 ? 'eager' : 'lazy'} /> : <div class="rep-noimg" />}
+        <div class="rep-text">
+          <h2>{a.data.title}</h2>
+          <p>{a.data.lead}</p>
+          <span class="rep-meta">{fmtDate(a.data.date, lang)} · {readMinutes(a)} {min}</span>
+        </div>
+      </a>
+    </li>
+  ))}
+</ul>

@@ -10,7 +10,7 @@ const TZ = 'Europe/Stockholm';
 export const SLOTS = (process.env.PUBLISH_SLOTS ?? '07:00,09:00,11:00,13:00,15:00,17:00,19:00').split(',').map((s) => s.trim()).filter(Boolean);
 
 // Första publiceringsdag. Före lanseringen schemaläggs allt från och med detta datum. Ändras med LAUNCH_AT.
-export const LAUNCH_AT = new Date(process.env.LAUNCH_AT ?? '2026-12-28T07:00:00+01:00');
+export const LAUNCH_AT = new Date(process.env.LAUNCH_AT ?? '2026-12-19T07:00:00+01:00');
 
 const pathFor = (id) => `artiklar/${id}.json`;
 

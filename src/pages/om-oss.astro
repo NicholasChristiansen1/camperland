@@ -1,14 +1,58 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site } from '../site.config';
+import { sections } from '../i18n/config';
+const c = site.company;
+const mail = site.emails.redaktion;
+const popular = ['nyheter', 'kopguider', 'resor', 'teknik', 'nyborjarskolan', 'lagar'] as const;
 ---
 <Base lang="sv" title="Om camperland.se">
-  <div class="page">
+  <div class="page about">
     <h1>Om camperland.se</h1>
-    <p>camperland.se är en oberoende nyhetssajt för alla som reser med husbil, campervan eller husvagn. Vi skriver om nya modeller, prylar, regler, priser och resmål, varje dag och gratis att läsa. Sajten finansieras med annonser.</p>
-    <p>Redaktionen använder AI som hjälp för att sammanfatta och översätta pressmaterial. Varje text granskas och publiceras av en människa. Texter som bygger på pressmeddelanden anger källan.</p>
-    <h2>Kontakt</h2>
-    <p>All kontakt med redaktionen, även rättelser och annonser: <a href={`mailto:${site.emails.redaktion}`}>{site.emails.redaktion}</a>. Pressmeddelanden och tips skickas via <a href="/skicka-in">camperland.se/skicka-in</a>.</p>
-    <p>Ansvarig utgivare: {site.publisher}</p>
+    <p class="lead">camperland.se är en oberoende nyhetssajt för alla som reser med husbil, campervan eller husvagn. Här hittar du korta nyheter, köpguider, tips om ställplatser och svar på det du undrar över, varje dag och gratis att läsa.</p>
+
+    <h2>Vad vi skriver om</h2>
+    <ul>
+      <li><strong>Nyheter:</strong> nya modeller och priser, återkallelser, regler och skatter, statistik och branschnytt.</li>
+      <li><strong>Guider:</strong> allt från första husbilen och vinterförvaring till el, gasol, vatten och vikter.</li>
+      <li><strong>Resor:</strong> ställplatser, campingar och resmål i Sverige, Norden och Europa.</li>
+      <li><strong>Mässor och event:</strong> det viktigaste från de stora husbilsmässorna.</li>
+    </ul>
+
+    <h2>Så arbetar redaktionen</h2>
+    <ul>
+      <li>Vi skriver våra egna texter. Bygger en nyhet på ett pressmeddelande eller en myndighet anger vi källan.</li>
+      <li>Sakuppgifter kontrolleras mot förstahandskällan innan något publiceras, och varje text godkänns av en människa på redaktionen.</li>
+      <li>Hittar du ett fel rättar vi det så snart som möjligt. Mejla <a href={`mailto:${mail}`}>{mail}</a>.</li>
+      <li>Annonser och sponsrat innehåll är alltid tydligt märkta och påverkar aldrig vad redaktionen skriver.</li>
+    </ul>
+
+    <h2>Tipsa oss</h2>
+    <p>Har du en nyhet, ett pressmeddelande eller ett tips om en ställplats? Skicka det via <a href="/skicka-in">camperland.se/skicka-in</a>. Redaktionen läser allt som kommer in och bedömer själv vad som blir en nyhet.</p>
+
+    <h2>Annonsera</h2>
+    <p>camperland.se når svenska husbils-, campervan- och husvagnsägare som planerar resor och köp. Läs mer om annonsformat och samarbeten på <a href="/annonsera">camperland.se/annonsera</a>.</p>
+
+    {site.facebook && (<>
+      <h2>Följ oss</h2>
+      <p>Följ camperland.se på <a href={site.facebook} rel="noopener">Facebook</a> för dagens nyheter i flödet.</p>
+    </>)}
+
+    <h2>Integritet och cookies</h2>
+    <p>Hur vi hanterar personuppgifter, besöksstatistik och cookies står i vår <a href="/integritetspolicy">integritetspolicy</a>.</p>
+
+    <h2>Populära avdelningar</h2>
+    <ul class="links">
+      {popular.map((k) => <li><a href={`/${sections[k].slug.sv}`}>{sections[k].label.sv}</a></li>)}
+    </ul>
+
+    <h2>Kontakta oss</h2>
+    <p>Redaktion, rättelser och annonser: <a href={`mailto:${mail}`}>{mail}</a></p>
+    <p class="muted">camperland.se ges ut av {c.name}{c.orgnr ? ` (${c.orgnr})` : ''}{c.address ? `, ${c.address}` : ''}, {c.country}, och drivs av {site.operator}.{site.publisher && <><br />Ansvarig utgivare: {site.publisher}</>}</p>
   </div>
 </Base>
+<style>
+  .about .lead { font-size: 19px; }
+  .about .links { display: flex; flex-wrap: wrap; gap: 8px 18px; list-style: none; padding: 0; }
+  .about .muted { color: #666; font-size: 14px; margin-top: 18px; }
+</style>

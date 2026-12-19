@@ -6,7 +6,7 @@ const menu = sectionKeys.filter((k) => sections[k].inMenu);
 ---
 <header class="site-header">
   <div class="wrap bar">
-    <a class="logo" href={homePath(lang)}>camper<span>land</span><small>{t(lang, 'site.tagline')}</small></a>
+    <a class="logo" href={homePath(lang)}><img class="logo-ikon" src="/logo-ikon.svg" alt="" width="48" height="48" /><span class="logo-text"><img src="/logo-ordbild.svg" alt="Camperland" width="255" height="27" /><small>{t(lang, 'site.tagline')}</small></span></a>
     <nav class="nav" aria-label="Huvudmeny">
       {menu.map((k) => (
         <a href={sectionPath(lang, k)} aria-current={k === current ? 'page' : undefined}>{sections[k].label[lang]}</a>

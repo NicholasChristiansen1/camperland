@@ -32,6 +32,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     {site.adsenseClient && (
       <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossorigin="anonymous"></script>
     )}
+    {/* Vercel Web Analytics: cookiefri besöksstatistik. Aktiveras under Analytics i Vercel-projektet. */}
+    <script defer src="/_vercel/insights/script.js"></script>
   </head>
   <body>
     <Header lang={lang} current={current} />

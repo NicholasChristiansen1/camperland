@@ -3,8 +3,9 @@ import Base from '../layouts/Base.astro';
 import Feed from '../components/Feed.astro';
 import Sidebar from '../components/Sidebar.astro';
 import AdSlot from '../components/AdSlot.astro';
+import ReportageList from '../components/ReportageList.astro';
 import { getArticles } from '../lib/articles';
-import { sections, t, type Lang, type SectionKey } from '../i18n/config';
+import { sections, sectionIntro, t, type Lang, type SectionKey } from '../i18n/config';
 interface Props { lang: Lang; section: SectionKey }
 const { lang, section } = Astro.props;
 const all = await getArticles(lang);
@@ -19,7 +20,10 @@ const def = sections[section];
         <h1>{def.label[lang]}</h1>
         {def.subs && <div class="subs">{def.subs[lang].map((s) => <span>{s}</span>)}</div>}
       </div>
-      {items.length ? <Feed lang={lang} items={items} showSection={false} /> : <p>{t(lang, 'empty.section')}</p>}
+      {sectionIntro[section] && <p class="section-intro">{sectionIntro[section]![lang]}</p>}
+      {!items.length ? <p>{t(lang, 'empty.section')}</p>
+        : section === 'reportage' ? <ReportageList lang={lang} items={items} />
+        : <Feed lang={lang} items={items} showSection={false} />}
     </div>
     <Sidebar lang={lang} all={all} />
   </div>

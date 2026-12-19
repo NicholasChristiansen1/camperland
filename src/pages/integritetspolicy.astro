@@ -3,8 +3,7 @@ import Base from '../layouts/Base.astro';
 import { site } from '../site.config';
 const c = site.controller;
 const mail = site.emails.redaktion;
-const updated = '18 december 2026';
-const missing = (v: string, what: string) => v || `[${what} fylls i]`;
+const updated = '19 december 2026';
 ---
 <Base lang="sv" title="Integritetspolicy">
   <div class="page policy">
@@ -16,19 +15,19 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
       <li>Du kan läsa camperland.se utan att lämna några personuppgifter, och sajten sätter i dag inga cookies.</li>
       <li>Skickar du in ett pressmeddelande eller tips sparar vi dina kontaktuppgifter för att kunna hantera inskicket. Vi säljer dem aldrig, använder dem aldrig för marknadsföring och publicerar aldrig din e-post eller ditt telefonnummer.</li>
       <li>Prenumererar du på veckobrevet sparar vi din e-postadress och när du gav ditt samtycke. Du avslutar med ett klick i varje utskick.</li>
-      <li>Texten du skickar in bearbetas med hjälp av AI, men inget publiceras utan att en människa har godkänt det.</li>
+      <li>Inget publiceras utan att en människa på redaktionen har godkänt det.</li>
       <li>Du kan när som helst be oss visa, rätta eller radera dina uppgifter: <a href={`mailto:${mail}`}>{mail}</a>.</li>
     </ul>
 
     <h2>1. Vem ansvarar för dina uppgifter?</h2>
-    <p>Personuppgiftsansvarig för camperland.se är {missing(c.name, 'namn')}{c.orgnr ? ` (${c.orgnr})` : ''}, {missing(c.address, 'adress')}, {c.country}. Frågor om personuppgifter skickar du till <a href={`mailto:${mail}`}>{mail}</a>.</p>
+    <p>Personuppgiftsansvarig för camperland.se är {c.name}{c.orgnr ? ` (${c.orgnr})` : ''}{c.address ? `, ${c.address}` : ''}, {c.country}. Sajten drivs av {site.operator}. Frågor om personuppgifter skickar du till <a href={`mailto:${mail}`}>{mail}</a>.</p>
 
     <h2>2. Ord vi använder</h2>
     <p><strong>Personuppgifter</strong> är allt som direkt eller indirekt kan kopplas till dig som person, till exempel namn, e-postadress, telefonnummer och IP-adress. <strong>Behandling</strong> är allt vi gör med uppgifterna: att samla in, spara, läsa, skicka vidare och radera. <strong>Personuppgiftsbiträde</strong> är ett företag som behandlar uppgifter för vår räkning och enligt våra instruktioner.</p>
 
     <h2>3. Vilka uppgifter vi samlar in</h2>
     <h3>När du bara läser</h3>
-    <p>Vi mäter besök med Vercel Web Analytics. Verktyget sätter inga cookies och sparar inga uppgifter som identifierar dig. Vi ser bara sammanräknade siffror, till exempel hur många som läst en artikel och från vilket land. Vår webbhotellsleverantör behandlar tekniska uppgifter som IP-adress kortvarigt för att kunna leverera sidan och skydda den mot attacker.</p>
+    <p>Vi mäter besök med ett statistikverktyg som inte sätter cookies och inte sparar uppgifter som identifierar dig. Vi ser bara sammanräknade siffror, till exempel hur många som läst en artikel och från vilket land. Vår webbhotellsleverantör behandlar tekniska uppgifter som IP-adress kortvarigt för att kunna leverera sidan och skydda den mot attacker.</p>
     <h3>När du skickar in ett pressmeddelande eller tips</h3>
     <p>Via <a href="/skicka-in">camperland.se/skicka-in</a> sparar vi:</p>
     <ul>
@@ -57,18 +56,18 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
     </table>
     <p>Journalistiskt material omfattas dessutom av särskilda undantag i dataskyddsreglerna. Det innebär till exempel att vi inte raderar en publicerad nyhet bara för att någon nämns i den, men vi rättar alltid sakfel.</p>
 
-    <h2>5. AI i redaktionen</h2>
-    <p>camperland.se använder AI för att arbeta snabbare. När du har bekräftat ditt inskick skickas texten till Anthropic, som tillhandahåller AI-modellen Claude. AI:n bedömer nyhetsvärdet, skriver ett utkast och kontrollerar fakta mot andra källor på nätet. Dina kontaktuppgifter skickas inte med, bara namnet på företaget eller att du är privatperson. Enligt Anthropics villkor för företagskunder används uppgifterna inte för att träna AI-modeller. Ingenting publiceras utan att en människa på redaktionen har läst och godkänt det, och AI:n fattar inga beslut som har rättsliga eller liknande följder för dig.</p>
+    <h2>5. Digitala verktyg i redaktionen</h2>
+    <p>Redaktionen använder digitala verktyg, bland annat AI, för att bedöma inskick, ta fram utkast och kontrollera fakta. Dina kontaktuppgifter skickas inte till de verktygen, bara texten och namnet på företaget eller att du är privatperson. Leverantörerna får inte använda uppgifterna för egna syften. Ingenting publiceras utan att en människa på redaktionen har läst och godkänt det, och inga beslut som har rättsliga eller liknande följder för dig fattas automatiskt.</p>
 
     <h2>6. Vilka vi delar uppgifterna med</h2>
     <p>Vi säljer aldrig personuppgifter. Vi delar dem bara med de leverantörer som behövs för att driva sajten, och de får bara använda uppgifterna för vår räkning:</p>
     <ul>
-      <li><strong>Vercel</strong> (USA): webbhotell, lagring av inskick och bilder, besöksstatistik</li>
-      <li><strong>Resend</strong> (USA): utskick av bekräftelsemejl, meddelanden från sajten och veckobrevet, samt lagring av prenumeranternas e-postadresser</li>
-      <li><strong>Anthropic</strong> (USA): AI-bearbetning av inskickad text</li>
-      <li><strong>Google</strong> (Irland/USA): redaktionens e-post och, när vi börjar visa annonser, Google AdSense</li>
+      <li>leverantörer av webbhotell, lagring och besöksstatistik</li>
+      <li>leverantörer av e-post och utskick</li>
+      <li>leverantörer av redigerings- och AI-verktyg</li>
+      <li>annonsnätverk, när vi börjar visa annonser och bara med ditt samtycke till cookies</li>
     </ul>
-    <p>Några av leverantörerna finns i USA. Överföringen sker då med stöd av EU-kommissionens beslut om EU–US Data Privacy Framework eller EU:s standardavtalsklausuler. Vi kan också behöva lämna ut uppgifter till myndigheter om lagen kräver det.</p>
+    <p>Några av leverantörerna finns utanför EU/EES, bland annat i USA. Överföringen sker då med stöd av EU-kommissionens beslut om EU–US Data Privacy Framework eller EU:s standardavtalsklausuler. Vill du veta vilka leverantörer vi använder, mejla oss. Vi kan också behöva lämna ut uppgifter till myndigheter om lagen kräver det.</p>
 
     <h2>7. Cookies och annonser</h2>
     <p>Just nu sätter camperland.se inga cookies. Sajten finansieras med annonser, och när vi börjar visa annonser via Google AdSense kan Google och dess partner använda cookies och liknande teknik för att visa, mäta och anpassa annonser. Innan det sker visas en samtyckesruta där du själv väljer vad du godkänner, och du kan ändra ditt val när som helst. Säger du nej får du fortfarande annonser, men de anpassas inte efter dig. Läs mer om hur Google använder uppgifter på <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com</a>.</p>
@@ -94,7 +93,7 @@ const missing = (v: string, what: string) => v || `[${what} fylls i]`;
     <p>Vi uppdaterar den här policyn när sajten förändras, till exempel när vi börjar visa annonser. Datumet högst upp visar när den senast ändrades. Större ändringar berättar vi om på sajten.</p>
 
     <h2>12. Kontakt</h2>
-    <p>{missing(c.name, 'namn')}, {missing(c.address, 'adress')}, {c.country}<br />E-post: <a href={`mailto:${mail}`}>{mail}</a></p>
+    <p>{c.name}{c.address ? `, ${c.address}` : ''}, {c.country}<br />Drivs av {site.operator}<br />E-post: <a href={`mailto:${mail}`}>{mail}</a></p>
   </div>
 </Base>
 <style>

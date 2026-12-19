@@ -19,7 +19,9 @@ export const articlePath = (a: Article) => {
   return `${localePrefix(lang)}/${sections[a.data.section as SectionKey].slug[lang]}/${slugOf(a)}`;
 };
 
-export const mostRead = (list: Article[], n = 5) => [...list].sort((a, b) => b.data.views - a.data.views).slice(0, n);
+// Sorteras på views; utan statistik går redaktionens val (pick) och sedan nyast först.
+export const mostRead = (list: Article[], n = 5) =>
+  [...list].sort((a, b) => b.data.views - a.data.views || Number(b.data.pick) - Number(a.data.pick) || b.data.date.getTime() - a.data.date.getTime()).slice(0, n);
 
 const tz = 'Europe/Stockholm';
 const locales: Record<Lang, string> = { sv: 'sv-SE', de: 'de-DE' };

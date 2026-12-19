@@ -4,9 +4,10 @@
 
 - Statisk Astro-sajt, deploy via Vercel vid push till `main`.
 - Artiklar är markdown i `src/content/articles/<språk>/`. Fälten finns i `src/content.config.ts`, mall i README.md.
-- Rubrikstil: kort och laddad som carup.se/nu.se. Lockbete, tankstreck eller kolon, sedan detaljen. Gärna pris eller siffra.
+- Rubrikstil: kort och laddad som carup.se/nu.se, 20–50 tecken. Lockbete, tankstreck eller kolon, sedan detaljen. Gärna pris eller siffra.
 - Skriv alltid nytt innehåll. Skriv aldrig om konkurrenters texter (t.ex. alltomhusbilen.se).
 - Påstå inga fakta om verkliga företag, produkter eller regler utan källa. Ange `source`/`sourceUrl` när texten bygger på ett pressmeddelande.
+- Reportage (egna intervjuer, vinjetten `reportage`): följ `REPORTAGE.md`. Transkriberingar läggs aldrig i repot.
 - AI publicerar aldrig på egen hand: lägg nya artiklar som `draft: true` eller i en PR tills ägaren har godkänt, om ägaren inte uttryckligen sagt "publicera".
 - Vinjetter, menyn och språktexter ändras i `src/i18n/config.ts`. Fasta inställningar i `src/site.config.ts`.
 - Kör `npm run build` innan push; bygget får inte ha fel.
@@ -24,7 +25,7 @@ Hantera inskick med `node scripts/inskick.mjs` (kräver `.admin-token.local` med
 ## Bevakning, godkännande och schemaläggning (mål: ca 50 artiklar i veckan)
 - `api/bevaka.js` (Vercel Cron 05 UTC, en roterande källgrupp per dag): Claude söker nya nyheter hos förstahandskällor (`KALLOR` i `api/_lib/bevakning.js`: tillverkare, HRF, CIVD, myndigheter, återkallelser, mässor). Konkurrenter är aldrig källor. Varje ny adress hämtas med web_fetch och går som inskick av typen `redaktion` genom samma AI-granskare och 13 regler. Bild krävs inte för `redaktion` (sätt REDAKTION_KRAVER_BILD=1 för att kräva). Tak: BEVAKA_MAX_PER_DAG (standard 2) och AI_DAGSBUDGET_USD (standard 0,10 USD om dagen, räknas i Blob `kostnad/dagar.json`). Ägaren har en liten API-kredit: Sonnet skriver, Haiku gör resten (`api/_lib/claude.js`). Testa aldrig på dyra modeller.
 - Mejlet [Klar för godkännande] har knappen "Granska och godkänn" (`api/granska.js`): ägaren kan ändra rubrik, ingress och text och godkänner med en knapp. Artikeln sparas i Blob (`artiklar/<id>.json`) på nästa lediga publiceringstid.
-- Publiceringstider: PUBLISH_SLOTS (standard 07, 09, 11, 13, 15, 17, 19 svensk tid), tidigast LAUNCH_AT (standard 2026-12-28 07:00). `src/content.config.ts` läser Blob-artiklarna vid bygget och tar bara med de vars tid passerat. Markdown-artiklar med framtida `date` döljs på samma sätt.
+- Publiceringstider: PUBLISH_SLOTS (standard 07, 09, 11, 13, 15, 17, 19 svensk tid), tidigast LAUNCH_AT (standard 2026-12-19 07:00, alltså redan passerad). `src/content.config.ts` läser Blob-artiklarna vid bygget och tar bara med de vars tid passerat. Markdown-artiklar med framtida `date` döljs på samma sätt.
 - `api/publicera.js` (Vercel Cron 06–18 UTC varannan timme) bygger om sajten via Vercels API när en tid passerats och mejlar avsändaren länken. Kräver VERCEL_TOKEN i Vercel (skapas av ägaren).
 - `node scripts/inskick.mjs bevaka [dagar] [max]` kör bevakningen direkt, `tips <url> [källa]` granskar en egen källa, `ko` visar schemat.
 
