@@ -11,6 +11,7 @@ const DEFAULTS = {
   utreda: 'claude-haiku-5-5',     // utredning av avvikelser
   hitta: 'claude-haiku-5-5',      // bevakningen letar nyheter
   hamta: 'claude-haiku-5-5',      // hämtar källtexten
+  facebook: 'claude-haiku-5-5',   // kort text till Facebook-inlägget
 };
 export const modelFor = (steg) => process.env[`MODEL_${steg.toUpperCase()}`] || DEFAULTS[steg];
 
