@@ -13,7 +13,7 @@ const articles = defineCollection({
     updated: z.coerce.date().optional(),
     section: z.enum(sectionKeys as [string, ...string[]]),
     sub: z.string().optional(),
-    author: z.string().default('Redaktionen'),
+    author: z.string().default('Camperlands redaktion'), // Reportage signeras Nicholas Christiansen
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     imageCredit: z.string().optional(),

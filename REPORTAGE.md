@@ -37,6 +37,7 @@ Skriv i en tråd: *"skriv reportage 261219-kortnamn"*. Claude
 - 700–1 400 ord. Struktur: scenisk inledning, vad reportaget handlar om (inom tre stycken), 3–4 avsnitt med mellanrubriker, 2–3 lyfta citat, faktaruta, slut med ett citat eller en blick framåt.
 - Rubrik enligt sajtens stil (kort, laddad, tankstreck eller kolon, gärna en siffra). Ingress två meningar.
 - Inga leverantörsnamn (AI-tjänster, verktyg) i texten.
+- Byline: reportage signeras `author: "Nicholas Christiansen"` (ägarens beslut 2026-12-19). Allt annat på sajten är "Camperlands redaktion" (standardvärdet).
 
 ## 5. Mall
 
@@ -46,7 +47,7 @@ title: "Sålde villan – nu bor de i en husbil på 7 meter"
 lead: "Två meningar som säger vem, vad och varför det är intressant."
 date: "2026-12-19T07:00:00+01:00"
 section: "reportage"
-author: "Camperlands redaktion"
+author: "Nicholas Christiansen"
 image: "/bilder/reportage/<slug>/topp.jpg"
 imageAlt: "Beskriv bilden"
 imageCredit: "Fotografens namn"
