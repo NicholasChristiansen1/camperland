@@ -48,7 +48,7 @@ const popular = ['nyheter', 'kopguider', 'resor', 'teknik', 'nyborjarskolan', 'l
 
     <h2>Kontakta oss</h2>
     <p>Redaktion, rättelser och annonser: <a href={`mailto:${mail}`}>{mail}</a></p>
-    <p class="muted">Camperland är en del av {c.name}{c.orgnr ? ` (${c.orgnr})` : ''}{c.address ? `, ${c.address}` : ''}, {c.country}.{site.publisher && <><br />Ansvarig utgivare: {site.publisher}</>}</p>
+    <p class="muted">Camperland är en del av {c.name}{c.orgnr ? ` (${c.orgnr})` : ''}{c.address ? `, ${c.address}` : ''}, {c.country}.<br />Sajten drivs av {site.operator}.</p>
   </div>
 </Base>
 <style>

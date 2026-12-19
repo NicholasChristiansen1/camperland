@@ -3,7 +3,7 @@ export const site = {
   name: 'camperland',
   domain: 'camperland.se',
   // Ansvarig utgivare (kräver utgivningsbevis). Tom = visas inte; då visas "Drivs av" i stället.
-  publisher: 'Nicholas Christiansen', // Ansvarig utgivare (Nicho 2026-12-19)
+  publisher: '', // Ingen ansvarig utgivare-rad (Nicho 2026-12-19)
   operator: 'Nicholas Christiansen',
   emails: {
     press: 'redaktion@camperland.se',
