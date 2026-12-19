@@ -10,7 +10,11 @@ imageAlt: "Husbil vid en fjord i kvällsljus"
 imageCredit: "synek / Unsplash"
 ---
 
-Hej och välkommen! Camperland är en ny svensk sajt för alla som reser, eller drömmer om att resa, med husbil, campervan eller husvagn. Vi samlar nyheterna, förklarar reglerna och ger tipsen som gör nästa resa lite enklare.
+Hej och välkommen till camperland.se!
+
+Sajten är till för dig som reser med husbil, campervan eller husvagn, eller drömmer om att göra det. Du kanske har haft husbil i många år och vill hänga med i nyheterna. Du kanske funderar på att köpa eller hyra din första. Eller så bygger du om en skåpbil och letar efter tips. Oavsett var du befinner dig ska du hitta något här.
+
+Vi samlar nyheterna, förklarar reglerna och ger tipsen som gör nästa resa lite enklare.
 
 ## Varför vi startar camperland
 
