@@ -6,7 +6,7 @@ import { put, get } from '@vercel/blob';
 import { safeEqual, SITE } from './common.js';
 
 export const GRAPH = `https://graph.facebook.com/${process.env.FB_GRAPH_VERSION ?? 'v24.0'}`;
-export const PAGE_ID = process.env.FB_PAGE_ID ?? '61597882286081';
+export const PAGE_ID = process.env.FB_PAGE_ID ?? '1569302482925750' // Graph-id för Camperland.se (inte profil-id:t 61597882286081 i adressfältet);
 export const SCOPES = ['pages_show_list', 'pages_read_engagement', 'pages_manage_posts'];
 export const REDIRECT = `${SITE}/api/facebook`;
 const MAX_PER_RUN = Number(process.env.FB_MAX_PER_KORNING ?? 2);
@@ -52,7 +52,9 @@ export async function connect(code) {
   const short = await graph('GET', '/oauth/access_token', { client_id: id, client_secret: secret, redirect_uri: REDIRECT, code });
   const long = await graph('GET', '/oauth/access_token', { grant_type: 'fb_exchange_token', client_id: id, client_secret: secret, fb_exchange_token: short.access_token });
   const pages = await graph('GET', '/me/accounts', { fields: 'id,name,access_token', limit: '100', access_token: long.access_token });
-  const page = (pages.data ?? []).find((p) => p.id === PAGE_ID);
+  const list = pages.data ?? [];
+  // Sidan med rätt id, annars den enda sidan ägaren gav appen tillgång till.
+  const page = list.find((p) => p.id === PAGE_ID) ?? (list.length === 1 ? list[0] : null);
   if (!page) return { ok: false, pages: (pages.data ?? []).map((p) => `${p.name} (${p.id})`) };
   await saveConnection({ pageId: page.id, pageName: page.name, token: page.access_token, connectedAt: new Date().toISOString() });
   return { ok: true, pageName: page.name };
