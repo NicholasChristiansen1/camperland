@@ -1,5 +1,5 @@
 ---
-title: "camperland.se öppnar – camper-, husbils- och husvagnsnyheter varje dag"
+title: "camperland.se öppnar – nyheter om husbil, campervan och husvagn"
 lead: "I dag öppnar camperland.se, en ny svensk nyhetssajt om husbil, campervan och husvagn. Här är vad du kan vänta dig av oss."
 date: "2026-12-19T10:50:00+01:00"
 section: "nyheter"
