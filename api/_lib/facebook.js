@@ -10,6 +10,8 @@ export const PAGE_ID = process.env.FB_PAGE_ID ?? '1569302482925750' // Graph-id 
 export const SCOPES = ['pages_show_list', 'pages_read_engagement', 'pages_manage_posts'];
 export const REDIRECT = `${SITE}/api/facebook`;
 const MAX_PER_RUN = Number(process.env.FB_MAX_PER_KORNING ?? 2);
+// Artiklar som ägaren redan delat för hand. Den automatiska delningen hoppar över dem.
+const MANUELLT_DELADE = ['https://camperland.se/nyheter/valkommen-till-camperland'];
 const MAX_AGE_H = 48; // äldre artiklar delas inte (t.ex. hela arkivet första gången)
 
 const opts = { access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true };
@@ -25,10 +27,17 @@ const saveShared = (s) => put('facebook/delade.json', JSON.stringify(s, null, 1)
 
 // state i inloggningen: tidsstämpel signerad med appens hemlighet, giltig i 15 minuter.
 const hmac = (s) => createHmac('sha256', process.env.FB_APP_SECRET ?? '').update(s).digest('base64url');
-export const makeState = () => { const t = String(Date.now()); return `${t}.${hmac(t)}`; };
-export function validState(state) {
-  const [t, sig] = String(state ?? '').split('.');
-  return Boolean(process.env.FB_APP_SECRET) && safeEqual(hmac(t ?? ''), sig ?? '') && Date.now() - Number(t) < 15 * 60e3;
+// Valfritt: sökvägen till en artikel som ska delas direkt efter inloggningen (ägarens "dela nu").
+export const makeState = (path = '') => {
+  const t = String(Date.now()), p = Buffer.from(path).toString('base64url');
+  return `${t}.${p}.${hmac(`${t}.${p}`)}`;
+};
+// Returnerar { path } om state är giltigt, annars null.
+export function readState(state) {
+  const [t, p, sig] = String(state ?? '').split('.');
+  if (!process.env.FB_APP_SECRET || !t || sig === undefined || !safeEqual(hmac(`${t}.${p}`), sig)) return null;
+  if (Date.now() - Number(t) > 15 * 60e3) return null;
+  return { path: Buffer.from(p ?? '', 'base64url').toString() };
 }
 
 async function graph(method, path, params) {
@@ -57,21 +66,38 @@ export async function connect(code) {
   const page = list.find((p) => p.id === PAGE_ID) ?? (list.length === 1 ? list[0] : null);
   if (!page) return { ok: false, pages: (pages.data ?? []).map((p) => `${p.name} (${p.id})`) };
   await saveConnection({ pageId: page.id, pageName: page.name, token: page.access_token, connectedAt: new Date().toISOString() });
-  return { ok: true, pageName: page.name };
+  return { ok: true, pageName: page.name, pageId: page.id };
 }
 
 // Text till inlägget: ingressen. Rubrik och bild visas av Facebooks länkförhandsvisning.
 export const postText = (a) => (a.lead || a.title).trim();
 
+async function liveArticles() {
+  const res = await fetch(`${SITE}/artiklar.json`, { headers: { 'cache-control': 'no-cache' } });
+  if (!res.ok) throw new Error(`artiklar.json ${res.status}`);
+  return res.json();
+}
+
+// Delar en viss artikel direkt (ägaren har just loggat in). Hoppar över om den redan är delad.
+export async function shareOne(path) {
+  const conn = await loadConnection();
+  const a = (await liveArticles()).find((x) => x.url && new URL(x.url).pathname === path);
+  if (!a) return { error: 'Artikeln finns inte på sajten.' };
+  const shared = await loadShared();
+  if (shared[a.url]) return { already: true, title: a.title };
+  const r = await graph('POST', `/${conn.pageId}/feed`, { message: postText(a), link: a.url, access_token: conn.token });
+  shared[a.url] = { postId: r.id, at: new Date().toISOString(), manual: true };
+  await saveShared(shared);
+  return { postId: r.id, title: a.title };
+}
+
 // Delar artiklar som syns på sajten men inte delats än. Äldsta först, högst MAX_PER_RUN per körning.
 export async function shareNew(now = new Date()) {
   const conn = await loadConnection();
   if (!conn?.token) return { skipped: 'inte kopplad' };
-  const res = await fetch(`${SITE}/artiklar.json`, { headers: { 'cache-control': 'no-cache' } });
-  if (!res.ok) throw new Error(`artiklar.json ${res.status}`);
   const shared = await loadShared();
-  const fresh = (await res.json())
-    .filter((a) => a.url && !shared[a.url])
+  const fresh = (await liveArticles())
+    .filter((a) => a.url && !shared[a.url] && !MANUELLT_DELADE.includes(a.url))
     .filter((a) => { const t = new Date(a.date).getTime(); return t <= now.getTime() && now.getTime() - t < MAX_AGE_H * 3600e3; })
     .sort((a, b) => new Date(a.date) - new Date(b.date))
     .slice(0, MAX_PER_RUN);
