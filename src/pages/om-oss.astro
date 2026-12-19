@@ -4,7 +4,6 @@ import { site } from '../site.config';
 import { sections } from '../i18n/config';
 const c = site.company;
 const mail = site.emails.redaktion;
-const fill = (v: string, what: string) => v || `[${what} fylls i]`;
 const popular = ['nyheter', 'kopguider', 'resor', 'teknik', 'nyborjarskolan', 'lagar'] as const;
 ---
 <Base lang="sv" title="Om camperland.se">
@@ -49,7 +48,7 @@ const popular = ['nyheter', 'kopguider', 'resor', 'teknik', 'nyborjarskolan', 'l
 
     <h2>Kontakta oss</h2>
     <p>Redaktion, rättelser och annonser: <a href={`mailto:${mail}`}>{mail}</a></p>
-    <p class="muted">camperland.se ges ut av {c.name}{c.orgnr ? ` (${c.orgnr})` : ''}, {fill(c.address, 'adress')}, {c.country}.<br />Ansvarig utgivare: {site.publisher}</p>
+    <p class="muted">camperland.se ges ut av {c.name}{c.orgnr ? ` (${c.orgnr})` : ''}{c.address ? `, ${c.address}` : ''}, {c.country}, och drivs av {site.operator}.{site.publisher && <><br />Ansvarig utgivare: {site.publisher}</>}</p>
   </div>
 </Base>
 <style>
