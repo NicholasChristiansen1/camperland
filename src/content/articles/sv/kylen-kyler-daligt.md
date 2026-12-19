@@ -1,7 +1,7 @@
 ---
 title: "Kylen kyler dåligt? – felsök innan du ringer"
 lead: "Ett kylskåp som inte orkar är ett av de vanligaste problemen på sommaren. Ofta finns en enkel förklaring som du kan åtgärda själv."
-date: "2027-01-02T11:00:00+01:00"
+date: "2026-12-25T11:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Kyl"
 translationKey: "kylen-kyler-daligt"

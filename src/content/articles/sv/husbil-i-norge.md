@@ -1,7 +1,7 @@
 ---
 title: "Husbil i Norge – 9 saker att ha koll på"
 lead: "Fjordar, fjäll och midnattssol gör Norge till ett av de mest populära husbilsmålen. Men vägarna, färjorna och reglerna kräver lite förberedelse."
-date: "2027-01-04T09:00:00+01:00"
+date: "2026-12-27T09:00:00+01:00"
 section: "resor"
 sub: "Resmål"
 translationKey: "husbil-i-norge"

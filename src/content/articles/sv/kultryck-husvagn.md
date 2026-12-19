@@ -1,7 +1,7 @@
 ---
 title: "Kultrycket fel? – så lastar du husvagnen säkert"
 lead: "Fel viktfördelning i husvagnen är en vanlig orsak till att ekipaget börjar slingra. Kultrycket och var du lägger lasten gör stor skillnad."
-date: "2026-12-29T17:00:00+01:00"
+date: "2026-12-21T17:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"
 translationKey: "kultryck-husvagn"

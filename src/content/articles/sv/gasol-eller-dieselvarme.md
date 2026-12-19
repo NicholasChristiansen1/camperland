@@ -1,7 +1,7 @@
 ---
 title: "Gasol eller diesel? – välj rätt värmare"
 lead: "Värmaren avgör hur bekväm husbilen är på hösten och vintern. De vanligaste alternativen drivs med gasol eller diesel. Så skiljer de sig."
-date: "2026-12-30T17:00:00+01:00"
+date: "2026-12-22T17:00:00+01:00"
 section: "teknik"
 sub: "Värme"
 translationKey: "gasol-eller-dieselvarme"

@@ -1,7 +1,7 @@
 ---
 title: "Barn i husbilen – så sitter de säkert"
 lead: "Husbilen är en lekstuga på hjul för barnen. Men under färd gäller samma krav på bälten och bilstolar som i vanliga bilar. Här är det viktigaste."
-date: "2026-12-30T11:00:00+01:00"
+date: "2026-12-22T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "barn-i-husbilen"

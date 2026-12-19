@@ -1,7 +1,7 @@
 ---
 title: "Dyr diesel? – 8 sätt att sänka förbrukningen"
 lead: "En husbil drar mer än en personbil, men skillnaden mellan ett lugnt och ett stressat körsätt kan vara stor. Här är det som gör mest nytta."
-date: "2026-12-31T15:00:00+01:00"
+date: "2026-12-23T15:00:00+01:00"
 section: "teknik"
 sub: "Körning"
 translationKey: "spara-bransle-husbil"

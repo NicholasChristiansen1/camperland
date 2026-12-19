@@ -1,7 +1,7 @@
 ---
 title: "Tvätta husbilen – undvik de dyra misstagen"
 lead: "En husbil är för hög för de flesta automattvättar och har ytor som tål mindre än en vanlig bil. Så tvättar du den utan att skada lack, tätningar och fönster."
-date: "2027-01-01T11:00:00+01:00"
+date: "2026-12-24T11:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "tvatta-husbilen"

@@ -1,7 +1,7 @@
 ---
 title: "Laga mat i husbilen – 10 smarta knep"
 lead: "Ett litet kök kräver lite planering. Med rätt utrustning och några enkla knep blir matlagningen i husbilen både enkel och god."
-date: "2027-01-03T11:00:00+01:00"
+date: "2026-12-26T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "laga-mat-i-husbilen"

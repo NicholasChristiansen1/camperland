@@ -1,7 +1,7 @@
 ---
 title: "Vinterdäck på husbilen – reglerna och råden"
 lead: "En tung husbil på vintervägar kräver rätt däck. Här är vad du ska tänka på, och varför du alltid ska kolla reglerna i länderna du kör igenom."
-date: "2027-01-01T17:00:00+01:00"
+date: "2026-12-24T17:00:00+01:00"
 section: "lagar"
 sub: "Vinter"
 translationKey: "vinterdack-husbil"

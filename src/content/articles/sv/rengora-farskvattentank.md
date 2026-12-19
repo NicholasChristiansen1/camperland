@@ -1,7 +1,7 @@
 ---
 title: "Unket vatten i tanken – så rengör du systemet"
 lead: "Färskvattentanken behöver tvättas och desinficeras regelbundet. Här är rutinen som håller vattnet fräscht hela säsongen."
-date: "2026-12-29T15:00:00+01:00"
+date: "2026-12-21T15:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Vatten och avlopp"
 translationKey: "rengora-farskvattentank"

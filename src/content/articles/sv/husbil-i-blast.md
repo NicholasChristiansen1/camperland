@@ -1,7 +1,7 @@
 ---
 title: "Hård vind på motorvägen – 7 råd för husbilen"
 lead: "En husbil har stor sidoyta och hög tyngdpunkt. När det blåser hårt kan en vindby flytta bilen en halv meter. Så kör du säkert."
-date: "2026-12-30T09:00:00+01:00"
+date: "2026-12-22T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Körning"
 translationKey: "husbil-i-blast"

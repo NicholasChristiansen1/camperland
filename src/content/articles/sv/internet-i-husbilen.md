@@ -1,7 +1,7 @@
 ---
 title: "Internet i husbilen – router, antenn eller mobil?"
 lead: "Vill du jobba, streama eller bara ha stabil uppkoppling på resan finns tre vägar. Här är skillnaderna."
-date: "2027-01-01T09:00:00+01:00"
+date: "2026-12-24T09:00:00+01:00"
 section: "teknik"
 sub: "El och uppkoppling"
 translationKey: "internet-i-husbilen"

@@ -1,7 +1,7 @@
 ---
 title: "Läcker takluckan? – så hittar och tätar du"
 lead: "Ett läckage i taket kan ge dyra fuktskador innan du ens märker det. Upptäck läckan tidigt och täta på rätt sätt."
-date: "2026-12-31T17:00:00+01:00"
+date: "2026-12-23T17:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "tata-takluckan"

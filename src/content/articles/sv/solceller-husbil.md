@@ -1,7 +1,7 @@
 ---
 title: "Solceller på taket – så mycket ström ger de"
 lead: "Solpaneler gör husbilen friare från campingens el. Men hur mycket ger de egentligen, och hur stort ska systemet vara? Här är grunderna."
-date: "2026-12-28T11:00:00+01:00"
+date: "2026-12-20T11:00:00+01:00"
 section: "teknik"
 sub: "El"
 translationKey: "solceller-husbil"

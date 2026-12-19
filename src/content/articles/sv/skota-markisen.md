@@ -1,7 +1,7 @@
 ---
 title: "Markisen – så håller den i många år"
 lead: "Markisen ger husbilen ett extra rum, men går lätt sönder av vind och regn. Så använder och sköter du den rätt."
-date: "2027-01-02T17:00:00+01:00"
+date: "2026-12-25T17:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "skota-markisen"

@@ -1,7 +1,7 @@
 ---
 title: "Hunden med på husbilssemestern – checklistan"
 lead: "Husbilen är ett av de bästa sätten att semestra med hund. Med lite planering blir det bra för både hunden och resten av familjen."
-date: "2027-01-01T15:00:00+01:00"
+date: "2026-12-24T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "hund-i-husbilen"

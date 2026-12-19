@@ -1,7 +1,7 @@
 ---
 title: "Försäkra husbilen – 8 frågor att ställa"
 lead: "En husbil är både fordon och bostad. Försäkringen behöver täcka båda. Här är frågorna du bör ställa innan du skriver på."
-date: "2027-01-03T17:00:00+01:00"
+date: "2026-12-26T17:00:00+01:00"
 section: "kopguider"
 sub: "Försäkring"
 translationKey: "forsakra-husbilen"

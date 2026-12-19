@@ -1,7 +1,7 @@
 ---
 title: "Byt till LED – så sparar du batteriet"
 lead: "Gamla halogenlampor drar mycket ström från boddelens batteri. Att byta till LED är ett av de enklaste och billigaste sätten att stå längre utan el."
-date: "2026-12-31T11:00:00+01:00"
+date: "2026-12-23T11:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "El"
 translationKey: "byta-till-led"

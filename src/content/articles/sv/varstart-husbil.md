@@ -1,7 +1,7 @@
 ---
 title: "Vårstart – 10 kontroller efter vinterförvaringen"
 lead: "När husbilen ska ut efter vintern är det läge att gå igenom den ordentligt. Här är checklistan för en trygg första resa."
-date: "2027-01-03T09:00:00+01:00"
+date: "2026-12-26T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "varstart-husbil"

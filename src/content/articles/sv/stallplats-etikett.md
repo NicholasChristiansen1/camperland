@@ -1,7 +1,7 @@
 ---
 title: "Första natten på ställplats – 9 oskrivna regler"
 lead: "Ställplatser är enkla och billiga, men det finns en etikett som erfarna husbilsägare förväntar sig. Så blir du en uppskattad granne."
-date: "2026-12-29T11:00:00+01:00"
+date: "2026-12-21T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Ställplats"
 translationKey: "stallplats-etikett"

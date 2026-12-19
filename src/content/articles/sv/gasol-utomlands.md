@@ -1,7 +1,7 @@
 ---
 title: "Gasol utomlands – därför passar inte flaskan"
 lead: "Gasolflaskor och kopplingar ser olika ut i Europa. Den som reser länge riskerar att stå utan gasol. Så förbereder du dig."
-date: "2027-01-04T11:00:00+01:00"
+date: "2026-12-27T11:00:00+01:00"
 section: "resor"
 sub: "Utomlands"
 translationKey: "gasol-utomlands"

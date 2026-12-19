@@ -1,7 +1,7 @@
 ---
 title: "Hitta ställplats – så letar du som en van"
 lead: "Det finns tusentals ställplatser i Europa. Konsten är att hitta en bra för kvällen, utan att köra runt i timmar."
-date: "2027-01-03T15:00:00+01:00"
+date: "2026-12-26T15:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"
 translationKey: "hitta-stallplats"

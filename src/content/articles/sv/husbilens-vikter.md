@@ -1,7 +1,7 @@
 ---
 title: "Tjänstevikt, totalvikt, lastvikt – så räknar du"
 lead: "Husbilens vikter är bland det mest missförstådda i hela hobbyn. Här är begreppen förklarade och hur du tar reda på om du kör överlastat."
-date: "2027-01-02T09:00:00+01:00"
+date: "2026-12-25T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vikter"
 translationKey: "husbilens-vikter"

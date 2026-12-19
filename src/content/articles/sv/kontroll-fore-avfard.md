@@ -1,7 +1,7 @@
 ---
 title: "Innan du kör iväg – 12 punkter på 5 minuter"
 lead: "Takluckan öppen, steget ute eller elkabeln kvar i stolpen. Med en snabb runda runt bilen innan avfärd slipper du de vanligaste missarna."
-date: "2027-01-02T15:00:00+01:00"
+date: "2026-12-25T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Körning"
 translationKey: "kontroll-fore-avfard"

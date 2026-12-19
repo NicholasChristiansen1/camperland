@@ -1,7 +1,7 @@
 ---
 title: "Står husbilen snett? – så nivellerar du rätt"
 lead: "Lutar bilen sover du sämre, dörrarna går upp av sig själva och absorptionskylen kan fungera sämre. Med kilar och ett vattenpass löser du det på några minuter."
-date: "2026-12-29T09:00:00+01:00"
+date: "2026-12-21T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Ställplats"
 translationKey: "nivellera-husbilen"

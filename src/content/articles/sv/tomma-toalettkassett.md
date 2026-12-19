@@ -1,7 +1,7 @@
 ---
 title: "Tömma toakassetten – så slipper du lukten"
 lead: "Toalettkassetten är husbilslivets minst glamorösa syssla. Med rätt rutin går det snabbt, utan lukt och utan stänk."
-date: "2026-12-28T15:00:00+01:00"
+date: "2026-12-20T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vatten och avlopp"
 translationKey: "tomma-toalettkassett"

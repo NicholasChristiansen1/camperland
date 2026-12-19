@@ -1,7 +1,7 @@
 ---
 title: "Litium eller bly? – så väljer du fritidsbatteri"
 lead: "Litiumbatterier har blivit vanliga i husbilar. De väger mindre och går att använda mer, men kostar mer och kräver rätt laddning. Här är skillnaderna."
-date: "2026-12-28T17:00:00+01:00"
+date: "2026-12-20T17:00:00+01:00"
 section: "teknik"
 sub: "El"
 translationKey: "litium-eller-blybatteri"

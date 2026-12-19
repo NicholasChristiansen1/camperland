@@ -1,7 +1,7 @@
 ---
 title: "Backa med husvagn – tricket som gör det lätt"
 lead: "Att backa med släp känns bakvänt i början. Med ett enkelt grepp på ratten och lite övning blir det betydligt lättare."
-date: "2026-12-30T15:00:00+01:00"
+date: "2026-12-22T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"
 translationKey: "backa-med-husvagn"

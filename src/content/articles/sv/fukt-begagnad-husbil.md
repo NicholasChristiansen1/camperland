@@ -1,7 +1,7 @@
 ---
 title: "Köpa begagnad husbil – fukten avgör allt"
 lead: "Fuktskador är den dyraste överraskningen i en begagnad husbil eller husvagn. Så letar du efter tecknen innan du skriver på."
-date: "2026-12-31T09:00:00+01:00"
+date: "2026-12-23T09:00:00+01:00"
 section: "kopguider"
 sub: "Begagnat"
 translationKey: "fukt-begagnad-husbil"
