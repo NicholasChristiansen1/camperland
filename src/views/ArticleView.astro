@@ -4,6 +4,8 @@ import Base from '../layouts/Base.astro';
 import Sidebar from '../components/Sidebar.astro';
 import Feed from '../components/Feed.astro';
 import AdSlot from '../components/AdSlot.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { site } from '../site.config';
 import { getArticles, articlePath, fmtDate, langOf, type Article } from '../lib/articles';
 import { getCollection } from 'astro:content';
 import { sections, t, type SectionKey } from '../i18n/config';
@@ -51,6 +53,7 @@ const isReportage = d.section === 'reportage';
         {d.source && <p class="meta" style="border:0">{t(lang, 'article.source')}: {d.sourceUrl ? <a href={d.sourceUrl} rel="nofollow noopener">{d.source}</a> : d.source}</p>}
         <a class="share" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">{t(lang, 'article.share')}</a>
       </article>
+      {lang === 'sv' && site.newsletter && <Newsletter source="artikel" title="Missa inga husbilsnyheter" />}
       <AdSlot pos="article" lang={lang} />
       <Feed lang={lang} items={more} title={t(lang, 'article.more')} />
     </div>
