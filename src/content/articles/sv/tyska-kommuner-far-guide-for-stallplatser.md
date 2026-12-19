@@ -7,6 +7,9 @@ sub: "Ställplatser"
 source: "Pressmeddelande från Caravaning Industrie Verband (CIVD)"
 sourceUrl: "https://www.presseportal.de/pm/50926/6385491"
 translationKey: "civd-politikbrief-stallplatser"
+image: "/bilder/tyska-kommuner-far-guide-for-stallplatser.jpg"
+imageAlt: "Campingbilar parkerade vid havet, bord och stolar i förgrunden"
+imageCredit: "Erik Fabian / Unsplash"
 ---
 
 Den tyska branschorganisationen CIVD har gett ut ett nytt underlag för kommuner som funderar på att bygga ställplatser för husbilar. Det ska hjälpa dem att svara på frågor som var en ställplats passar, vilken modell som passar kommunen och vad som måste utredas innan man sätter igång.

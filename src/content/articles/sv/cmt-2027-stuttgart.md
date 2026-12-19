@@ -7,6 +7,9 @@ sub: "CMT 2027"
 source: "Messe Stuttgart"
 sourceUrl: "https://www.messe-stuttgart.de/cmt/en/fair/at-a-glance/"
 translationKey: "cmt-2027"
+image: "/bilder/cmt-2027-stuttgart.jpg"
+imageAlt: "Husvagnar och husbilar uppställda på rad på en äng"
+imageCredit: "Maryna Nikolaieva / Unsplash"
 ---
 
 Den som inte orkar vänta till hösten för att se nya husbilar kan åka till Stuttgart i januari. Mässan CMT pågår **16–24 januari 2027** och enligt arrangören Messe Stuttgart visas omkring 1 200 husvagnar, husbilar och andra fritidsfordon, plus utrustning för campingsemestern.

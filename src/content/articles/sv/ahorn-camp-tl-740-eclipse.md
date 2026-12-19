@@ -7,6 +7,9 @@ sub: "Nya modeller"
 source: "promobil"
 sourceUrl: "https://www.promobil.de/neuheiten/erste-cmt-neuheit-ahorn-camp-tl-740-eclipse/"
 translationKey: "ahorn-camp-tl-740-eclipse"
+image: "/bilder/ahorn-camp-tl-740-eclipse.jpg"
+imageAlt: "Upplyst husbil vid ett picknickbord på en skogscamping"
+imageCredit: "Fabio Sasso / Unsplash"
 ---
 
 Tyska Ahorn Camp visar en ny halvintegrerad husbil på CMT i Stuttgart i januari. TL 740 Eclipse bygger på Renault Master och är 7,48 meter lång, 2,32 meter bred och 2,85 meter hög.

@@ -7,6 +7,9 @@ sub: "Europa"
 source: "Pressmeddelande från Caravaning Industrie Verband (CIVD)"
 sourceUrl: "https://www.presseportal.de/pm/50926/6389204"
 translationKey: "tyskland-farre-husbilar-2026"
+image: "/bilder/tyskland-farre-nya-husbilar-2026.jpg"
+imageAlt: "Vit campervan på en grusväg under mulen himmel"
+imageCredit: "Fabio Sasso / Unsplash"
 ---
 
 Den tyska husbilsmarknaden, Europas största, backar efter flera rekordår. Från januari till och med oktober 2026 registrerades 61 447 nya husbilar i Tyskland. Det är 8,1 procent färre än samma period i fjol, enligt branschorganisationen Caravaning Industrie Verband (CIVD).
