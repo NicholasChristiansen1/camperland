@@ -16,7 +16,7 @@ export const site = {
   controller: { name: 'Magnitude Communications SL', orgnr: '', address: '', country: 'Spanien' },
   // Bolaget bakom sajten (Om oss-sidan). Ansvarig utgivare står i publisher.
   company: { name: 'Magnitude Communications SL', orgnr: '', address: '', country: 'Spanien' },
-  facebook: '', // t.ex. https://www.facebook.com/camperland.se
+  facebook: 'https://www.facebook.com/profile.php?id=61597882286081', // byt till facebook.com/<användarnamn> om sidan får ett
   // Google AdSense: sätt t.ex. 'ca-pub-1234567890123456'. Tom sträng = grå platshållare visas.
   adsenseClient: '',
   // Slot-id per annonsplats från AdSense, fylls i när annonserna är skapade där.

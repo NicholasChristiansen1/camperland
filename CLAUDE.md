@@ -33,3 +33,6 @@ Hantera inskick med `node scripts/inskick.mjs` (kräver `.admin-token.local` med
 
 ## Veckobrevet
 Anmälan i sidokolumnen, under varje artikel och på /nyhetsbrev (`src/components/Newsletter.astro`). Dubbel bekräftelse via `api/nyhetsbrev.js`; bekräftade prenumeranter läggs i Resend-segmentet "Veckobrev camperland.se" och samtycket loggas i Blob `nyhetsbrev/samtycke/`. Fredagar 06 UTC lägger `api/veckobrev.js` veckans artiklar i ett broadcast-utkast i Resend och mejlar redaktion@ en knapp "Granska och skicka". Inget går till prenumeranterna förrän ägaren trycker. Kräver `RESEND_NYHETSBREV_KEY` (Resend-nyckel med full åtkomst). Resends gratisnivå: 1 000 kontakter för utskick, 100 transaktionsmejl per dag (bekräftelsemejlen räknas där).
+
+## Facebook-sidan
+Sidan "Camperland.se" (id 61597882286081, FB_PAGE_ID). `api/facebook.js` delar nya artiklar automatiskt (Vercel Cron 30 minuter efter varje publiceringstid): ingressen som text och länken, högst 2 per körning (FB_MAX_PER_KORNING), bara artiklar från de senaste 48 timmarna, redan delade loggas i Blob `facebook/delade.json`. Ingen AI-kostnad. Kräver FB_APP_ID och FB_APP_SECRET i Vercel; ägaren kopplar sidan en gång via `/api/facebook?koppla=1` (sidtoken sparas i Blob `facebook/koppling.json`). `/api/facebook?status=1` visar kopplingen. Bryts den mejlas redaktion@ en länk för att koppla om.

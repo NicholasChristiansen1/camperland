@@ -71,6 +71,34 @@
     {
       "path": "/api/veckobrev",
       "schedule": "0 6 * * 5"
+    },
+    {
+      "path": "/api/facebook?k=06",
+      "schedule": "30 6 * * *"
+    },
+    {
+      "path": "/api/facebook?k=08",
+      "schedule": "30 8 * * *"
+    },
+    {
+      "path": "/api/facebook?k=10",
+      "schedule": "30 10 * * *"
+    },
+    {
+      "path": "/api/facebook?k=12",
+      "schedule": "30 12 * * *"
+    },
+    {
+      "path": "/api/facebook?k=14",
+      "schedule": "30 14 * * *"
+    },
+    {
+      "path": "/api/facebook?k=16",
+      "schedule": "30 16 * * *"
+    },
+    {
+      "path": "/api/facebook?k=18",
+      "schedule": "30 18 * * *"
     }
   ]
 }
