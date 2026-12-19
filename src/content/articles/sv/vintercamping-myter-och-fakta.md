@@ -26,7 +26,7 @@ Förbrukningen ökar mycket på vintern. Ta med reservflaska och välj gärna ca
 
 ## Myt 4: "Det blir fuktigt och möglar"
 
-Kondens är ett verkligt problem, men det går att hantera med ventilation. Vädra en stund varje dag, även när det är kallt.
+Kondens är ett verkligt problem, men det går att hantera med ventilation. [Läs vår guide om kondens.](/teknik/kondens-och-ventilation)
 
 ## Myt 5: "Det är farligt att köra på vintern"
 

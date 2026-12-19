@@ -1,19 +1,18 @@
 ---
 title: "Plåtis, alkov, tjänstevikt – ordlistan du behöver"
 lead: "Husbilsvärlden har ett eget språk. Här är orden du behöver kunna innan du börjar leta husbil."
-date: "2026-12-11T08:00:00+01:00"
+date: "2026-12-19T11:20:00+01:00"
 section: "nyborjarskolan"
 sub: "Grunderna"
 translationKey: "ordlista-for-nyborjare"
 image: "/bilder/ordlista-for-nyborjare.jpg"
 imageAlt: "Husbilar och husvagnar på en camping, sedd ovanifrån"
 imageCredit: "Erik Fabian / Unsplash"
-draft: true
 ---
 
 **Alkov** – Husbil med en sovplats ovanför förarhytten. Bra för familjer, men högre och därmed mer luftmotstånd.
 
-**Absorptionskyl** – Kylskåp som kan gå på gasol, 230 volt och 12 volt. [Läs mer i vår guide.](/kopguider/kompressorkyl-eller-absorptionskyl)
+**Absorptionskyl** – Kylskåp som kan gå på gasol, 230 volt och 12 volt.
 
 **Campervan / plåtis** – Ombyggd skåpbil. Smidig att köra och parkera, men mindre plats.
 
@@ -21,7 +20,7 @@ draft: true
 
 **DC/DC-laddare** – Laddare som laddar boddelens batteri från bilens generator under körning.
 
-**Fricamping** – Att övernatta utanför camping och ställplats. Allemansrätten gäller inte motorfordon. [Så här är reglerna.](/lagar-och-regler/fricamping-och-allemansratten)
+**Fricamping** – Att övernatta utanför camping och ställplats. Allemansrätten gäller inte motorfordon.
 
 **Gråvatten** – Diskvatten och duschvatten. Töms på tömningsstation.
 
@@ -33,7 +32,7 @@ draft: true
 
 **Landström** – 230 volt från en stolpe på campingen eller ställplatsen.
 
-**Ställplats** – Plats för husbilar att övernatta, ofta enklare än camping. [Skillnaden förklaras här.](/nyborjarskolan/stallplats-eller-camping)
+**Ställplats** – Plats för husbilar att övernatta, ofta enklare än camping.
 
 **Tjänstevikt** – Vad husbilen väger i körklart skick enligt tillverkaren. Kolla alltid vad som ingår.
 
