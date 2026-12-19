@@ -25,16 +25,20 @@ const jsonLd = {
   author: { '@type': 'Organization', name: d.author }, publisher: { '@type': 'Organization', name: 'camperland' },
   ...(d.image ? { image: [new URL(d.image, Astro.site).toString()] } : {}), mainEntityOfPage: url, inLanguage: lang,
 };
+// Vinjetten Reportage får luftigare layout, lästid och stora citat (se src/styles/reportage.css)
+import { readMinutes } from '../lib/reportage';
+import '../styles/reportage.css';
+const isReportage = d.section === 'reportage';
 ---
 <Base lang={lang} title={d.title} description={d.lead} current={d.section as SectionKey} image={d.image} type="article" alternates={alternates}>
   <AdSlot pos="top" lang={lang} />
   <div class="grid">
     <div>
-      <article class="article">
+      <article class:list={['article', { reportage: d.section === 'reportage' }]}>
         <span class="kicker">{sections[d.section as SectionKey].label[lang]}{d.sub && ` · ${d.sub}`}</span>
         <h1>{d.title}</h1>
         <p class="lead">{d.lead}</p>
-        <div class="meta">{d.author} · {fmtDate(d.date, lang)}{d.updated && ` · uppdaterad ${fmtDate(d.updated, lang)}`}</div>
+        <div class="meta">{d.author} · {fmtDate(d.date, lang)}{d.updated && ` · uppdaterad ${fmtDate(d.updated, lang)}`}{isReportage && ` · ${readMinutes(article)} ${lang === 'de' ? 'Min. Lesezeit' : 'min läsning'}`}</div>
         {d.example && <p class="notice"><strong>{t(lang, 'article.example')}.</strong> Den här texten visar hur sajten ser ut och är inte en verklig nyhet. Den tas bort före lansering.</p>}
         {d.sponsored && <p class="notice"><strong>{t(lang, 'ad.label')}.</strong></p>}
         {d.image && (
