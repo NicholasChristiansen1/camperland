@@ -9,6 +9,7 @@ export async function POST(request) {
   let d;
   try { d = await request.json(); } catch { return json(400, { message: 'Något gick fel. Försök igen.' }); }
   if (d.website) return json(200, { message: 'Tack!' }); // honungsfälla för spam
+  if (!process.env.RESEND_NYHETSBREV_KEY) return json(503, { message: 'Veckobrevet startar snart.' });
   const email = String(d.email ?? '').trim().toLowerCase().slice(0, 320);
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) return json(422, { message: 'Skriv en giltig e-postadress.' });
   if (d.samtycke !== true) return json(422, { message: 'Kryssa i rutan för att godkänna utskicken.' });

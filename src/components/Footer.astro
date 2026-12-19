@@ -17,7 +17,7 @@ const { lang } = Astro.props;
     <div>
       <h3>Kontakt</h3>
       <ul>
-        {lang === 'sv' && <li><a href="/nyhetsbrev">Veckobrevet</a></li>}
+        {lang === 'sv' && site.newsletter && <li><a href="/nyhetsbrev">Veckobrevet</a></li>}
         <li><a href={pagePath(lang, 'submit')}>{t(lang, 'footer.submit')}</a></li>
         <li><a href={pagePath(lang, 'advertise')}>{t(lang, 'footer.advertise')}</a></li>
         <li><a href={pagePath(lang, 'about')}>{t(lang, 'footer.about')}</a></li>

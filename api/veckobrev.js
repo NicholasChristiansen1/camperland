@@ -27,6 +27,7 @@ ${top.image ? `<a href="${esc(top.url)}"><img src="${esc(top.image)}" alt="" wid
 async function draft() {
   const now = new Date();
   if (now < LAUNCH_AT) return json(200, { skipped: 'före lansering' });
+  if (!process.env.RESEND_NYHETSBREV_KEY) return json(200, { skipped: 'RESEND_NYHETSBREV_KEY saknas' });
   const res = await fetch(`${SITE}/artiklar.json`, { headers: { 'cache-control': 'no-cache' } });
   if (!res.ok) return json(502, { error: `artiklar.json ${res.status}` });
   const since = now.getTime() - DAYS * 864e5;
