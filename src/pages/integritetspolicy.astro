@@ -1,20 +1,99 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site } from '../site.config';
+const c = site.controller;
+const mail = site.emails.redaktion;
+const updated = '19 december 2026';
 ---
 <Base lang="sv" title="Integritetspolicy">
-  <div class="page">
+  <div class="page policy">
     <h1>Integritetspolicy</h1>
-    <p><em>Utkast. Ska granskas innan sajten lanseras.</em></p>
-    <h2>Inskick av pressmeddelanden och tips</h2>
-    <p>När du skickar in material via camperland.se/skicka-in sparar vi namn, e-post, telefon och (för företag) organisationsnummer. Uppgifterna används bara för redaktionell kontakt om ditt inskick. Overifierade inskick raderas efter 7 dagar. Övriga kontaktuppgifter sparas i högst 24 månader.</p>
-    <h2>Hur inskick behandlas</h2>
-    <p>Inskick och bilder lagras hos Vercel. Bekräftelsemejl skickas via Resend. Texten i ett bekräftat inskick bedöms och bearbetas av en AI-tjänst från Anthropic, som hjälper redaktionen att skriva ett utkast. Inget publiceras utan att en människa på redaktionen har godkänt det.</p>
-    <h2>Besöksstatistik</h2>
-    <p>Vi mäter antal besök med Vercel Web Analytics. Det sker utan cookies och utan att du kan identifieras. Statistiken används för att se vilka artiklar som läses mest.</p>
-    <h2>Annonser och cookies</h2>
-    <p>Just nu sätter sajten inga cookies. När vi börjar visa annonser via Google AdSense kan Google använda cookies för att visa och anpassa annonser. Innan det sker visas en samtyckesruta där du själv väljer vad du godkänner.</p>
-    <h2>Dina rättigheter</h2>
-    <p>Du kan begära utdrag, rättelse eller radering av dina uppgifter: <a href={`mailto:${site.emails.redaktion}`}>{site.emails.redaktion}</a>.</p>
+    <p class="muted">Senast uppdaterad {updated}</p>
+
+    <h2>Kort version</h2>
+    <ul>
+      <li>Du kan läsa camperland.se utan att lämna några personuppgifter, och sajten sätter i dag inga cookies.</li>
+      <li>Skickar du in ett pressmeddelande eller tips sparar vi dina kontaktuppgifter för att kunna hantera inskicket. Vi säljer dem aldrig, använder dem aldrig för marknadsföring och publicerar aldrig din e-post eller ditt telefonnummer.</li>
+      <li>Inget publiceras utan att en människa på redaktionen har godkänt det.</li>
+      <li>Du kan när som helst be oss visa, rätta eller radera dina uppgifter: <a href={`mailto:${mail}`}>{mail}</a>.</li>
+    </ul>
+
+    <h2>1. Vem ansvarar för dina uppgifter?</h2>
+    <p>Personuppgiftsansvarig för camperland.se är {c.name}{c.orgnr ? ` (${c.orgnr})` : ''}{c.address ? `, ${c.address}` : ''}, {c.country}. Sajten drivs av {site.operator}. Frågor om personuppgifter skickar du till <a href={`mailto:${mail}`}>{mail}</a>.</p>
+
+    <h2>2. Ord vi använder</h2>
+    <p><strong>Personuppgifter</strong> är allt som direkt eller indirekt kan kopplas till dig som person, till exempel namn, e-postadress, telefonnummer och IP-adress. <strong>Behandling</strong> är allt vi gör med uppgifterna: att samla in, spara, läsa, skicka vidare och radera. <strong>Personuppgiftsbiträde</strong> är ett företag som behandlar uppgifter för vår räkning och enligt våra instruktioner.</p>
+
+    <h2>3. Vilka uppgifter vi samlar in</h2>
+    <h3>När du bara läser</h3>
+    <p>Vi mäter besök med ett statistikverktyg som inte sätter cookies och inte sparar uppgifter som identifierar dig. Vi ser bara sammanräknade siffror, till exempel hur många som läst en artikel och från vilket land. Vår webbhotellsleverantör behandlar tekniska uppgifter som IP-adress kortvarigt för att kunna leverera sidan och skydda den mot attacker.</p>
+    <h3>När du skickar in ett pressmeddelande eller tips</h3>
+    <p>Via <a href="/skicka-in">camperland.se/skicka-in</a> sparar vi:</p>
+    <ul>
+      <li>namn, e-postadress och telefonnummer</li>
+      <li>om du skickar som företag: företagets namn, land, organisationsnummer eller motsvarande och din roll</li>
+      <li>det du skickar in: text, länkar, bilder, logotyp och bilagor samt uppgift om fotograf</li>
+      <li>tidpunkt, IP-adress och om du har bekräftat din e-post, för att kunna stoppa missbruk och falska inskick</li>
+    </ul>
+    <h3>När du mejlar oss</h3>
+    <p>Mejl till redaktionen sparas i vår e-post så länge det behövs för att hantera ärendet.</p>
+
+    <h2>4. Varför vi behandlar uppgifterna och med vilket stöd</h2>
+    <table>
+      <thead><tr><th>Ändamål</th><th>Rättslig grund</th></tr></thead>
+      <tbody>
+        <tr><td>Ta emot, bedöma och publicera nyheter du skickat in, och kontakta dig om dem</td><td>Berättigat intresse: att kunna bedriva nyhetsjournalistik och kontrollera källor</td></tr>
+        <tr><td>Bekräfta din e-postadress och meddela dig när en nyhet publicerats</td><td>Berättigat intresse</td></tr>
+        <tr><td>Förhindra spam, bedrägerier och missbruk av formuläret</td><td>Berättigat intresse: att skydda sajten och läsarna</td></tr>
+        <tr><td>Mäta hur sajten används, utan att identifiera dig</td><td>Berättigat intresse</td></tr>
+        <tr><td>Annonser och cookies när vi börjar visa annonser</td><td>Ditt samtycke</td></tr>
+        <tr><td>Uppfylla krav i lag, till exempel bokföring vid annonsköp</td><td>Rättslig förpliktelse</td></tr>
+      </tbody>
+    </table>
+    <p>Journalistiskt material omfattas dessutom av särskilda undantag i dataskyddsreglerna. Det innebär till exempel att vi inte raderar en publicerad nyhet bara för att någon nämns i den, men vi rättar alltid sakfel.</p>
+
+    <h2>5. Digitala verktyg i redaktionen</h2>
+    <p>Redaktionen använder digitala verktyg, bland annat AI, för att bedöma inskick, ta fram utkast och kontrollera fakta. Dina kontaktuppgifter skickas inte till de verktygen, bara texten och namnet på företaget eller att du är privatperson. Leverantörerna får inte använda uppgifterna för egna syften. Ingenting publiceras utan att en människa på redaktionen har läst och godkänt det, och inga beslut som har rättsliga eller liknande följder för dig fattas automatiskt.</p>
+
+    <h2>6. Vilka vi delar uppgifterna med</h2>
+    <p>Vi säljer aldrig personuppgifter. Vi delar dem bara med de leverantörer som behövs för att driva sajten, och de får bara använda uppgifterna för vår räkning:</p>
+    <ul>
+      <li>leverantörer av webbhotell, lagring och besöksstatistik</li>
+      <li>leverantörer av e-post och utskick</li>
+      <li>leverantörer av redigerings- och AI-verktyg</li>
+      <li>annonsnätverk, när vi börjar visa annonser och bara med ditt samtycke till cookies</li>
+    </ul>
+    <p>Några av leverantörerna finns utanför EU/EES, bland annat i USA. Överföringen sker då med stöd av EU-kommissionens beslut om EU–US Data Privacy Framework eller EU:s standardavtalsklausuler. Vill du veta vilka leverantörer vi använder, mejla oss. Vi kan också behöva lämna ut uppgifter till myndigheter om lagen kräver det.</p>
+
+    <h2>7. Cookies och annonser</h2>
+    <p>Just nu sätter camperland.se inga cookies. Sajten finansieras med annonser, och när vi börjar visa annonser via Google AdSense kan Google och dess partner använda cookies och liknande teknik för att visa, mäta och anpassa annonser. Innan det sker visas en samtyckesruta där du själv väljer vad du godkänner, och du kan ändra ditt val när som helst. Säger du nej får du fortfarande annonser, men de anpassas inte efter dig. Läs mer om hur Google använder uppgifter på <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com</a>.</p>
+
+    <h2>8. Hur länge vi sparar uppgifterna</h2>
+    <ul>
+      <li>Inskick där e-posten aldrig bekräftats: raderas automatiskt efter 7 dagar.</li>
+      <li>Bekräftade inskick och kontaktuppgifter: högst 24 månader, sedan raderas de.</li>
+      <li>Publicerade artiklar: ligger kvar som en del av vårt nyhetsarkiv. Ditt namn eller företag står bara med om det är en del av nyheten.</li>
+      <li>Uppgifter vi måste spara enligt lag, till exempel för bokföring: så länge lagen kräver.</li>
+    </ul>
+
+    <h2>9. Dina rättigheter</h2>
+    <p>Du har rätt att få veta vilka uppgifter vi har om dig och få en kopia, att få felaktiga uppgifter rättade, att få uppgifter raderade, att begränsa behandlingen och att invända mot behandling som bygger på berättigat intresse. Du har också rätt att få ut uppgifter du själv lämnat i ett maskinläsbart format och att när som helst ta tillbaka ett samtycke. Mejla <a href={`mailto:${mail}`}>{mail}</a>, så svarar vi inom en månad.</p>
+    <p>Tycker du att vi hanterar dina uppgifter fel kan du klaga hos Integritetsskyddsmyndigheten (<a href="https://www.imy.se" rel="noopener">imy.se</a>) i Sverige, hos tillsynsmyndigheten i landet där du bor, eller hos spanska Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>
+
+    <h2>10. Säkerhet</h2>
+    <p>Inskick och bilder lagras i en privat lagringsyta som inte är åtkomlig från internet. Bara redaktionen har tillgång till dem, och all trafik till sajten är krypterad.</p>
+
+    <h2>11. Ändringar</h2>
+    <p>Vi uppdaterar den här policyn när sajten förändras, till exempel när vi börjar visa annonser. Datumet högst upp visar när den senast ändrades. Större ändringar berättar vi om på sajten.</p>
+
+    <h2>12. Kontakt</h2>
+    <p>{c.name}{c.address ? `, ${c.address}` : ''}, {c.country}<br />Drivs av {site.operator}<br />E-post: <a href={`mailto:${mail}`}>{mail}</a></p>
   </div>
 </Base>
+<style>
+  .policy table { width: 100%; border-collapse: collapse; margin: 10px 0 16px; font-size: 15px; }
+  .policy th, .policy td { text-align: left; vertical-align: top; padding: 8px 10px; border-top: 1px solid #e3e3e3; }
+  .policy th { border-top: 0; font-size: 13px; text-transform: uppercase; color: #666; }
+  .policy .muted { color: #666; font-size: 14px; }
+  .policy h3 { font-size: 17px; margin: 16px 0 4px; }
+</style>

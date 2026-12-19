@@ -4,12 +4,69 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/:path*", "has": [{ "type": "host", "value": "www.camperland.se" }], "destination": "https://camperland.se/:path*", "permanent": true }
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.camperland.se"
+        }
+      ],
+      "destination": "https://camperland.se/:path*",
+      "permanent": true
+    }
   ],
   "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-    ] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/sammandrag",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/publicera?k=06",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/publicera?k=08",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/publicera?k=10",
+      "schedule": "0 10 * * *"
+    },
+    {
+      "path": "/api/publicera?k=12",
+      "schedule": "0 12 * * *"
+    },
+    {
+      "path": "/api/publicera?k=14",
+      "schedule": "0 14 * * *"
+    },
+    {
+      "path": "/api/publicera?k=16",
+      "schedule": "0 16 * * *"
+    },
+    {
+      "path": "/api/publicera?k=18",
+      "schedule": "0 18 * * *"
+    },
+    {
+      "path": "/api/bevaka",
+      "schedule": "0 5 * * *"
+    }
   ]
 }

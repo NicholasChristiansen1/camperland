@@ -135,3 +135,10 @@ textarea { min-height: 200px; }
   .tips-btn { margin-left: auto; }
   .feed li a { font-size: 17px; }
 }
+.sender-switch { align-items: center; margin-top: -6px; }
+.sender-switch label { padding: 6px 12px; font-size: 15px; }
+.sender-switch .hint { font-size: 14px; color: #666; margin-right: 4px; }
+.privacy-box { background: #f6f6f4; border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; margin: 4px 0 16px; font-size: 14px; line-height: 1.5; }
+.privacy-box ul { margin: 8px 0; padding-left: 18px; }
+.privacy-box li { margin-bottom: 4px; }
+.privacy-box a { color: var(--brand); text-decoration: underline; }

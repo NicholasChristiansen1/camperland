@@ -2,7 +2,9 @@
 export const site = {
   name: 'camperland',
   domain: 'camperland.se',
-  publisher: 'Fylls i när utgivningsbevis finns',
+  // Ansvarig utgivare (kräver utgivningsbevis). Tom = visas inte; då visas "Drivs av" i stället.
+  publisher: '',
+  operator: 'Nicholas Christiansen',
   emails: {
     press: 'redaktion@camperland.se',
     tips: 'redaktion@camperland.se',
@@ -10,6 +12,10 @@ export const site = {
     annons: 'redaktion@camperland.se',
     info: 'redaktion@camperland.se',
   },
+  // Personuppgiftsansvarig i integritetspolicyn. Tomma fält visas som "fylls i".
+  controller: { name: 'Magnitude Communications SL', orgnr: '', address: '', country: 'Spanien' },
+  // Bolaget bakom sajten (Om oss-sidan). Ansvarig utgivare står i publisher.
+  company: { name: 'Magnitude Communications SL', orgnr: '', address: '', country: 'Spanien' },
   facebook: '', // t.ex. https://www.facebook.com/camperland.se
   // Google AdSense: sätt t.ex. 'ca-pub-1234567890123456'. Tom sträng = grå platshållare visas.
   adsenseClient: '',

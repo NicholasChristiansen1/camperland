@@ -16,7 +16,7 @@ const more = all.filter((a) => a.id !== article.id).slice(0, 12);
 const d = article.data;
 const url = new URL(articlePath(article), Astro.site).toString();
 const alternates = d.translationKey
-  ? (await getCollection('articles', (a) => a.data.translationKey === d.translationKey && !a.data.draft))
+  ? (await getCollection('articles', (a) => a.data.translationKey === d.translationKey && !a.data.draft && a.data.date <= new Date()))
       .map((a) => ({ lang: langOf(a), href: articlePath(a) }))
   : [];
 const jsonLd = {
