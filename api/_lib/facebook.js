@@ -10,6 +10,8 @@ export const PAGE_ID = process.env.FB_PAGE_ID ?? '1569302482925750' // Graph-id 
 export const SCOPES = ['pages_show_list', 'pages_read_engagement', 'pages_manage_posts'];
 export const REDIRECT = `${SITE}/api/facebook`;
 const MAX_PER_RUN = Number(process.env.FB_MAX_PER_KORNING ?? 2);
+// Artiklar som ägaren redan delat för hand. Den automatiska delningen hoppar över dem.
+const MANUELLT_DELADE = ['https://camperland.se/nyheter/valkommen-till-camperland'];
 const MAX_AGE_H = 48; // äldre artiklar delas inte (t.ex. hela arkivet första gången)
 
 const opts = { access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true };
@@ -95,7 +97,7 @@ export async function shareNew(now = new Date()) {
   if (!conn?.token) return { skipped: 'inte kopplad' };
   const shared = await loadShared();
   const fresh = (await liveArticles())
-    .filter((a) => a.url && !shared[a.url])
+    .filter((a) => a.url && !shared[a.url] && !MANUELLT_DELADE.includes(a.url))
     .filter((a) => { const t = new Date(a.date).getTime(); return t <= now.getTime() && now.getTime() - t < MAX_AGE_H * 3600e3; })
     .sort((a, b) => new Date(a.date) - new Date(b.date))
     .slice(0, MAX_PER_RUN);
