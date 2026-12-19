@@ -8,6 +8,7 @@ translationKey: "hitta-stallplats"
 image: "/bilder/hitta-stallplats.jpg"
 imageAlt: "Campingbil på en klippväg vid havet"
 imageCredit: "Toms / Unsplash"
+draft: true
 ---
 
 Ställplatser finns i allt från stadskärnor till gårdar och hamnar. I vissa länder, som Tyskland och Frankrike, är de mycket vanliga. Så här hittar du dem.

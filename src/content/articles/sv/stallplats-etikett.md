@@ -8,6 +8,7 @@ translationKey: "stallplats-etikett"
 image: "/bilder/stallplats-etikett.jpg"
 imageAlt: "Husbil parkerad vid ett trästaket"
 imageCredit: "Miraxh Tereziu / Unsplash"
+draft: true
 ---
 
 En ställplats är en parkeringsplats för husbilar, ofta med enkel service som vatten, latrintömning och ibland el. Den är inte en camping, och därför gäller lite andra regler.

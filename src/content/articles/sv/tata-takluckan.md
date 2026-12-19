@@ -8,6 +8,7 @@ translationKey: "tata-takluckan"
 image: "/bilder/tata-takluckan.jpg"
 imageAlt: "Husbil parkerad på en grusväg vid havet"
 imageCredit: "Rodrigo Curi / Unsplash"
+draft: true
 ---
 
 Takluckor, solcellsgenomföringar, antenner och skarvar i taket utsätts för sol, kyla och regn hela året. Tätningsmassan torkar och spricker med tiden, och då kan vatten tränga in.

@@ -9,6 +9,7 @@ pick: true
 image: "/bilder/vinterforvaring-steg-for-steg.jpg"
 imageAlt: "Husbilar uppställda under tak inför vintern"
 imageCredit: "Ben Grayland / Unsplash"
+draft: true
 ---
 
 En husbil som ställs av slarvigt kan kosta tusentals kronor i reparationer på våren. Med en timmes arbete på hösten slipper du de flesta problemen.

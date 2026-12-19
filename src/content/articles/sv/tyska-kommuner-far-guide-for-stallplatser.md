@@ -1,7 +1,7 @@
 ---
 title: "Fler ställplatser på väg – tyska kommuner får stöd"
 lead: "Tyska husbilsbranschen vill få fler kommuner att bygga ställplatser och har tagit fram ett underlag för politiker och tjänstemän."
-date: "2026-12-18T11:15:00+01:00"
+date: "2026-12-19T09:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"
 source: "Pressmeddelande från Caravaning Industrie Verband (CIVD)"
@@ -22,6 +22,6 @@ Underlaget lyfter fram den bayerska staden Kitzingen som exempel på hur en stä
 
 ## Varför det spelar roll för svenskar
 
-Tyskland är det största resmålet för många svenska husbilsresenärer, och en av de stora vinsterna med att resa där är det täta nätet av ställplatser. Fler kommunala ställplatser betyder fler billiga övernattningar nära stadskärnor.
+Tyskland är ett av de populäraste resmålen för svenska husbilsresenärer, och en av de stora vinsterna med att resa där är det täta nätet av ställplatser. Fler kommunala ställplatser betyder fler billiga övernattningar nära stadskärnor.
 
 *Uppgifterna kommer från CIVD:s pressmeddelande den 6 november 2026.*

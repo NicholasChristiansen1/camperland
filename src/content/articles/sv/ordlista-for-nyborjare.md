@@ -8,6 +8,7 @@ translationKey: "ordlista-for-nyborjare"
 image: "/bilder/ordlista-for-nyborjare.jpg"
 imageAlt: "Husbilar och husvagnar på en camping, sedd ovanifrån"
 imageCredit: "Erik Fabian / Unsplash"
+draft: true
 ---
 
 **Alkov** – Husbil med en sovplats ovanför förarhytten. Bra för familjer, men högre och därmed mer luftmotstånd.

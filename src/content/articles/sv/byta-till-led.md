@@ -8,6 +8,7 @@ translationKey: "byta-till-led"
 image: "/bilder/byta-till-led.jpg"
 imageAlt: "Campingbil med tänd innerbelysning under natthimmel"
 imageCredit: "sentidos humanos / Unsplash"
+draft: true
 ---
 
 I äldre husbilar och husvagnar sitter ofta halogenlampor eller lysrör. De ger ett varmt ljus men drar betydligt mer ström än LED och blir varma. Ett byte är ofta enkelt att göra själv.

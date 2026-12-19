@@ -8,6 +8,7 @@ translationKey: "dc-dc-laddare"
 image: "/bilder/dc-dc-laddare.jpg"
 imageAlt: "Campingbil med solpaneler på taket, sedd ovanifrån vid kusten"
 imageCredit: "Erik Fabian / Unsplash"
+draft: true
 ---
 
 I en äldre husbil kopplades boddelens batteri ofta direkt till bilens generator via ett relä. När motorn gick laddades båda batterierna. I många nyare bilar fungerar det inte lika bra längre.

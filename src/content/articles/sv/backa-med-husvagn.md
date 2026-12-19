@@ -8,6 +8,7 @@ translationKey: "backa-med-husvagn"
 image: "/bilder/backa-med-husvagn.jpg"
 imageAlt: "Bil som drar en husvagn på en öde väg"
 imageCredit: "Benjamin Zanatta / Unsplash"
+draft: true
 ---
 
 Det svåra med att backa med husvagn är att vagnen svänger åt motsatt håll mot det du är van vid. Det finns ett enkelt knep som gör det mer intuitivt.

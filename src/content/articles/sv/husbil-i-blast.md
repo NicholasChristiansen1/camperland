@@ -8,6 +8,7 @@ translationKey: "husbil-i-blast"
 image: "/bilder/husbil-i-blast.jpg"
 imageAlt: "Husbil på en kurvig väg genom ett blåsigt landskap"
 imageCredit: "SR LEE / Unsplash"
+draft: true
 ---
 
 Den som kört husbil över en bro eller längs kusten en blåsig dag vet hur det känns. Vinden tar tag i hela sidan av bilen. Med lite förberedelse och rätt teknik går det ändå bra.

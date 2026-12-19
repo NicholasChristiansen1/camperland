@@ -8,6 +8,7 @@ translationKey: "stallplats-eller-camping"
 image: "/bilder/stallplats-eller-camping.jpg"
 imageAlt: "Husbilar på en camping med bord och tallar i skymningen"
 imageCredit: "Rafael Peier / Unsplash"
+draft: true
 ---
 
 För den som är ny med husbil kan skillnaden mellan ställplats och camping vara förvirrande. Båda är platser där du får sova i husbilen, men upplevelsen är ganska olika.

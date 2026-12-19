@@ -8,6 +8,7 @@ translationKey: "tomma-toalettkassett"
 image: "/bilder/tomma-toalettkassett.jpg"
 imageAlt: "Husvagn på en campingtomt med el- och vattenstolpe"
 imageCredit: "Adrian Hernandez / Unsplash"
+draft: true
 ---
 
 De flesta husbilar och husvagnar har en kassettoalett: en löstagbar behållare som du tar ut via en lucka på utsidan och tömmer på en latrintömningsstation. Så här gör du det smidigt.

@@ -8,6 +8,7 @@ translationKey: "forsakra-husbilen"
 image: "/bilder/forsakra-husbilen.jpg"
 imageAlt: "Gul folkabuss vid en väg med berg bakom"
 imageCredit: "Kevin Schmid / Unsplash"
+draft: true
 ---
 
 Villkoren skiljer sig mycket mellan försäkringsbolagen. Jämför inte bara priset, utan vad som faktiskt ingår. Ställ de här frågorna.

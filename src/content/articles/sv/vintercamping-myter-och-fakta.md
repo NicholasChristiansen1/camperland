@@ -1,7 +1,7 @@
 ---
 title: "Vintercamping med husbil – fem myter avlivade"
 lead: "Kallt, krångligt och bara för proffs? Med rätt förberedelser kan vintern vara husbilens bästa säsong."
-date: "2026-12-05T08:00:00+01:00"
+date: "2026-12-19T10:15:00+01:00"
 section: "resor"
 sub: "Vinter"
 translationKey: "vintercamping-myter-och-fakta"
@@ -26,7 +26,7 @@ Förbrukningen ökar mycket på vintern. Ta med reservflaska och välj gärna ca
 
 ## Myt 4: "Det blir fuktigt och möglar"
 
-Kondens är ett verkligt problem, men det går att hantera med ventilation. [Läs vår guide om kondens.](/teknik/kondens-och-ventilation)
+Kondens är ett verkligt problem, men det går att hantera med ventilation. Vädra en stund varje dag, även när det är kallt.
 
 ## Myt 5: "Det är farligt att köra på vintern"
 

@@ -8,6 +8,7 @@ translationKey: "kontroll-fore-avfard"
 image: "/bilder/kontroll-fore-avfard.jpg"
 imageAlt: "Backspegel på en husbil under färd"
 imageCredit: "Paul Siewert / Unsplash"
+draft: true
 ---
 
 Den som haft husbil ett tag har sett det: någon som kör iväg med elkabeln släpande efter sig eller med takluckan på vid gavel. Gör det till en vana att gå runt bilen innan du startar.

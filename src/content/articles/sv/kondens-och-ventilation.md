@@ -8,6 +8,7 @@ translationKey: "kondens-och-ventilation"
 image: "/bilder/kondens-och-ventilation.jpg"
 imageAlt: "Säng i en skåpbil med bakdörrarna öppna mot havet"
 imageCredit: "Sean Gatz / Unsplash"
+draft: true
 ---
 
 Kondens är det vanligaste klagomålet bland dem som campar på hösten och vintern. Det är inte bara irriterande. Fukt som tränger in i väggar och hörn kan orsaka mögel och fuktskador.

@@ -8,6 +8,7 @@ translationKey: "spara-bransle-husbil"
 image: "/bilder/spara-bransle-husbil.jpg"
 imageAlt: "Husbil på en väg genom höstfärgad skog, sedd ovanifrån"
 imageCredit: "Tim Gouw / Unsplash"
+draft: true
 ---
 
 En husbil är tung, hög och har stor frontyta. Därför påverkas förbrukningen mycket av hur du kör och lastar. Små förändringar ger märkbar skillnad på en lång resa.

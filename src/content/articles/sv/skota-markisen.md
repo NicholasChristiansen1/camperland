@@ -8,6 +8,7 @@ translationKey: "skota-markisen"
 image: "/bilder/skota-markisen.jpg"
 imageAlt: "Folkabuss med tak och slinga på en camping i solnedgång"
 imageCredit: "Kevin Schmid / Unsplash"
+draft: true
 ---
 
 En markis är ett av de mest använda tillbehören på en husbil. Den är också en av de vanligaste orsakerna till skador, oftast för att vinden tagit tag i den.

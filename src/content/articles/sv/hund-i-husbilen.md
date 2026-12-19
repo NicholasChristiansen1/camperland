@@ -8,6 +8,7 @@ translationKey: "hund-i-husbilen"
 image: "/bilder/hund-i-husbilen.jpg"
 imageAlt: "Hund sitter i gräset vid en husvagn"
 imageCredit: "Zendure Power Station / Unsplash"
+draft: true
 ---
 
 Många väljer husbil just för att hunden kan följa med. Hunden har sin säng, sin vattenskål och sin familj med sig hela tiden. Här är det du behöver tänka på.

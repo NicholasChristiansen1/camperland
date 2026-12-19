@@ -1,7 +1,7 @@
 ---
 title: "Plåtis eller husbil – så väljer du rätt storlek"
 lead: "Campervanen är smidig och lätt att parkera. Husbilen har mer plats och bekvämlighet. Här är skillnaderna som spelar roll."
-date: "2026-12-03T08:00:00+01:00"
+date: "2026-12-19T09:45:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "campervan-eller-husbil"

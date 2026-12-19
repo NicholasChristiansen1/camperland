@@ -1,7 +1,7 @@
 ---
 title: "4,25 ton på B-körkort – Sverige har inte bestämt"
 lead: "EU:s nya körkortsregler öppnar för tyngre husbilar med vanligt B-körkort. Men hur det blir i Sverige är fortfarande oklart."
-date: "2026-12-18T10:30:00+01:00"
+date: "2026-12-19T08:30:00+01:00"
 section: "lagar"
 sub: "Körkort"
 source: "Transportstyrelsen"

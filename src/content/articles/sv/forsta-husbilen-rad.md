@@ -9,6 +9,7 @@ pick: true
 image: "/bilder/forsta-husbilen-rad.jpg"
 imageAlt: "Husbil på en grusväg i ett bergigt landskap"
 imageCredit: "Kevin Woblick / Unsplash"
+draft: true
 ---
 
 De flesta som köper sin första husbil gör det med magkänslan. Det är inget fel, men några enkla frågor innan du skriver på kan spara mycket pengar och irritation.

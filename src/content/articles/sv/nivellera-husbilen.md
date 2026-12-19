@@ -8,6 +8,7 @@ translationKey: "nivellera-husbilen"
 image: "/bilder/nivellera-husbilen.jpg"
 imageAlt: "Husbilens bakhjul uppkört på en nivåkloss"
 imageCredit: "Erik Fabian / Unsplash"
+draft: true
 ---
 
 Få ställplatser är helt plana. Därför har nästan alla husbilsägare ett par nivåkilar i bagageutrymmet. Så här använder du dem.

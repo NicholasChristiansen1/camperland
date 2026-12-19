@@ -8,6 +8,7 @@ translationKey: "internet-i-husbilen"
 image: "/bilder/internet-i-husbilen.jpg"
 imageAlt: "Arbetsplats och kök i en campingbil med utsikt över bergen"
 imageCredit: "Leo_Visions / Unsplash"
+draft: true
 ---
 
 Campingens wifi räcker sällan när alla ska streama på kvällen. De flesta husbilsägare som vill ha bra uppkoppling löser det med mobilnätet. Frågan är hur.

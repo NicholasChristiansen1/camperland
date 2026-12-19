@@ -1,7 +1,7 @@
 ---
 title: "Tyskarna köper färre husbilar – minus 8,1 procent"
 lead: "Nyregistreringarna av husbilar i Tyskland har minskat med 8,1 procent i år. Samtidigt säger finansbolagen att det nu finns bra affärer att göra."
-date: "2026-12-18T08:15:00+01:00"
+date: "2026-12-19T07:00:00+01:00"
 section: "statistik"
 sub: "Europa"
 source: "Pressmeddelande från Caravaning Industrie Verband (CIVD)"

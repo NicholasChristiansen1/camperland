@@ -8,6 +8,7 @@ translationKey: "solceller-husbil"
 image: "/bilder/solceller-husbil.jpg"
 imageAlt: "Solpanel monterad på taket av ett fordon"
 imageCredit: "Caspar Rae / Unsplash"
+draft: true
 ---
 
 Solceller på taket laddar boddelens batteri när solen skiner. Med ett väl dimensionerat system kan du stå flera dagar utan landström på sommaren. På vintern i Sverige ger de däremot väldigt lite.

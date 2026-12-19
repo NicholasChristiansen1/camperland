@@ -11,6 +11,7 @@ pick: true
 image: "/bilder/fricamping-och-allemansratten.jpg"
 imageAlt: "Folkabuss parkerad vid en sjö med berg i bakgrunden"
 imageCredit: "Hasse Lossius / Unsplash"
+draft: true
 ---
 
 Att kunna stanna där det är vackert är en stor del av charmen med husbil. Men den svenska allemansrätten fungerar inte som många tror när det gäller motorfordon.
