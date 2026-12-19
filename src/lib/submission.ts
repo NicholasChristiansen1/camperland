@@ -16,7 +16,7 @@ export const freeMailDomains = ['gmail.com', 'googlemail.com', 'hotmail.com', 'h
 export const limits = { headlineMax: 120, imagesMin: 1, imagesMax: 10, imageMinWidth: 1600, imageMaxBytes: 15 * 1024 * 1024 };
 export const terms = [
   'Jag har rätt att skicka materialet och bilderna, och de får publiceras redaktionellt utan kostnad på camperland.se, i våra sociala kanaler och i framtida språkversioner av sajten.',
-  'camperland.se får redigera, korta, översätta och skriva om texten, med hjälp av AI.',
+  'camperland.se får redigera, korta, översätta och skriva om texten.',
   'Inskick garanterar inte publicering, och redaktionen bestämmer själv vinkel och rubrik.',
   'Ofullständiga inskick, särskilt utan bilder, hanteras inte.',
   'Betalt eller sponsrat innehåll skickas via redaktion@camperland.se och märks som annons.',

@@ -10,8 +10,6 @@ import { site } from '../site.config';
     <ol class="steps">
       <li>Fyll i formuläret, klistra in texten och ladda upp bilderna.</li>
       <li>Bekräfta din e-post via länken du får. Overifierade inskick raderas efter 7 dagar.</li>
-      <li>Redaktionen granskar inskicket och skriver en nyhet.</li>
-      <li>Du får ett mejl med länk när nyheten är publicerad.</li>
     </ol>
 
     <form id="submit-form" novalidate>
@@ -96,7 +94,7 @@ import { site } from '../site.config';
             <li><strong>Vad vi sparar:</strong> namn, e-post, telefon, roll och företagsuppgifter, samt texten, bilderna och filerna du skickar.</li>
             <li><strong>Varför:</strong> för att kunna granska inskicket, skriva en nyhet och kontakta dig om den. Uppgifterna används inte för marknadsföring och säljs aldrig.</li>
             <li><strong>Hur länge:</strong> obekräftade inskick raderas automatiskt efter 7 dagar. Kontaktuppgifter sparas i högst 24 månader.</li>
-            <li><strong>Vem som hanterar dem:</strong> inskicken lagras hos Vercel, mejl skickas via Resend och texten bearbetas av en AI-tjänst från Anthropic för att ta fram ett utkast. En människa på redaktionen godkänner alltid innan något publiceras.</li>
+            <li><strong>Vem som hanterar dem:</strong> redaktionen och de leverantörer vi använder för drift, lagring, e-post och redigeringsverktyg, även utanför EU. De får bara använda uppgifterna för vår räkning. En människa på redaktionen godkänner alltid innan något publiceras.</li>
             <li><strong>Vad som publiceras:</strong> bara nyheten, bilderna med fotografens namn och, för pressmeddelanden, företagets namn. Ditt telefonnummer och din e-post publiceras aldrig.</li>
             <li><strong>Dina rättigheter:</strong> du kan när som helst begära utdrag, rättelse eller radering via <a href={`mailto:${site.emails.redaktion}`}>{site.emails.redaktion}</a>.</li>
           </ul>
