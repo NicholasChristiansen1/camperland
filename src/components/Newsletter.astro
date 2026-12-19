@@ -1,0 +1,72 @@
+---
+// Anmälan till veckobrevet. Skickar till /api/nyhetsbrev, som mejlar en bekräftelselänk (dubbel bekräftelse).
+interface Props { source: string; title?: string; compact?: boolean }
+const { source, title = 'Veckobrevet', compact = false } = Astro.props;
+---
+<form class:list={['nb', { compact }]} data-source={source} novalidate>
+  <h2>{title}</h2>
+  <p class="nb-intro">Veckans viktigaste husbilsnyheter och bästa guider, varje fredag. Gratis.</p>
+  <label class="nb-hp" aria-hidden="true">Webbplats <input name="website" tabindex="-1" autocomplete="off" /></label>
+  <div class="nb-row">
+    <input type="email" name="email" required placeholder="Din e-postadress" aria-label="E-postadress" autocomplete="email" />
+    <button type="submit">Prenumerera</button>
+  </div>
+  <label class="nb-consent">
+    <input type="checkbox" name="samtycke" required />
+    <span>Ja, skicka camperlands veckobrev till min e-post. Jag kan avsluta när som helst via länken i varje utskick. Läs vår <a href="/integritetspolicy#nyhetsbrev">integritetspolicy</a>.</span>
+  </label>
+  <p class="nb-status" role="status" aria-live="polite"></p>
+</form>
+
+<script>
+  for (const form of document.querySelectorAll<HTMLFormElement>('form.nb')) {
+    const status = form.querySelector<HTMLElement>('.nb-status')!;
+    const button = form.querySelector<HTMLButtonElement>('button')!;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fd = new FormData(form);
+      const email = String(fd.get('email') ?? '').trim();
+      status.className = 'nb-status err';
+      if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) { status.textContent = 'Skriv en giltig e-postadress.'; return; }
+      if (!fd.get('samtycke')) { status.textContent = 'Kryssa i rutan för att godkänna utskicken.'; return; }
+      button.disabled = true;
+      status.className = 'nb-status';
+      status.textContent = 'Skickar…';
+      try {
+        const res = await fetch('/api/nyhetsbrev', {
+          method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ email, samtycke: true, website: fd.get('website'), source: form.dataset.source }),
+        });
+        const data = await res.json().catch(() => ({}));
+        status.className = res.ok ? 'nb-status ok' : 'nb-status err';
+        status.textContent = data.message ?? (res.ok ? 'Kolla din inkorg och bekräfta.' : 'Något gick fel. Försök igen.');
+        if (res.ok) form.reset();
+      } catch {
+        status.className = 'nb-status err';
+        status.textContent = 'Något gick fel. Försök igen.';
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+</script>
+
+<style>
+  .nb { background: var(--soft); border-top: 3px solid var(--brand); padding: 14px 16px 12px; margin: 24px 0; }
+  .nb h2 { margin: 0 0 4px; font-size: 20px; font-weight: 900; letter-spacing: -.3px; border: 0; color: var(--ink); text-transform: none; padding: 0; }
+  .nb-intro { margin: 0 0 10px; font-size: 15px; color: #333; }
+  .nb-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nb-row input { flex: 1 1 180px; min-width: 0; font: inherit; padding: 9px 10px; border: 1px solid #bbb; border-radius: 4px; background: #fff; }
+  .nb-row button { font: inherit; font-weight: 700; background: var(--brand); color: #fff; border: 0; border-radius: 4px; padding: 9px 14px; cursor: pointer; }
+  .nb-row button:hover { background: var(--brand-dark); }
+  .nb-row button:disabled { opacity: .6; cursor: default; }
+  .nb-consent { display: flex; gap: 8px; align-items: flex-start; margin-top: 10px; font-size: 13px; color: #444; line-height: 1.4; font-weight: 400; }
+  .nb-consent input { margin-top: 2px; flex: none; }
+  .nb-consent a { text-decoration: underline; }
+  .nb-status { margin: 8px 0 0; font-size: 14px; min-height: 1em; }
+  .nb-status.ok { color: var(--accent); font-weight: 700; }
+  .nb-status.err { color: var(--brand); font-weight: 700; }
+  .nb-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .nb.compact .nb-row { flex-direction: column; }
+  .nb.compact .nb-row input { flex: none; }
+</style>

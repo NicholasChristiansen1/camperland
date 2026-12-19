@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import Newsletter from '../components/Newsletter.astro';
+---
+<Base lang="sv" title="Veckobrevet" description="Få veckans viktigaste husbilsnyheter och bästa guider från camperland.se i din inkorg varje fredag. Gratis.">
+  <div class="page">
+    <h1>Veckobrevet från camperland</h1>
+    <p>Varje fredag morgon samlar vi veckans viktigaste husbilsnyheter, nya guider och det läsarna pratat mest om i ett kort mejl. Det är gratis, och du avslutar med ett klick.</p>
+    <Newsletter source="sidan-nyhetsbrev" title="Anmäl dig" />
+    <p class="muted">Vi använder din e-postadress bara för veckobrevet och delar den aldrig med annonsörer. Efter anmälan får du ett mejl med en länk som du klickar på för att bekräfta. Läs mer i vår <a href="/integritetspolicy#nyhetsbrev">integritetspolicy</a>.</p>
+  </div>
+</Base>
