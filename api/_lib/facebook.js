@@ -1,9 +1,10 @@
 // Facebook-sidan: koppling (sidtoken) och automatisk delning av nya artiklar via Meta Graph API.
 // Kräver FB_APP_ID och FB_APP_SECRET i Vercel. Sidtoken hämtas när ägaren loggar in via /api/facebook?koppla=1
-// och sparas privat i Blob. Ingen AI används: inlägget är artikelns ingress plus länk.
+// och sparas privat i Blob. Inläggstexten skrivs av den billigaste AI-modellen inom dagstaket, annars ingressen.
 import { createHmac } from 'node:crypto';
 import { put, get } from '@vercel/blob';
 import { safeEqual, SITE } from './common.js';
+import { ask, textOf, spentToday, addSpend, DAGSBUDGET } from './claude.js';
 
 export const GRAPH = `https://graph.facebook.com/${process.env.FB_GRAPH_VERSION ?? 'v24.0'}`;
 export const PAGE_ID = process.env.FB_PAGE_ID ?? '1569302482925750' // Graph-id för Camperland.se (inte profil-id:t 61597882286081 i adressfältet);
@@ -69,8 +70,32 @@ export async function connect(code) {
   return { ok: true, pageName: page.name, pageId: page.id };
 }
 
-// Text till inlägget: ingressen. Rubrik och bild visas av Facebooks länkförhandsvisning.
-export const postText = (a) => (a.lead || a.title).trim();
+// Text till inlägget. AI skriver en kort, slagkraftig text; når vi dagstaket eller går något fel blir det ingressen.
+// Rubrik och bild visas av Facebooks länkförhandsvisning.
+const FB_PROMPT = `Du skriver Facebook-inlägg för camperland.se, en svensk nyhetssajt om husbil, campervan och husvagn.
+Skriv en kort text som får folk att klicka på länken till artikeln. Regler:
+- 1–3 korta meningar, högst 220 tecken. Svenska, vardaglig och pigg ton, som en kunnig kompis.
+- Lyft det mest intressanta: en siffra, ett pris, en regel eller ett konkret tips.
+- Ungefär varannan gång: avsluta med en enkel fråga till läsarna (t.ex. "Har du testat?", "Vad tycker du?").
+- Högst en emoji, och ofta ingen. Inga hashtaggar, ingen länk, inga versaler i hela ord.
+- Upprepa inte rubriken ordagrant. Hitta aldrig på fakta som inte står i rubriken eller ingressen.
+Svara bara med själva texten.`;
+const fallback = (a) => (a.lead || a.title).trim();
+
+export async function postText(a) {
+  try {
+    if ((await spentToday()) + 0.002 > DAGSBUDGET) return { text: fallback(a), ai: false };
+    const meter = {};
+    const r = await ask('facebook', { max_tokens: 300, system: FB_PROMPT, messages: [{ role: 'user', content: `Rubrik: ${a.title}\nIngress: ${a.lead ?? ''}\nVinjett: ${a.section ?? ''}` }] }, meter, { maxTurns: 1 });
+    await addSpend(meter.usd);
+    const t = textOf(r).trim().replace(/^["'”“]+|["'”“]+$/g, '').replace(/#\S+/g, '').trim();
+    if (t.length < 20 || t.length > 400 || /https?:\/\//.test(t)) return { text: fallback(a), ai: false };
+    return { text: t, ai: true };
+  } catch (e) {
+    console.error('fb-text', e);
+    return { text: fallback(a), ai: false };
+  }
+}
 
 async function liveArticles() {
   const res = await fetch(`${SITE}/artiklar.json`, { headers: { 'cache-control': 'no-cache' } });
@@ -85,8 +110,9 @@ export async function shareOne(path) {
   if (!a) return { error: 'Artikeln finns inte på sajten.' };
   const shared = await loadShared();
   if (shared[a.url]) return { already: true, title: a.title };
-  const r = await graph('POST', `/${conn.pageId}/feed`, { message: postText(a), link: a.url, access_token: conn.token });
-  shared[a.url] = { postId: r.id, at: new Date().toISOString(), manual: true };
+    const msg = await postText(a);
+    const r = await graph('POST', `/${conn.pageId}/feed`, { message: msg.text, link: a.url, access_token: conn.token });
+  shared[a.url] = { postId: r.id, at: new Date().toISOString(), manual: true, text: msg.text, ai: msg.ai };
   await saveShared(shared);
   return { postId: r.id, title: a.title };
 }
@@ -103,8 +129,9 @@ export async function shareNew(now = new Date()) {
     .slice(0, MAX_PER_RUN);
   const done = [];
   for (const a of fresh) {
-    const r = await graph('POST', `/${conn.pageId}/feed`, { message: postText(a), link: a.url, access_token: conn.token });
-    shared[a.url] = { postId: r.id, at: now.toISOString() };
+    const msg = await postText(a);
+    const r = await graph('POST', `/${conn.pageId}/feed`, { message: msg.text, link: a.url, access_token: conn.token });
+    shared[a.url] = { postId: r.id, at: now.toISOString(), text: msg.text, ai: msg.ai };
     await saveShared(shared);
     done.push({ url: a.url, postId: r.id });
   }
