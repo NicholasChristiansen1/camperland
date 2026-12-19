@@ -11,7 +11,9 @@ export const site = {
     info: 'redaktion@camperland.se',
   },
   // Personuppgiftsansvarig i integritetspolicyn. Tomma fält visas som "fylls i".
-  controller: { name: '', orgnr: '', address: '', country: 'Spanien' },
+  controller: { name: 'Magnitude Communications SLU', orgnr: '', address: '', country: 'Spanien' },
+  // Bolaget bakom sajten (Om oss-sidan). Ansvarig utgivare står i publisher.
+  company: { name: 'Magnitude Communications SLU', orgnr: '', address: '', country: 'Spanien' },
   facebook: '', // t.ex. https://www.facebook.com/camperland.se
   // Google AdSense: sätt t.ex. 'ca-pub-1234567890123456'. Tom sträng = grå platshållare visas.
   adsenseClient: '',
