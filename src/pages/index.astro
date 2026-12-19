@@ -12,15 +12,16 @@ import { site } from '../site.config';
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <style>
     body{margin:0;min-height:100vh;display:grid;place-items:center;font-family:system-ui,-apple-system,sans-serif;background:#fafafa;color:#111;text-align:center;padding:24px;box-sizing:border-box}
-    h1{font-size:clamp(40px,8vw,72px);font-weight:900;letter-spacing:-.03em;margin:0}
-    h1 span{color:#d7261e}
+    h1{margin:0;display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,18px)}
+    h1 .ikon{width:clamp(56px,11vw,96px);height:auto}
+    h1 .ordbild{width:clamp(220px,52vw,460px);height:auto}
     p{font-size:18px;color:#444;max-width:520px;margin:16px auto 0;line-height:1.5}
     a{color:#d7261e}
   </style>
 </head>
 <body>
   <main>
-    <h1>camper<span>land</span></h1>
+    <h1><img class="ikon" src="/logo-ikon.svg" alt="" width="96" height="96" /><img class="ordbild" src="/logo-ordbild.svg" alt="Camperland" width="460" height="49" /></h1>
     <p>Nyheter om husbil, campervan och husvagn. Vi öppnar snart.</p>
     <p>Har du ett tips eller ett pressmeddelande? <a href="/skicka-in">Skicka in här</a> eller mejla <a href={`mailto:${site.emails.redaktion}`}>{site.emails.redaktion}</a>.</p>
   </main>
