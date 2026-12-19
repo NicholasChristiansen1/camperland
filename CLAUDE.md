@@ -7,6 +7,7 @@
 - Rubrikstil: kort och laddad som carup.se/nu.se, 20–50 tecken. Lockbete, tankstreck eller kolon, sedan detaljen. Gärna pris eller siffra.
 - Skriv alltid nytt innehåll. Skriv aldrig om konkurrenters texter (t.ex. alltomhusbilen.se).
 - Påstå inga fakta om verkliga företag, produkter eller regler utan källa. Ange `source`/`sourceUrl` när texten bygger på ett pressmeddelande.
+- Reportage (egna intervjuer, vinjetten `reportage`): följ `REPORTAGE.md`. Transkriberingar läggs aldrig i repot.
 - AI publicerar aldrig på egen hand: lägg nya artiklar som `draft: true` eller i en PR tills ägaren har godkänt, om ägaren inte uttryckligen sagt "publicera".
 - Vinjetter, menyn och språktexter ändras i `src/i18n/config.ts`. Fasta inställningar i `src/site.config.ts`.
 - Kör `npm run build` innan push; bygget får inte ha fel.

@@ -9,7 +9,7 @@ export const liveLangs: Lang[] = ['sv'];
 export type SectionKey =
   | 'nyheter' | 'prylar' | 'kopguider' | 'resor' | 'tester'
   | 'teknik' | 'gor-det-sjalv' | 'nyborjarskolan' | 'lagar' | 'massor'
-  | 'statistik' | 'kronika' | 'lasarnas-resor';
+  | 'statistik' | 'kronika' | 'lasarnas-resor' | 'reportage';
 
 type SectionDef = { label: Record<Lang, string>; slug: Record<Lang, string>; inMenu?: boolean; subs?: Record<Lang, string[]> };
 
@@ -28,6 +28,16 @@ export const sections: Record<SectionKey, SectionDef> = {
   statistik: { label: { sv: 'Statistik', de: 'Statistik' }, slug: { sv: 'statistik', de: 'statistik' } },
   kronika: { label: { sv: 'Krönika', de: 'Kolumne' }, slug: { sv: 'kronika', de: 'kolumne' } },
   'lasarnas-resor': { label: { sv: 'Läsarnas resor', de: 'Leserreisen' }, slug: { sv: 'lasarnas-resor', de: 'leserreisen' } },
+  // Längre texter som bygger på egna intervjuer. Arbetsflödet står i REPORTAGE.md.
+  reportage: { inMenu: true, label: { sv: 'Reportage', de: 'Reportagen' }, slug: { sv: 'reportage', de: 'reportagen' } },
+};
+
+// Kort presentation som visas överst på vinjettsidan
+export const sectionIntro: Partial<Record<SectionKey, Record<Lang, string>>> = {
+  reportage: {
+    sv: 'Människorna bakom ratten. Vi träffar husbilsägare, byggare, ställplatsvärdar och andra som lever med och av husbilen, och låter dem berätta.',
+    de: 'Die Menschen hinter dem Steuer. Wir treffen Wohnmobilbesitzer, Selbstausbauer und Stellplatzbetreiber und lassen sie erzählen.',
+  },
 };
 export const sectionKeys = Object.keys(sections) as SectionKey[];
 
