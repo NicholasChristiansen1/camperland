@@ -1,10 +1,13 @@
 ---
 title: "Ta med måttbandet – fem mått som avgör komforten"
 lead: "Planlösningen ser bra ut på bild, men det är centimetrarna som avgör om du trivs. Ta med måttbandet till handlaren."
-date: "2026-12-06T08:00:00+01:00"
+date: "2026-12-19T10:30:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "matt-som-gor-husbilen-bekvam"
+image: "/bilder/matt-som-gor-husbilen-bekvam.jpg"
+imageAlt: "Bäddad säng och ljusslinga inne i en ombyggd skåpbil"
+imageCredit: "Alexander Andrews / Unsplash"
 ---
 
 Två husbilar med samma längd kan kännas helt olika inuti. Skillnaden sitter ofta i några få mått som säljaren sällan pratar om. Ta med ett måttband och kolla de här.

@@ -37,9 +37,9 @@ lead: "Ingressen, en eller två meningar."
 date: "2026-12-18T09:40:00+01:00"
 section: "nyheter"          # se sections i src/i18n/config.ts
 sub: "Produktnytt"          # frivillig
-image: "/bilder/2026/exempel.jpg"   # frivillig, lägg bilden i public/bilder/
-imageAlt: "Beskrivning"
-imageCredit: "Fotograf"
+image: "/bilder/exempel.jpg"   # KRÄVS: varje artikel måste ha minst en bild (public/bilder/)
+imageAlt: "Vad bilden visar"   # krävs
+imageCredit: "Namn / Unsplash" # krävs, visas som "Foto: Namn / Unsplash"
 source: "Pressmeddelande från X"
 sourceUrl: "https://..."
 pick: false                 # true = Redaktionen tipsar
@@ -48,7 +48,12 @@ translationKey: "samma-nyckel-pa-alla-sprak"
 ---
 
 Brödtexten i markdown.
+
+![Vad bilden visar](/bilder/exempel-2.jpg)
+*Foto: Namn / Unsplash*
 ```
+
+Bildregler: minst 1 bild per artikel (bygget stoppar annars). Produktnyhet gärna 2 (huvudbild + produktbild i brödtexten). Reportage minst 4 (huvudbild + 3 i brödtexten). Gratisfoton från Unsplash eller Pexels, eller pressbilder vi har rätt att använda. Bildtexten är bara "Foto: Namn / Unsplash".
 
 En push till `main` publicerar automatiskt via Vercel. `draft: true` döljer en artikel.
 

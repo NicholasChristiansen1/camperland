@@ -5,6 +5,10 @@ date: "2026-12-25T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vikter"
 translationKey: "husbilens-vikter"
+image: "/bilder/husbilens-vikter.jpg"
+imageAlt: "Husbil uppställd på ett bildäck på en färja"
+imageCredit: "Julia Taubitz / Unsplash"
+draft: true
 ---
 
 Många husbilar körs tyngre än de får. Det beror sällan på slarv, utan på att vikterna i papperen är svåra att förstå. Så här hänger de ihop.

@@ -5,6 +5,10 @@ date: "2026-12-26T15:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"
 translationKey: "hitta-stallplats"
+image: "/bilder/hitta-stallplats.jpg"
+imageAlt: "Campingbil på en klippväg vid havet"
+imageCredit: "Toms / Unsplash"
+draft: true
 ---
 
 Ställplatser finns i allt från stadskärnor till gårdar och hamnar. I vissa länder, som Tyskland och Frankrike, är de mycket vanliga. Så här hittar du dem.

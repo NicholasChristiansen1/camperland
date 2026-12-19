@@ -1,10 +1,13 @@
 ---
 title: "Gasol i husbilen – fem saker att ha koll på"
 lead: "Gasol driver värme, spis och ofta kylskåpet. Den är säker när systemet sköts rätt. Så här håller du koll."
-date: "2026-12-07T08:00:00+01:00"
+date: "2026-12-19T11:00:00+01:00"
 section: "teknik"
 sub: "Gasol"
 translationKey: "gasol-i-husbilen"
+image: "/bilder/gasol-i-husbilen.jpg"
+imageAlt: "Gasolspis och diskho i ett litet husbilskök"
+imageCredit: "Silvan Schuppisser / Unsplash"
 ---
 
 Gasol är praktiskt: lite plats, mycket energi. Men ett gasolsystem behöver skötas.

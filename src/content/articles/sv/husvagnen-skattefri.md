@@ -7,6 +7,10 @@ sub: "Skatt"
 source: "Transportstyrelsen"
 sourceUrl: "https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/slopad-fordonsskatt-for-husvagnar-och-andra-slap/"
 translationKey: "husvagn-skattefri-2026"
+image: "/bilder/husvagnen-skattefri.jpg"
+imageAlt: "Husvagn parkerad vid en väg med träd bakom"
+imageCredit: "Joseph Prospere / Unsplash"
+draft: true
 ---
 
 Har du missat det? Sedan den 1 februari 2026 är husvagnen och många andra släp befriade från fordonsskatt.

@@ -8,8 +8,7 @@ const { lang } = Astro.props;
   <div class="wrap cols">
     <div>
       <h3>camperland.se</h3>
-      <p>{t(lang, 'site.tagline')}.</p>
-      <p>{site.publisher ? `${t(lang, 'footer.publisher')}: ${site.publisher}` : `${site.company.name} · ${lang === 'de' ? 'Betrieben von' : 'Drivs av'} ${site.operator}`}</p>
+      <p>{lang === 'de' ? `Die moderne Nachrichtenseite über Wohnmobile, Wohnwagen und Campervans. Camperland.se ist Teil von Magnitude Communications und wird von ${site.operator} betrieben.` : `Den moderna nyhetssajten om husbilar, husvagnar och campervans. Camperland.se är en del av Magnitude Communications och sajten drivs av ${site.operator}.`}</p>
     </div>
     <div>
       <h3>{t(lang, 'nav.more')}</h3>

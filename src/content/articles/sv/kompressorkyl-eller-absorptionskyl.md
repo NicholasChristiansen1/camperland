@@ -5,6 +5,10 @@ date: "2026-12-16T08:00:00+01:00"
 section: "kopguider"
 sub: "Teknik och utrustning"
 translationKey: "kompressor-eller-absorptionskyl"
+image: "/bilder/kompressorkyl-eller-absorptionskyl.jpg"
+imageAlt: "Kök med diskho och skåp inne i en husbil"
+imageCredit: "Leo_Visions / Unsplash"
+draft: true
 ---
 
 Två tekniker dominerar i husbilar: absorptionskylen, som kan gå på gasol, 230 volt och 12 volt, och kompressorkylen, som fungerar som kylen hemma och går på 12 volt. Vilken som passar dig beror mest på hur du reser.

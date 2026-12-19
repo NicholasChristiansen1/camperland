@@ -5,6 +5,10 @@ date: "2026-12-20T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Packning"
 translationKey: "packlista-husbil"
+image: "/bilder/packlista-husbil.jpg"
+imageAlt: "Lådor och utrustning packade i husbilens förvaringsutrymme"
+imageCredit: "Wild Huang / Unsplash"
+draft: true
 ---
 
 Den första husbilsresan brukar avslöja vad som saknas. Oftast är det småsaker som är svåra att få tag på när du väl står på en camping långt hemifrån. Gå igenom listan och anpassa den efter din bil och dina resor.

@@ -1,17 +1,20 @@
 ---
 title: "Stoppa tjuven – sju sätt att skydda husbilen"
 lead: "Husbilar är dyra och fulla med utrustning. Med några enkla vanor och rätt prylar gör du det svårare för tjuven."
-date: "2026-12-04T08:00:00+01:00"
+date: "2026-12-19T10:00:00+01:00"
 section: "prylar"
 sub: "Säkerhet"
 translationKey: "stoldskydd-husbil"
+image: "/bilder/stoldskydd-husbil.jpg"
+imageAlt: "Husbil parkerad i mörkret under en gatlykta"
+imageCredit: "peter bucks / Unsplash"
 ---
 
 Ingen åtgärd gör husbilen helt stöldsäker. Men tjuvar väljer ofta det enklaste målet, och några enkla steg kan räcka för att de väljer något annat.
 
 ## 1. Lås alltid, även när du är kvar på platsen
 
-Låt inte dörren stå olåst när du går till servicehuset eller sitter utanför. Det är så de flesta inbrott på campingar sker: snabbt och obemärkt.
+Låt inte dörren stå olåst när du går till servicehuset eller sitter utanför. Det är så många inbrott på campingar sker: snabbt och obemärkt.
 
 ## 2. Synligt rattlås eller pedallås
 

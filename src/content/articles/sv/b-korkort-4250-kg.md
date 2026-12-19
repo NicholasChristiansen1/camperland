@@ -1,13 +1,16 @@
 ---
 title: "4,25 ton på B-körkort – Sverige har inte bestämt"
 lead: "EU:s nya körkortsregler öppnar för tyngre husbilar med vanligt B-körkort. Men hur det blir i Sverige är fortfarande oklart."
-date: "2026-12-18T10:30:00+01:00"
+date: "2026-12-19T08:30:00+01:00"
 section: "lagar"
 sub: "Körkort"
 source: "Transportstyrelsen"
 sourceUrl: "https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/lagar-och-regler/regler-for-vag/kommande-korkortsregler/"
 translationKey: "b-korkort-4250-kg"
 pick: true
+image: "/bilder/b-korkort-4250-kg.jpg"
+imageAlt: "Vit skåpbil kör på en smal väg mot ett snöklätt berg"
+imageCredit: "Jordan Irving / Unsplash"
 ---
 
 Många husbilsägare har väntat på beskedet: får man snart köra husbil över 3,5 ton med vanligt B-körkort? EU:s nya körkortsdirektiv öppnar för det, men Sverige har ännu inte bestämt hur reglerna ska se ut här.

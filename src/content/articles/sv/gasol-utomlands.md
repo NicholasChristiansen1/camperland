@@ -5,6 +5,10 @@ date: "2026-12-27T11:00:00+01:00"
 section: "resor"
 sub: "Utomlands"
 translationKey: "gasol-utomlands"
+image: "/bilder/gasol-utomlands.jpg"
+imageAlt: "Kastrull på ett portabelt gasolkök"
+imageCredit: "Erik Fabian / Unsplash"
+draft: true
 ---
 
 I Sverige är det enkelt att byta gasolflaska. Utomlands är det inte alltid lika lätt, eftersom flaskor, kopplingar och system skiljer sig mellan länder.

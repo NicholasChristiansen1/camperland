@@ -5,6 +5,10 @@ date: "2026-12-24T17:00:00+01:00"
 section: "lagar"
 sub: "Vinter"
 translationKey: "vinterdack-husbil"
+image: "/bilder/vinterdack-husbil.jpg"
+imageAlt: "Alkovhusbil på en snötäckt parkering"
+imageCredit: "atarin michaeli / Unsplash"
+draft: true
 ---
 
 Husbilar är tunga och har hög tyngdpunkt. Det gör bra vinterdäck ännu viktigare än på en personbil, både för att kunna stanna och för att komma upp för backar.

@@ -5,6 +5,10 @@ date: "2026-12-21T15:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Vatten och avlopp"
 translationKey: "rengora-farskvattentank"
+image: "/bilder/rengora-farskvattentank.jpg"
+imageAlt: "Kran och diskho vid fönstret i en campingbil"
+imageCredit: "Lucian / Unsplash"
+draft: true
 ---
 
 Står vatten länge i tank och slangar kan det börja lukta och smaka illa, och bakterier och biofilm kan bildas. Därför bör hela färskvattensystemet rengöras minst en gång om året, gärna inför säsongen och efter längre uppehåll.

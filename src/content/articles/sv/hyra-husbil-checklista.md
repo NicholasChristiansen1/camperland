@@ -1,10 +1,13 @@
 ---
 title: "Hyra husbil – kolla det här innan du betalar"
 lead: "Att hyra är ett bra sätt att prova husbilslivet. Men villkoren varierar mycket. Här är frågorna du bör ställa."
-date: "2026-12-08T08:00:00+01:00"
+date: "2026-12-19T11:05:00+01:00"
 section: "kopguider"
 sub: "Hyra"
 translationKey: "hyra-husbil-checklista"
+image: "/bilder/hyra-husbil-checklista.jpg"
+imageAlt: "Husbil vid en fjällsjö i höstskog"
+imageCredit: "Rafael Peier / Unsplash"
 ---
 
 Att hyra husbil några dagar är det bästa sättet att ta reda på om husbilslivet passar dig. Men priset på första sidan säger inte allt.

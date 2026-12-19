@@ -5,6 +5,10 @@ date: "2026-12-26T17:00:00+01:00"
 section: "kopguider"
 sub: "Försäkring"
 translationKey: "forsakra-husbilen"
+image: "/bilder/forsakra-husbilen.jpg"
+imageAlt: "Gul folkabuss vid en väg med berg bakom"
+imageCredit: "Kevin Schmid / Unsplash"
+draft: true
 ---
 
 Villkoren skiljer sig mycket mellan försäkringsbolagen. Jämför inte bara priset, utan vad som faktiskt ingår. Ställ de här frågorna.

@@ -22,6 +22,8 @@ const loader: Loader = {
         if (!r || r.statusCode !== 200) continue;
         const a = JSON.parse(await new Response(r.stream).text());
         if (!a.publishAt || new Date(a.publishAt) > now) continue;
+        // Ingen artikel utan bild (ägarens regel): hoppa över och varna.
+        if (!a.image || !a.imageCredit) { ctx.logger.warn(`${a.slug}: saknar bild, publiceras inte`); continue; }
         const id = `sv/${a.slug}`;
         if (ctx.store.has(id)) continue; // en markdown-fil med samma adress vinner
         const data = await ctx.parseData({ id, data: {
@@ -47,9 +49,10 @@ const articles = defineCollection({
     section: z.enum(sectionKeys as [string, ...string[]]),
     sub: z.string().optional(),
     author: z.string().default('Camperlands redaktion'), // Reportage signeras Nicholas Christiansen
-    image: z.string().optional(),
-    imageAlt: z.string().optional(),
-    imageCredit: z.string().optional(),
+    // Varje artikel MÅSTE ha minst en bild (ägarens regel 2026-12-19). Bygget fallerar annars.
+    image: z.string({ message: 'Varje artikel måste ha en bild (image)' }).min(1),
+    imageAlt: z.string({ message: 'imageAlt saknas' }).min(1),
+    imageCredit: z.string({ message: 'imageCredit saknas, skriv "Namn / Unsplash"' }).min(1),
     source: z.string().optional(),
     sourceUrl: z.string().url().optional(),
     // Översättningsnyckel: samma värde på svenska och tyska versionen av en artikel

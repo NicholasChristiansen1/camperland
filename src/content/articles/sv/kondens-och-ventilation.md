@@ -1,10 +1,13 @@
 ---
 title: "Imma varje morgon – så stoppar du kondensen"
 lead: "Två personer som sover avger mycket fukt på en natt. Utan rätt ventilation hamnar den på fönster och i hörn."
-date: "2026-12-10T08:00:00+01:00"
+date: "2026-12-19T11:15:00+01:00"
 section: "teknik"
 sub: "Ventilation"
 translationKey: "kondens-och-ventilation"
+image: "/bilder/kondens-och-ventilation.jpg"
+imageAlt: "Säng i en skåpbil med bakdörrarna öppna mot havet"
+imageCredit: "Sean Gatz / Unsplash"
 ---
 
 Kondens är det vanligaste klagomålet bland dem som campar på hösten och vintern. Det är inte bara irriterande. Fukt som tränger in i väggar och hörn kan orsaka mögel och fuktskador.
