@@ -1,0 +1,27 @@
+---
+// Rutnät med artikelkort (bild, vinjett, rubrik) på startsidan.
+import { articlePath, fmtTime, fmtDay, dayKey, type Article } from '../lib/articles';
+import { sections, t, type Lang, type SectionKey } from '../i18n/config';
+interface Props { lang: Lang; items: Article[]; title?: string }
+const { lang, items, title } = Astro.props;
+const today = dayKey(new Date());
+const when = (d: Date) => (dayKey(d) === today ? fmtTime(d, lang) : fmtDay(d, lang));
+---
+<section class="cards-block">
+  {title && <h2 class="block-title">{title}</h2>}
+  <div class="cards">
+    {items.map((a) => (
+      <article class="card">
+        <a href={articlePath(a)}>
+          {a.data.image && <img src={a.data.image} alt={a.data.imageAlt ?? ''} loading="lazy" />}
+          <div class="card-text">
+            <span class="kicker">{sections[a.data.section as SectionKey].label[lang]}</span>
+            {a.data.example && <span class="tag example">{t(lang, 'article.example')}</span>}
+            <h3>{a.data.title}</h3>
+            <time datetime={a.data.date.toISOString()}>{when(a.data.date)}</time>
+          </div>
+        </a>
+      </article>
+    ))}
+  </div>
+</section>

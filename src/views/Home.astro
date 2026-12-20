@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Feed from '../components/Feed.astro';
+import Slideshow from '../components/Slideshow.astro';
+import CardGrid from '../components/CardGrid.astro';
 import Sidebar from '../components/Sidebar.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { getArticles, articlePath } from '../lib/articles';
@@ -8,22 +10,20 @@ import { sections, t, type Lang, type SectionKey } from '../i18n/config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const all = await getArticles(lang);
-const [top, ...rest] = all;
+// Bildspel med de fem senaste som har bild, sedan sex kort i rutnät, sedan resten som lista.
+const withImage = all.filter((a) => a.data.image);
+const slides = withImage.slice(0, 5);
+const cards = withImage.slice(5, 11);
+const shown = new Set([...slides, ...cards]);
+const rest = all.filter((a) => !shown.has(a));
+const moreTitle = lang === 'sv' ? 'Mer att läsa' : 'Mehr zum Lesen';
 ---
 <Base lang={lang}>
   <AdSlot pos="top" lang={lang} />
   <div class="grid">
     <div>
-      {top && (
-        <article class="top-story">
-          <a href={articlePath(top)}>
-            {top.data.image && <img src={top.data.image} alt={top.data.imageAlt ?? ''} />}
-            <span class="kicker">{sections[top.data.section as SectionKey].label[lang]}</span>
-            <h2>{top.data.title}</h2>
-            <p>{top.data.lead}</p>
-          </a>
-        </article>
-      )}
+      {slides.length > 0 && <Slideshow lang={lang} items={slides} />}
+      {cards.length > 0 && <CardGrid lang={lang} items={cards} title={moreTitle} />}
       <Feed lang={lang} items={rest} title={t(lang, 'home.latest')} />
     </div>
     <Sidebar lang={lang} all={all} />
