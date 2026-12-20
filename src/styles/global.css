@@ -54,7 +54,7 @@ img { max-width: 100%; height: auto; display: block; }
 .top-story img { margin-bottom: 12px; border-radius: 4px; aspect-ratio: 16/9; object-fit: cover; width: 100%; }
 
 /* Feed */
-.feed h2.block-title, .side h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); border-bottom: 2px solid var(--ink); padding-bottom: 6px; margin: 24px 0 4px; }
+.feed h2.block-title, .cards-block h2.block-title, .side h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); border-bottom: 2px solid var(--ink); padding-bottom: 6px; margin: 24px 0 4px; }
 .day { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: capitalize; margin: 18px 0 2px; }
 .feed ul { list-style: none; margin: 0; padding: 0; }
 .feed li { display: grid; grid-template-columns: 52px 1fr; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--line); }
@@ -142,3 +142,41 @@ textarea { min-height: 200px; }
 .privacy-box ul { margin: 8px 0; padding-left: 18px; }
 .privacy-box li { margin-bottom: 4px; }
 .privacy-box a { color: var(--brand); text-decoration: underline; }
+
+/* Startsidans bildspel */
+.slideshow { position: relative; border-radius: 6px; overflow: hidden; background: #111; }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.slides::-webkit-scrollbar { display: none; }
+.slide { flex: 0 0 100%; scroll-snap-align: start; position: relative; }
+.slide a, .slide a:hover { color: #fff; display: block; }
+.slide img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.slide-text { position: absolute; inset: auto 0 0 0; padding: 70px 28px 44px; background: linear-gradient(transparent, rgba(0,0,0,.55) 35%, rgba(0,0,0,.85)); }
+.slide-text .kicker { background: var(--brand); color: #fff; padding: 3px 8px; border-radius: 3px; }
+.slide-text h2 { font-size: clamp(22px, 3.6vw, 38px); line-height: 1.1; font-weight: 900; letter-spacing: -.5px; margin: 10px 0 6px; text-shadow: 0 1px 6px rgba(0,0,0,.4); }
+.slide-text p { margin: 0; font-size: 17px; color: #eee; max-width: 680px; }
+.slide a:hover h2 { text-decoration: underline; text-decoration-thickness: 2px; }
+.slide-nav { position: absolute; top: 40%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.85); color: #111; font-size: 30px; line-height: 40px; cursor: pointer; opacity: .8; }
+.slide-nav:hover { opacity: 1; background: #fff; }
+.slide-nav.prev { left: 12px; }
+.slide-nav.next { right: 12px; }
+.dots { position: absolute; bottom: 14px; left: 28px; display: flex; gap: 6px; }
+.dots button { width: 22px; height: 5px; border-radius: 3px; border: 0; padding: 0; background: rgba(255,255,255,.45); cursor: pointer; }
+.dots button[aria-current] { background: #fff; width: 34px; }
+
+/* Startsidans kort */
+.cards-block { margin-bottom: 8px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 18px; margin-top: 14px; }
+.card a { display: block; }
+.card img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 4px; margin-bottom: 8px; }
+.card h3 { font-size: 17px; line-height: 1.25; font-weight: 800; margin: 4px 0 4px; }
+.card time { font-size: 12px; color: var(--muted); text-transform: capitalize; }
+@media (max-width: 900px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .slide img { aspect-ratio: 1/1; }
+  .slide-text { padding: 60px 16px 34px; }
+  .slide-text p { display: none; }
+  .slide-nav { display: none; }
+  .dots { left: 16px; bottom: 12px; }
+  .cards { gap: 18px 12px; }
+  .card h3 { font-size: 15px; }
+}
