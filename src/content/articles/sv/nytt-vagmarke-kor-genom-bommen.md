@@ -1,7 +1,7 @@
 ---
 title: "Nytt vägmärke: kör genom bommen"
 lead: "Från den 5 januari 2027 börjar två nya vägmärken införas vid svenska järnvägskorsningar. Det ena uppmanar föraren att köra rakt genom bommen om bilen blir instängd på spåret."
-date: "2026-12-20T13:45:00+01:00"
+date: "2026-12-20T13:35:00+01:00"
 section: "lagar"
 sub: "Trafikregler"
 image: "/bilder/nytt-vagmarke-kor-genom-bommen.jpg"
