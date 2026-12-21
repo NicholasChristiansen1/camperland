@@ -1,14 +1,13 @@
 ---
 title: "Allemansrätten gäller inte – här får husbilen stå"
 lead: "Många tror att allemansrätten ger rätt att ställa husbilen i naturen. Den gör det inte. Så här ser reglerna ut."
-date: "2026-12-13T08:00:00+01:00"
+date: "2026-12-21T11:40:00+01:00"
 section: "lagar"
 sub: "Fricamping"
 source: "Naturvårdsverket"
 sourceUrl: "https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/"
 translationKey: "fricamping-allemansratten"
 pick: true
-draft: true
 image: "/bilder/fricamping-och-allemansratten.jpg"
 imageAlt: "Två husbilar parkerade på en asfalterad parkering"
 imageCredit: "Andreas Jørnvil / Unsplash"
