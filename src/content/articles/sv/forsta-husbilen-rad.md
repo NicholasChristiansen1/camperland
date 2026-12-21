@@ -6,10 +6,10 @@ section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "forsta-husbilen-rad"
 pick: true
-image: "/bilder/forsta-husbilen-rad.jpg"
-imageAlt: "Husbil på en grusväg i ett bergigt landskap"
-imageCredit: "Kevin Woblick / Unsplash"
 draft: true
+image: "/bilder/forsta-husbilen-rad.jpg"
+imageAlt: "Halvintegrerad husbil parkerad vid en utsiktsplats i bergen"
+imageCredit: "Sjoerd Verhelst / Unsplash"
 ---
 
 De flesta som köper sin första husbil gör det med magkänslan. Det är inget fel, men några enkla frågor innan du skriver på kan spara mycket pengar och irritation.
@@ -33,7 +33,7 @@ Lägg dig i sängen och känn efter om den är lång nog. Sitt vid bordet. Stäl
 
 ## Begagnat: kolla fukten
 
-Fuktskador är det dyraste felet på en begagnad husbil. Be om ett fukttest från en verkstad, eller ta med en fuktmätare. Var extra uppmärksam på hörn, fönsterkanter och takluckor.
+Fuktskador hör till de dyraste felen på en begagnad husbil. Be om ett fukttest från en verkstad, eller ta med en fuktmätare. Var extra uppmärksam på hörn, fönsterkanter och takluckor.
 
 ## Hyr först
 
