@@ -1,12 +1,11 @@
 ---
 title: "Ställ av husbilen rätt – checklistan för vintern"
-lead: "Frostsprängda rör, döda batterier och fukt är de vanligaste vinterskadorna. Så gör du för att husbilen ska klara sig till våren."
-date: "2026-12-15T08:00:00+01:00"
+lead: "Frostsprängda rör, döda batterier och fukt är tre vanliga vinterskador. Så gör du för att husbilen ska klara sig till våren."
+date: "2026-12-21T11:45:00+01:00"
 section: "gor-det-sjalv"
 sub: "Säsong och skötsel"
 translationKey: "vinterforvaring-steg-for-steg"
 pick: true
-draft: true
 image: "/bilder/vinterforvaring-steg-for-steg.jpg"
 imageAlt: "Husbil på en snöig väg vid en sjö och tallskog"
 imageCredit: "Lucas Favre / Unsplash"

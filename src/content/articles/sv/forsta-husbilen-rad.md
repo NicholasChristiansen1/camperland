@@ -1,12 +1,11 @@
 ---
 title: "Första husbilen – undvik de här misstagen"
 lead: "Den första husbilen blir sällan den sista. Med rätt frågor redan i butiken ökar chansen att den passar i fler än en säsong."
-date: "2026-12-14T08:00:00+01:00"
+date: "2026-12-21T11:44:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "forsta-husbilen-rad"
 pick: true
-draft: true
 image: "/bilder/forsta-husbilen-rad.jpg"
 imageAlt: "Halvintegrerad husbil parkerad vid en utsiktsplats i bergen"
 imageCredit: "Sjoerd Verhelst / Unsplash"
