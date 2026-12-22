@@ -1,5 +1,5 @@
 ---
-title: "Packlistan för husbilen – 40 saker du glömmer"
+title: "Packlistan för husbilen – 35 saker du glömmer"
 lead: "Det är sällan tältstolarna som glöms. Det är adaptern, slangkopplingen och reservsäkringen. Här är listan att bocka av innan första resan."
 date: "2026-12-20T09:00:00+01:00"
 section: "nyborjarskolan"
