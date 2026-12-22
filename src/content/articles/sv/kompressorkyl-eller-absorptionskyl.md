@@ -1,14 +1,13 @@
 ---
 title: "Kompressor eller absorption – välj rätt kyl"
 lead: "Kylskåpet avgör hur länge du klarar dig utan el och gasol. Här är skillnaderna, och vem som ska välja vad."
-date: "2026-12-16T08:00:00+01:00"
+date: "2026-12-22T17:00:00+01:00"
 section: "kopguider"
 sub: "Teknik och utrustning"
 translationKey: "kompressor-eller-absorptionskyl"
 image: "/bilder/kompressorkyl-eller-absorptionskyl.jpg"
 imageAlt: "Kök med diskho och skåp inne i en husbil"
 imageCredit: "Leo_Visions / Unsplash"
-draft: true
 ---
 
 Två tekniker dominerar i husbilar: absorptionskylen, som kan gå på gasol, 230 volt och 12 volt, och kompressorkylen, som fungerar som kylen hemma och går på 12 volt. Vilken som passar dig beror mest på hur du reser.
