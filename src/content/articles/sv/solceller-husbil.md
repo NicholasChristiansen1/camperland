@@ -1,14 +1,13 @@
 ---
 title: "Solceller på taket – så mycket ström ger de"
 lead: "Solpaneler gör husbilen friare från campingens el. Men hur mycket ger de egentligen, och hur stort ska systemet vara? Här är grunderna."
-date: "2026-12-20T11:00:00+01:00"
+date: "2026-12-25T09:00:00+01:00"
 section: "teknik"
 sub: "El"
 translationKey: "solceller-husbil"
 image: "/bilder/solceller-husbil.jpg"
 imageAlt: "Solpanel monterad på taket av ett fordon"
 imageCredit: "Caspar Rae / Unsplash"
-draft: true
 ---
 
 Solceller på taket laddar boddelens batteri när solen skiner. Med ett väl dimensionerat system kan du stå flera dagar utan landström på sommaren. På vintern i Sverige ger de däremot väldigt lite.

@@ -1,14 +1,13 @@
 ---
 title: "Litium eller bly? – så väljer du fritidsbatteri"
 lead: "Litiumbatterier har blivit vanliga i husbilar. De väger mindre och går att använda mer, men kostar mer och kräver rätt laddning. Här är skillnaderna."
-date: "2026-12-20T17:00:00+01:00"
+date: "2026-12-27T09:00:00+01:00"
 section: "teknik"
 sub: "El"
 translationKey: "litium-eller-blybatteri"
 image: "/bilder/litium-eller-blybatteri.jpg"
 imageAlt: "Husbil med tänd belysning på en äng i mörkret"
 imageCredit: "Rob Hayman / Unsplash"
-draft: true
 ---
 
 Boddelens batteri driver allt från belysning till vattenpump när du inte är ansluten till el. Valet står i dag mellan blybaserade batterier, som AGM och gel, och litiumjärnfosfat (LiFePO4).

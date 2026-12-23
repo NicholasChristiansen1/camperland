@@ -1,7 +1,7 @@
 ---
 title: "Glöm skatten – husvagnen skattefri sedan februari"
 lead: "Sedan den 1 februari 2026 betalar du ingen fordonsskatt för husvagnar upp till 3 000 kg. Har du betalat för mycket får du pengarna tillbaka."
-date: "2026-12-17T08:00:00+01:00"
+date: "2026-12-28T09:00:00+01:00"
 section: "lagar"
 sub: "Skatt"
 source: "Transportstyrelsen"
@@ -10,7 +10,6 @@ translationKey: "husvagn-skattefri-2026"
 image: "/bilder/husvagnen-skattefri.jpg"
 imageAlt: "Husvagn parkerad vid en väg med träd bakom"
 imageCredit: "Joseph Prospere / Unsplash"
-draft: true
 ---
 
 Har du missat det? Sedan den 1 februari 2026 är husvagnen och många andra släp befriade från fordonsskatt.

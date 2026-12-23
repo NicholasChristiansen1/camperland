@@ -1,14 +1,13 @@
 ---
 title: "Tömma toakassetten – så slipper du lukten"
 lead: "Toalettkassetten är husbilslivets minst glamorösa syssla. Med rätt rutin går det snabbt, utan lukt och utan stänk."
-date: "2026-12-20T15:00:00+01:00"
+date: "2026-12-26T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vatten och avlopp"
 translationKey: "tomma-toalettkassett"
 image: "/bilder/tomma-toalettkassett.jpg"
-imageAlt: "Husvagn på en campingtomt med el- och vattenstolpe"
-imageCredit: "Adrian Hernandez / Unsplash"
-draft: true
+imageAlt: "Europeisk alkovhusbil på en grusad ställplats under träd"
+imageCredit: "Fabian / Unsplash"
 ---
 
 De flesta husbilar och husvagnar har en kassettoalett: en löstagbar behållare som du tar ut via en lucka på utsidan och tömmer på en latrintömningsstation. Så här gör du det smidigt.
