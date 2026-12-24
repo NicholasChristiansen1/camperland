@@ -31,6 +31,14 @@ Hantera inskick med `node scripts/inskick.mjs` (kräver `.admin-token.local` med
 - `api/publicera.js` (Vercel Cron 06–18 UTC varannan timme) bygger om sajten via Vercels API när en tid passerats och mejlar avsändaren länken. Kräver VERCEL_TOKEN i Vercel (skapas av ägaren).
 - `node scripts/inskick.mjs bevaka [dagar] [max]` kör bevakningen direkt, `tips <url> [källa]` granskar en egen källa, `ko` visar schemat.
 
+## Jörgen och Åke (Claude Managed Agents)
+Ordning (ägarens beslut 2026-12-24): AI-granskaren → Jörgen (webbredaktör) → Åke (kritisk läsare) → ägaren godkänner sist. Avstängt tills ägaren säger ja: `AGENTER=1` i Vercel kopplar in stegen, utan den fungerar flödet som förut. Namnen visas aldrig för läsarna.
+- `api/_lib/agenter.js`: instruktioner, modeller (Haiku, byt med MODEL_JORGEN/MODEL_AKE), Jörgens tillåtna källor (`JORGEN_KALLOR`, högst 64 domäner, aldrig konkurrenter) och sessionerna. Efter ändring där: driftsätt och kör `node scripts/inskick.mjs agenter`, annars används den gamla versionen.
+- `api/_lib/redigering.js`: Jörgen skriver om, Åke lämnar högst tre invändningar, Jörgen får en chans att rätta. Varje ny uppgift måste ha ett ordagrant citat från en sida Jörgen öppnat i sessionen (kontrolleras av kod), sedan körs regel 3 och 6–11 igen. Håller ingen av Jörgens versioner används AI-granskarens utkast, och det står i mejlet.
+- Status: `vantar` (står i kö), `redigeras`, sedan `draft` och mejl. Ryms inte steget i dagens tak (AI_DAGSBUDGET_USD) väntar utkastet till nästa morgon, då bevakningen tar köade utkast före nya nyheter. Efter två misslyckade försök mejlas utkastet ändå, med en varning.
+- Kostnadstak per session: JORGEN_TAK_CENT (4) och AKE_TAK_CENT (1), i hela US-cent. Det behövs cirka 0,06 USD kvar av dagstaket för att starta.
+- `node scripts/inskick.mjs agenttest <id> [claude-haiku-5-5|claude-sonnet-5-6]` provkör på ett inskick utan att ändra eller mejla något. Räknas inte mot dagstaket, så kör den bara när ägaren sagt ja till testkostnaden.
+
 ## Veckobrevet
 Anmälan i sidokolumnen, under varje artikel och på /nyhetsbrev (`src/components/Newsletter.astro`). Dubbel bekräftelse via `api/nyhetsbrev.js`; bekräftade prenumeranter läggs i Resend-segmentet "Veckobrev camperland.se" och samtycket loggas i Blob `nyhetsbrev/samtycke/`. Fredagar 06 UTC lägger `api/veckobrev.js` veckans artiklar i ett broadcast-utkast i Resend och mejlar redaktion@ en knapp "Granska och skicka". Inget går till prenumeranterna förrän ägaren trycker. Kräver `RESEND_NYHETSBREV_KEY` (Resend-nyckel med full åtkomst). Resends gratisnivå: 1 000 kontakter för utskick, 100 transaktionsmejl per dag (bekräftelsemejlen räknas där).
 

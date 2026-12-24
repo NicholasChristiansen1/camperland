@@ -3,6 +3,8 @@
 import { json, loadSubmission, listSubmissionIds, SITE } from './_lib/common.js';
 import { findCandidates, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
 import { similar } from './_lib/kvalitet.js';
+import { startaRedigering } from './bekrafta.js';
+import { AGENTER_PA } from './_lib/agenter.js';
 import { spentToday, addSpend, DAGSBUDGET } from './_lib/claude.js';
 
 export const config = { maxDuration: 300 };
@@ -48,8 +50,26 @@ export async function runWatch({ dagar = 2, max } = {}) {
   return { usd: meter.usd, found: candidates.length, started: started.filter(Boolean).length, items: picked.map((p) => `${p.kalla}: ${p.titel}`) };
 }
 
+// Utkast som väntar på Jörgen och Åke går före nya nyheter, äldst först, så länge dagens tak räcker.
+async function startaVantande() {
+  if (!AGENTER_PA) return 0;
+  const vantar = [];
+  for (const { id } of (await listSubmissionIds()).slice(0, 150)) {
+    const s = await loadSubmission(id).catch(() => null);
+    if (s && ['vantar', 'redigeras'].includes(s.status)) vantar.push(s);
+  }
+  let n = 0;
+  for (const s of vantar.sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt))) {
+    const r = await startaRedigering(s.id).catch((e) => { console.error('redigering', s.id, e.message); return null; });
+    if (r?.started) n++;
+    else if (r) break; // taket nått
+  }
+  return n;
+}
+
 export async function GET(request) {
   const secret = process.env.CRON_SECRET;
   if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) return json(401, { error: 'unauthorized' });
-  return json(200, await runWatch({ dagar: 2 }));
+  const redigerade = await startaVantande();
+  return json(200, { redigerade, ...(await runWatch({ dagar: 2 })) });
 }

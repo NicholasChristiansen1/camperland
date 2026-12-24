@@ -4,6 +4,8 @@ import { html, esc, safeEqual, loadSubmission, saveSubmission, keepForever, list
 import { hardChecks, aiReview, crossCheck, describe, RULES, BEVAKNING, realDiff } from './_lib/kvalitet.js';
 import { assess, MATRIS, MATRIS_MIN } from './_lib/ai.js';
 import { addSpend } from './_lib/claude.js';
+import { AGENTER_PA } from './_lib/agenter.js';
+import { redigeringHtml, mdLankar } from './_lib/redigeringsvy.js';
 
 export const config = { maxDuration: 300 };
 
@@ -37,7 +39,7 @@ async function recentTitles(selfId) {
   for (const { id } of ids) {
     const s = await loadSubmission(id).catch(() => null);
     // Bara inskick som gått vidare till ägaren räknas. Avslagna och underkända får prövas igen.
-    if (!s || !['draft', 'published'].includes(s.status)) continue;
+    if (!s || !['draft', 'vantar', 'redigeras', 'published'].includes(s.status)) continue;
     out.push({ title: s.ai?.utkast?.title ?? s.headline, date: s.createdAt }, { title: s.headline, date: s.createdAt });
   }
   return out;
@@ -70,7 +72,8 @@ export async function processSubmission(sub) {
       fails = await check(sub, sub.ai, others);
     }
     sub.kvalitet = { godkand: fails.length === 0, fel: describe(fails), kontrollerad: new Date().toISOString() };
-    sub.status = fails.length === 0 ? 'draft' : 'auto_rejected';
+    // Med agenterna på går ett godkänt utkast till Jörgen och Åke innan ägaren får det.
+    sub.status = fails.length ? 'auto_rejected' : AGENTER_PA ? 'vantar' : 'draft';
   } catch (e) {
     console.error('AI-bedömning misslyckades', e);
     sub.ai = { ...(sub.ai ?? {}), error: String(e.message ?? e) };
@@ -78,8 +81,19 @@ export async function processSubmission(sub) {
   }
   await saveSubmission(sub);
   await addSpend((sub.kostnad?.usd ?? 0) - before).catch((e) => console.error('kostnad', e));
+  if (sub.status === 'vantar') {
+    // Egen körning så att tiden räcker. Går den inte i gång tar bevakningen upp den nästa morgon.
+    await startaRedigering(sub.id).catch((e) => console.error('redigering', sub.id, e.message));
+    return;
+  }
   // Bara utkast som klarat alla regler (eller tekniska fel) mejlas direkt. Underkända hamnar i dagens sammandrag.
   if (sub.status !== 'auto_rejected') await notifyEditor(sub).catch((e) => console.error('Mejl till redaktionen misslyckades', e));
+}
+
+export async function startaRedigering(id) {
+  const r = await fetch(`${SITE}/api/admin`, { method: 'POST', headers: { authorization: `Bearer ${process.env.ADMIN_TOKEN}`, 'content-type': 'application/json' }, body: JSON.stringify({ action: 'redigera', id }) });
+  if (!r.ok) throw new Error(`redigera ${r.status}`);
+  return r.json();
 }
 
 // Färg efter totalpoäng i nyhetsstjärnan (ägarens beslut): 1–4 röd, 5–8 orange, 9–13 gul, 14–15 grön.
@@ -96,7 +110,7 @@ const ELEMENT_TEXT = {
 function mdToHtml(md) {
   const P = 'font-size:16px;line-height:1.55;margin:0 0 12px';
   return String(md).trim().split(/\n{2,}/).map((block) => {
-    const inline = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+    const inline = (t) => mdLankar(esc(t)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
     if (/^##\s/.test(block)) return `<h3 style="font-size:18px;margin:18px 0 6px">${inline(block.replace(/^##\s*/, ''))}</h3>`;
     const lines = block.split('\n');
     if (lines.every((l) => /^\s*[-*]\s/.test(l))) return `<ul style="${P};padding-left:20px">${lines.map((l) => `<li>${inline(l.replace(/^\s*[-*]\s/, ''))}</li>`).join('')}</ul>`;
@@ -183,6 +197,7 @@ ${u ? box(`${h('Utkast')}<p style="font-size:12px;text-transform:uppercase;color
 <h1 style="font-size:28px;line-height:1.15;margin:4px 0 10px">${esc(u.title)}</h1><p style="font-size:17px;font-weight:bold;margin:0 0 12px">${esc(u.lead)}</p><p style="font-size:16px;line-height:1.55;margin:0 0 12px">${bodyHtml}</p>
 <p style="font-size:13px;color:${C.muted};margin:8px 0 0">Bildtext: ${esc(u.image_caption)}</p>`, 'border-width:2px;border-color:#111') : ''}
 ${u && sub.reviewToken ? `<div style="text-align:center;margin:0 0 10px"><a href="${SITE}/api/granska?id=${sub.id}&t=${encodeURIComponent(sub.reviewToken)}" style="display:inline-block;background:#1a9f4a;color:#fff;font-size:18px;font-weight:bold;text-decoration:none;border-radius:8px;padding:16px 34px">Granska och godkänn</a></div><p style="text-align:center;font-size:13px;color:${C.muted};margin:0 0 16px">Du kan ändra texten innan du godkänner. Artikeln läggs på nästa lediga publiceringstid.${sub.images?.length ? '' : ' <strong style="color:#d7261e">Bild saknas: lägg in ett foto från Unsplash eller Pexels i granskningen, annars går den inte att godkänna.</strong>'}</p>` : ''}
+${redigeringHtml(sub.redigering)}
 ${a.error ? '' : totalHtml(a) + matrisHtml(a.matris, scoreColor(a.score))}
 ${avstamningHtml(sub.avstamning)}
 ${reglerHtml(sub)}
@@ -193,6 +208,6 @@ ${box(`${h('Originaltext')}<p style="white-space:pre-wrap;font-size:14px;color:#
 <p style="font-size:12px;color:#999">${SITE}${sub.kostnad?.usd != null ? ` · AI-kostnad för den här artikeln: ${sub.kostnad.usd.toFixed(3)} USD` : ''}</p></div>` };
 }
 
-function notifyEditor(sub) {
+export function notifyEditor(sub) {
   return sendMail({ to: TO, ...(sub.type === 'redaktion' ? {} : { replyTo: sub.email }), ...renderEditorMail(sub) });
 }

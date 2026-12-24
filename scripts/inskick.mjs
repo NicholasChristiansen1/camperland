@@ -8,6 +8,8 @@
 //   node scripts/inskick.mjs bevaka [dagar] [max]  kör bevakningen av förstahandskällor nu
 //   node scripts/inskick.mjs tips <url> [källa]   granska en nyhet från en förstahandskälla
 //   node scripts/inskick.mjs ko                   godkända artiklar och deras publiceringstider
+//   node scripts/inskick.mjs agenter              skapar eller uppdaterar Jörgen och Åke (efter ändring i api/_lib/agenter.js)
+//   node scripts/inskick.mjs agenttest <id> [modell]  provkör dem på ett inskick utan att ändra eller mejla något
 // Kräver ADMIN_TOKEN (hämtas med: vercel env pull .env.local --environment production).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -83,8 +85,12 @@ if (cmd === 'list') {
 } else if (cmd === 'ko') {
   const { items } = await (await api('action=ko')).json();
   for (const i of items) console.log(`${i.id}  ${i.when.padEnd(18)} ${i.live ? 'publicerad' : 'väntar   '}  ${i.title}`);
+} else if (cmd === 'agenter') {
+  console.log(await post({ action: 'agenter' }));
+} else if (cmd === 'agenttest') {
+  console.log(JSON.stringify(await post({ action: 'agenttest', id, model: arg }), null, 2));
 } else if (cmd === 'reject') {
   console.log(await post({ action: 'reject', id }));
 } else {
-  console.log('Användning: list | show <id> | publish <id> | notify <id> <url> [titel] | reject <id> | bevaka [dagar] [max] | tips <url> [källa] | ko');
+  console.log('Användning: list | show <id> | publish <id> | notify <id> <url> [titel] | reject <id> | bevaka [dagar] [max] | tips <url> [källa] | ko | agenter | agenttest <id> [modell]');
 }
