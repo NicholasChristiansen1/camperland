@@ -2,6 +2,7 @@
 // och sedan godkänna med en knapp: artikeln läggs då på nästa lediga publiceringstid.
 import { esc, safeEqual, loadSubmission, saveSubmission, SITE } from './_lib/common.js';
 import { SECTIONS } from './_lib/ai.js';
+import { redigeringHtml } from './_lib/redigeringsvy.js';
 // Ingen artikel utan bild (ägarens regel 2026-12-19): godkännandet kräver bildadress och fotograf.
 const IMG_OK = /^(https:\/\/images\.unsplash\.com\/|https:\/\/images\.pexels\.com\/|\/api\/bild\?id=|\/bilder\/)/;
 export function normImage(u) {
@@ -40,6 +41,7 @@ export async function GET(request) {
   const imgAlt = art?.imageAlt ?? u.image_caption ?? '';
   return page(`Granska: ${a.title}`, `<p class="muted">Inskick ${esc(sub.id.slice(0, 8))} · nyhetsstjärnan ${sub.ai.score}/${sub.ai.scoreMax ?? 15} · ${esc(sub.company || sub.name)}${sub.link ? ` · <a href="${esc(sub.link)}">originalet</a>` : ''}</p>
 ${status}
+${redigeringHtml(sub.redigering, { fore: true })}
 <form method="post">
 <input type="hidden" name="id" value="${esc(sub.id)}"><input type="hidden" name="t" value="${t}">
 <label for="title">Rubrik <span class="cnt" id="tc"></span></label><input id="title" name="title" value="${esc(a.title)}" maxlength="80" required>

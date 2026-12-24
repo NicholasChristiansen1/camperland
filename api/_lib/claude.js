@@ -18,6 +18,7 @@ export const modelFor = (steg) => process.env[`MODEL_${steg.toUpperCase()}`] || 
 // USD per miljon tokens (in, ut, cacheläsning) och per webbsökning.
 const PRICE = {
   'claude-opus-5-5': [4, 20, 0.2],
+  'claude-sonnet-5-6': [2, 10, 0.1],
   'claude-sonnet-5-5': [2, 10, 0.1],
   'claude-haiku-5-5': [0.1, 0.5, 0.01],
 };

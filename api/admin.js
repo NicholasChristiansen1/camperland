@@ -1,9 +1,11 @@
 // Redaktionens API. Används av Claude via scripts/inskick.mjs. Kräver ADMIN_TOKEN.
-import { get } from '@vercel/blob';
+import { get, put } from '@vercel/blob';
 import { waitUntil } from '@vercel/functions';
 import { json, esc, safeEqual, loadSubmission, saveSubmission, listSubmissionIds, sendMail, keepForever, randomToken, SITE } from './_lib/common.js';
 import { extractSource, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
-import { processSubmission } from './bekrafta.js';
+import { processSubmission, notifyEditor } from './bekrafta.js';
+import { synkaAgenter, loadKonfig, AGENTER_PA } from './_lib/agenter.js';
+import { redigera, reservera, RESERV_USD, MAX_FORSOK } from './_lib/redigering.js';
 import { listArticles, fmtSv, articleUrl, rebuildSite } from './_lib/publicering.js';
 import { addSpend, loadSpend } from './_lib/claude.js';
 import { runWatch } from './bevaka.js';
@@ -39,6 +41,7 @@ export async function GET(request) {
     return s ? json(200, publicView(s)) : json(404, { error: 'not found' });
   }
 
+  if (action === 'agenter') return json(200, { pa: AGENTER_PA, ...(await loadKonfig()) });
   if (action === 'kostnad') return json(200, await loadSpend());
   if (action === 'ko') {
     const now = Date.now();
@@ -74,6 +77,36 @@ export async function POST(request) {
     if (!s) return json(404, { error: 'not found' });
     waitUntil(processSubmission(s));
     return json(202, { ok: true });
+  }
+  // Skapar eller uppdaterar Jörgen, Åke och deras miljö. Kostar inget att köra.
+  if (d.action === 'agenter') {
+    try { return json(200, { pa: AGENTER_PA, ...(await synkaAgenter()) }); } catch (e) { return json(500, { error: e.message }); }
+  }
+  // Jörgen och Åke på ett utkast som väntar. Pengarna reserveras innan svaret går, så att dagstaket håller.
+  if (d.action === 'redigera') {
+    if (!AGENTER_PA) return json(409, { error: 'agenterna är avstängda (AGENTER)' });
+    const s = await loadSubmission(String(d.id ?? ''));
+    if (!s?.ai?.utkast) return json(404, { error: 'not found' });
+    if (!kanRedigeras(s)) return json(409, { error: `status ${s.status}` });
+    if (!(await reservera())) return json(200, { started: false, reason: 'dagens AI-tak räcker inte, försöker nästa morgon' });
+    s.status = 'redigeras';
+    s.redigering = { forsok: (s.redigering?.forsok ?? 0) + 1, startad: new Date().toISOString() };
+    await saveSubmission(s);
+    waitUntil(korRedigering(s));
+    return json(202, { started: true });
+  }
+  // Provkörning på ett sparat inskick: ändrar inte inskicket, mejlar ingen, och räknas inte mot dagstaket utan har ett eget tak per körning.
+  if (d.action === 'agenttest') {
+    const id = await resolveId(d.id);
+    const s = id && (await loadSubmission(id));
+    if (!s?.ai?.utkast) return json(404, { error: 'not found' });
+    const model = TESTMODELLER.includes(d.model) ? d.model : undefined;
+    const kopia = { ...s, kostnad: {} };
+    let resultat;
+    try { resultat = await redigera(kopia, { model, tak: { jorgen: model ? 15 : 5, ake: 2 } }); } catch (e) { resultat = { error: e.message }; }
+    const out = { id, model: model ?? 'standard', ...resultat, kostnad: kopia.kostnad };
+    await put(`agenter/test/${id}-${model ?? 'standard'}-${Date.now()}.json`, JSON.stringify(out, null, 2), { access: 'private', contentType: 'application/json' });
+    return json(200, out);
   }
   // Testar att sajten kan byggas om (kräver VERCEL_TOKEN).
   if (d.action === 'rebuild') {
@@ -119,6 +152,31 @@ async function resolveId(raw) {
   if (v.length < 6) return null;
   const hit = (await listSubmissionIds()).find((x) => x.id.startsWith(v));
   return hit?.id ?? null;
+}
+
+const TESTMODELLER = ['claude-haiku-5-5', 'claude-sonnet-5-6'];
+
+// Väntande utkast, eller en körning som dött utan att bli klar.
+const kanRedigeras = (s) => s.status === 'vantar' || (s.status === 'redigeras' && Date.now() - new Date(s.redigering?.startad ?? 0).getTime() > 15 * 60e3);
+
+async function korRedigering(s) {
+  const fore = s.kostnad?.usd ?? 0;
+  const { forsok } = s.redigering;
+  try {
+    const r = await redigera(s);
+    s.redigering = { ...r, forsok };
+    s.ai.utkast = r.utkast;
+    delete s.redigering.utkast;
+    s.status = 'draft';
+  } catch (e) {
+    console.error('Jörgen och Åke misslyckades', s.id, e);
+    s.redigering = { forsok, fel: String(e.message ?? e) };
+    // Efter sista försöket får ägaren utkastet ändå, med en tydlig varning om att stegen inte är gjorda.
+    s.status = forsok >= MAX_FORSOK ? 'draft' : 'vantar';
+  }
+  await saveSubmission(s);
+  await addSpend((s.kostnad?.usd ?? 0) - fore - RESERV_USD).catch((e) => console.error('kostnad', e));
+  if (s.status === 'draft') await notifyEditor(s).catch((e) => console.error('Mejl till redaktionen misslyckades', e));
 }
 
 async function createFromSource(id, url, d) {
