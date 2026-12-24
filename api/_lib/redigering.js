@@ -30,8 +30,9 @@ export function kontrolleraKallor(sub, text, sidor) {
     else if (citat.split(' ').length < 8 || !sida.some((s) => ` ${norm(s.text)} `.includes(` ${citat} `))) fel.push(`Citatet för "${f.pastaende}" är för kort eller finns inte ordagrant på ${f.url}`);
     else godkanda.push({ pastaende: String(f.pastaende), url: String(f.url), citat: String(f.citat) });
   }
-  const ok = new Set([sub.link, ...godkanda.map((f) => f.url)].filter(Boolean).map(normUrl));
-  for (const l of lankar(`${text.lead}\n${text.body}`)) if (!/^https:\/\//.test(l) || !ok.has(normUrl(l))) fel.push(`Länken ${l} är varken originalet eller en kontrollerad källa`);
+  // Sidor Jörgen öppnat är riktiga adresser hos en godkänd källa och får länkas, även utan nytt faktum.
+  const ok = new Set([sub.link, ...sidor.map((s) => s.url), ...godkanda.map((f) => f.url)].filter(Boolean).map(normUrl));
+  for (const l of lankar(`${text.lead}\n${text.body}`)) if (!/^https:\/\//.test(l) || !ok.has(normUrl(l))) fel.push(`Länken ${l} är varken originalet eller en sida som har öppnats`);
   return { fel, godkanda };
 }
 
