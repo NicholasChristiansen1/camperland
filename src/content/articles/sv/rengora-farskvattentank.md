@@ -1,6 +1,6 @@
 ---
-title: "Unket vatten i tanken – så rengör du systemet"
-lead: "Färskvattentanken behöver tvättas och desinficeras regelbundet. Här är rutinen som håller vattnet fräscht hela säsongen."
+title: "Unket vatten i tanken? – så blir det friskt"
+lead: "Smakar kaffet konstigt i husbilen är det sällan bönornas fel. Så rengör du hela vattensystemet, från tanken till duschslangen."
 date: "2026-12-21T15:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Vatten och avlopp"
@@ -11,32 +11,36 @@ imageCredit: "Lucian / Unsplash"
 draft: true
 ---
 
-Står vatten länge i tank och slangar kan det börja lukta och smaka illa, och bakterier och biofilm kan bildas. Därför bör hela färskvattensystemet rengöras minst en gång om året, gärna inför säsongen och efter längre uppehåll.
+Vatten som blir stående i tank och slangar börjar förr eller senare lukta. På insidan bildas biofilm, en hinna där bakterier trivs. Att bara tömma och fylla på nytt räcker då inte, för hinnan sitter kvar.
 
-## Det här behöver du
+Rengör hela systemet minst en gång om året, gärna på våren, och alltid när det har stått länge.
 
-- Ett rengöringsmedel eller desinfektionsmedel som är avsett för dricksvattensystem i fordon och båtar
-- En slang som är godkänd för dricksvatten
-- Gummihandskar
-- Gärna en ny vattenfilterpatron om systemet har filter
+## Vilket medel ska du ta?
+
+Det enklaste är ett medel som är avsett för dricksvattentankar i fordon och båtar. Följ dosen på förpackningen.
+
+Det billiga alternativet är vanlig Klorin. Caravan Clubs tidning anger [0,25 deciliter till tio liter vatten](https://caravanclub.se/fmc/artikel/vattentanken-ren-och-frasch-fran-biofilm/), minst en timmes verkan och upp till ett dygn om vattnet har smakat eller luktat illa. Till en tank på 100 liter blir det 2,5 deciliter. Läs först i bilens och beredarens manualer om klor är tillåtet. Hittar du inget svar, välj medlet för dricksvattentankar.
+
+**Blanda aldrig klor med andra rengöringsmedel.** Det kan bilda [giftig klorgas](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/chlorine.html). Använd handskar och vädra.
 
 ## Steg för steg
 
-1. Töm tanken och alla ledningar helt. Öppna alla kranar och avtappningsventiler.
-2. Stäng ventilerna igen och fyll tanken med vatten och rengöringsmedel i den dos som står på förpackningen.
-3. Öppna en kran i taget, både varmt och kallt, tills det luktar av medlet. Då vet du att det nått hela systemet.
-4. Låt det verka så länge tillverkaren anger.
-5. Töm systemet helt igen.
-6. Skölj genom att fylla tanken med rent vatten och spola igenom alla kranar. Gör det två eller tre gånger tills ingen lukt finns kvar.
-7. Byt filterpatronen om du har en.
+1. Stäng av varmvattenberedaren och låt vattnet svalna. Töm sedan tank, beredare och ledningar.
+2. Ta bort filterpatronen om det finns en.
+3. Stäng ventilerna och fyll tanken med vatten och medel i rätt dos.
+4. Öppna en kran i taget, både kallt och varmt, tills det luktar av medlet. Glöm inte duschen, även den utvändiga.
+5. Låt medlet verka så länge som anges.
+6. Töm allt på en plats för gråvatten, aldrig på marken.
+7. Fyll med rent vatten och spola igenom alla kranar. Upprepa två eller tre gånger, tills lukten är borta.
+8. Sätt i en ny filterpatron.
 
-## Varmvattenberedaren
+## Glöm inte duschen
 
-Glöm inte varmvattenberedaren, som rymmer en egen mängd vatten. Den rengörs samtidigt om du öppnar varmvattenkranarna, men kontrollera i bilens manual hur den töms helt. Följ tillverkarens anvisningar för just din beredare.
+Legionella är bakterien att ha respekt för. Den sprids med fina vattendroppar i luften, till exempel när du duschar. Folkhälsomyndigheten skriver att risken för tillväxt ökar när [kallvattnet blir varmare än 20 till 25 grader](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/smittskydd-och-sjukdomar/smittsamma-sjukdomar-a-o/legionellainfektion/tillsynsvagledning-om-legionella/fragor-och-svar-om-legionella/). Myndighetens råd gäller byggnader, och husbilar nämns inte, men vattnet i en solvarm bil kan bli minst lika varmt. Byt därför vattnet, även i beredaren, innan du duschar i en bil som har stått.
 
-## Så håller du vattnet fräscht
+## Så håller det sig friskt
 
-- Fyll bara på vatten från kranar avsedda för dricksvatten.
-- Låt inte vatten stå i tanken i flera veckor. Töm hellre och fyll nytt.
-- Kör systemet tomt och torrt när bilen ställs undan för vintern.
-- Är du osäker på vattnet, drick flaskvatten och använd tankvattnet till disk och dusch.
+- Fyll bara från kranar för dricksvatten, med en egen slang som är godkänd för det.
+- Byt vattnet ofta. Hobby skriver i sin [instruktionsbok](https://data.hobby-caravan.de/fileadmin/user_upload/Downloads/Bedienungsanleitungen/sv/2024-WM-sv.pdf) att stillastående vatten blir odrickbart redan efter en kort tid.
+- Töm hela systemet inför vintern och låt kranarna stå öppna.
+- Är du osäker, drick flaskvatten och spara tankvattnet till disken.
