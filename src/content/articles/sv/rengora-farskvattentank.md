@@ -1,14 +1,13 @@
 ---
 title: "Unket vatten i tanken? – så blir det friskt"
 lead: "Smakar kaffet konstigt i husbilen är det sällan bönornas fel. Så rengör du hela vattensystemet, från tanken till duschslangen."
-date: "2026-12-21T15:00:00+01:00"
+date: "2026-12-31T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Vatten och avlopp"
 translationKey: "rengora-farskvattentank"
 image: "/bilder/rengora-farskvattentank.jpg"
 imageAlt: "Kran och diskho vid fönstret i en campingbil"
 imageCredit: "Lucian / Unsplash"
-draft: true
 ---
 
 Vatten som blir stående i tank och slangar börjar förr eller senare lukta. På insidan bildas biofilm, en hinna där bakterier trivs. Att bara tömma och fylla på nytt räcker då inte, för hinnan sitter kvar.

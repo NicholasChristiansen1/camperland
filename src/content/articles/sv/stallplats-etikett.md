@@ -1,14 +1,13 @@
 ---
 title: "Första natten på ställplats – 9 oskrivna regler"
 lead: "Bordet ute, grannen tätt inpå och motorn på tomgång klockan sex. Så blir du inte den som alla på ställplatsen pratar om."
-date: "2026-12-21T11:00:00+01:00"
+date: "2026-12-30T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Ställplats"
 translationKey: "stallplats-etikett"
 image: "/bilder/stallplats-etikett.jpg"
 imageAlt: "Husbil parkerad vid ett trästaket"
 imageCredit: "Miraxh Tereziu / Unsplash"
-draft: true
 ---
 
 På en ställplats bor du nära folk du aldrig har träffat, ofta med bara några meter emellan. Det fungerar förvånansvärt bra, så länge alla kan de regler som sällan står på skylten.

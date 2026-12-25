@@ -1,14 +1,13 @@
 ---
 title: "Står husbilen snett? – så nivellerar du rätt"
 lead: "Lutar bilen märks det i sängen, i duschen och i värsta fall i kylen. Med två kilar och ett vattenpass löser du det på några minuter."
-date: "2026-12-21T09:00:00+01:00"
+date: "2026-12-29T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Ställplats"
 translationKey: "nivellera-husbilen"
 image: "/bilder/nivellera-husbilen.jpg"
 imageAlt: "Husbilens bakhjul uppkört på en nivåkloss"
 imageCredit: "Erik Fabian / Unsplash"
-draft: true
 ---
 
 Du har hittat platsen, stängt av motorn och ställt en kopp på bordet. Den glider. Långt ifrån alla uppställningsplatser är plana, och därför hör ett par nivåkilar till det första en ny husbilsägare bör skaffa.
