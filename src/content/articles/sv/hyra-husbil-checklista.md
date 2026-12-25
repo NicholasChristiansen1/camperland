@@ -1,6 +1,6 @@
 ---
 title: "Hyra husbil – kolla det här innan du betalar"
-lead: "Att hyra är ett bra sätt att prova husbilslivet. Men villkoren varierar mycket. Här är frågorna du bör ställa."
+lead: "Otömd toalett: en tusenlapp eller mer. Skada på taket: över 50 000 kronor i värsta fall. Det är de små raderna i avtalet som avgör vad semestern kostar."
 date: "2026-12-19T11:05:00+01:00"
 section: "kopguider"
 sub: "Hyra"
@@ -10,27 +10,47 @@ imageAlt: "Husbil vid en fjällsjö i höstskog"
 imageCredit: "Rafael Peier / Unsplash"
 ---
 
-Att hyra husbil några dagar är det bästa sättet att ta reda på om husbilslivet passar dig. Men priset på första sidan säger inte allt.
+Veckopriset är lätt att jämföra. Det som svider kommer efteråt, och det står i villkoren. Vi har läst två svenska uthyrares avtal för att visa vad du ska leta efter. Belopp ändras, så läs alltid det avtal du själv får.
 
-## Vad ingår i priset?
+## Självrisken, särskilt på höjden
 
-- **Körsträcka:** Är det fri körsträcka, eller ett tak per dag med en avgift per mil därutöver?
-- **Slutstädning:** Ingår den, eller betalar du om husbilen inte lämnas i ett visst skick?
-- **Utrustning:** Ingår sängkläder, köksutrustning, campingmöbler och gasol?
-- **Tömning:** Ska toalettkassetten och gråvattentanken vara tömda vid återlämning?
+I det ena avtalet är självrisken en bit över 10 000 kronor per skada. Men kör du in i något på höjden kan du få betala över 50 000 kronor.
 
-## Försäkring och självrisk
+Skriv därför upp bilens höjd på en lapp vid ratten. En husbil är ofta runt tre meter hög, och parkeringshus och låga grenar syns dåligt när du är van vid personbil.
 
-Kolla hur hög självrisken är, och om det går att sänka den mot en extra avgift. Fråga vad som gäller vid skador på boddelen, som ofta är dyra att laga. Läs också vad som gäller om du kör utomlands.
+Fråga vad det kostar att sänka självrisken. Kontrollera först om du redan har ett skydd genom ditt betalkort eller kreditkort, så att du inte betalar dubbelt.
 
-## Körkort och vikt
+## Åldern
 
-Kontrollera husbilens totalvikt i förväg. Med B-körkort får du köra fordon med totalvikt upp till 3 500 kilo. Vissa uthyrningsföretag har också krav på ålder och hur länge du haft körkort.
+Det är vanligt att få hyra från 18 år, men ofta med en extra avgift om du är under 25. Vissa firmor hyr inte ut till den som är över 70, enligt [Konsumentverkets råd om hyrbil](https://www.konsumentverket.se/varor-och-tjanster/hyra-bil-tips/). Fråga innan du bokar.
 
-## Hämtning och genomgång
+## Milen
 
-Boka tid för en ordentlig genomgång vid hämtningen. Fråga hur värmen, gasolen, vattensystemet och toaletten fungerar. Fotografera husbilen runt om innan du kör, så att du kan visa i vilket skick den var.
+Hos [en annan uthyrare](https://hyrhusbil.se/hyresvillkor/) ingår 30 mil per dag eller 200 mil per vecka. Sedan kostar varje mil 15 kronor.
 
-## Avbokning
+Hyr du tre dagar ingår alltså 90 mil. Kör du 130 blir det 600 kronor extra. Räkna på din rutt innan du väljer det billigaste paketet.
 
-Kolla avbokningsvillkoren. Sommarveckorna bokas ofta tidigt, och det kan vara dyrt att ändra sig.
+## Städning och tömning
+
+- Otömd toalett: från 1 000 kronor i de två avtalen
+- Ostädad husbil: från 1 500 kronor, och klart mer om bilen är riktigt smutsig
+
+Fråga var närmaste tömningsställe ligger och planera in det sista dagen.
+
+## Utomlands och husdjur
+
+Du får inte ta för givet att bilen får lämna Sverige. I det ena avtalet krävs särskilt tillstånd, och den som struntar i det får betala en hög avgift. Ska hunden med? Fråga det också.
+
+## Det går inte att ångra sig gratis
+
+Det finns [ingen lagstadgad ångerrätt](https://www.konsumentverket.se/varor-och-tjanster/hyra-bil-tips/) när du hyr bil, enligt Konsumentverket. Du får avboka, men avtalet bestämmer vad det kostar. Läs den delen innan du betalar anmälningsavgiften.
+
+## På plats
+
+1. Filma husbilen runt om, även taket om du kommer åt, och alla ytor inne.
+2. Se till att varje skada antecknas i ett protokoll som du får en kopia av.
+3. Be att få se hur värme, gasol, vatten och toalett fungerar. Prova själv.
+4. Kontrollera totalvikten. Med vanligt B-körkort är gränsen 3 500 kilo.
+5. Fråga vem du ringer om något går sönder en söndag.
+
+Gör samma filmning när du lämnar tillbaka bilen.

@@ -1,6 +1,6 @@
 ---
 title: "Allemansrätten gäller inte – här får husbilen stå"
-lead: "Många tror att allemansrätten ger rätt att ställa husbilen i naturen. Den gör det inte. Så här ser reglerna ut."
+lead: "Tältet får stå i skogen över natten, men inte husbilen. Så hittar du en laglig plats utan att gissa."
 date: "2026-12-21T11:40:00+01:00"
 section: "lagar"
 sub: "Fricamping"
@@ -13,26 +13,36 @@ imageAlt: "Två husbilar parkerade på en asfalterad parkering"
 imageCredit: "Andreas Jørnvil / Unsplash"
 ---
 
-Att kunna stanna där det är vackert är en stor del av charmen med husbil. Men den svenska allemansrätten fungerar inte som många tror när det gäller motorfordon.
+Solen går ner, sjön ligger blank och en liten skogsväg leder ända fram. Där tar allemansrätten slut för den som kör husbil.
 
-## Motorfordon ingår inte
+## Skogen är till för tält
 
-Naturvårdsverket är tydligt: att köra motorfordon i naturen ingår inte i allemansrätten. Du får alltså inte köra ut i terrängen för att ställa husbilen, inte ens för en natt. Du får inte heller ställa husbilen i skog, på stränder, i hagar, parker eller på gräsmattor.
+Att köra motorfordon i naturen [ingår inte i allemansrätten](https://www.naturvardsverket.se/amnesomraden/allemansratten/sa-gor-vi-allemansratt/husvagn-husbil-och-taktalt-i-naturen/), skriver Naturvårdsverket. Nästan all naturmark räknas som terräng, och där får du varken köra eller parkera. Det gäller även en enda natt.
 
-Terrängkörningslagen gäller alla, även markägaren, och en markägare kan inte ge dig lov att köra eller parkera i terrängen.
+## Här kan du stå
 
-## Var får man stå då?
+- **Intill en väg.** Du får ställa dig precis bredvid vägen om marken inte skadas och bilen inte är en trafikfara, enligt [länsstyrelsen i Jämtland](https://catalog.lansstyrelsen.se/store/35/resource/29). Stanna inte länge. Länsstyrelsen på Gotland anger ett dygn som gräns utan markägarens lov. Skyltar kan säga något annat.
+- **På en rastplats eller skyltad P-plats.** Grundregeln är högst 24 timmar. På en rastplats får du på helger och helgdagar i regel stanna till nästa vardag.
+- **På en ställplats eller camping.** Det enklaste valet, särskilt sent på kvällen.
+- **Hos en markägare som sagt ja.** Stå på gårdsplanen eller en annan plats som inte är terräng.
 
-Där det är tillåtet att parkera. Det kan vara en parkering eller en plats vid en väg, så länge du står på fast underlag och inte hindrar andra trafikanter eller markägarens verksamhet. Nära ett bostadshus behöver du alltid markägarens lov, även för en natt.
+Vill du stå nära ett bostadshus ska du alltid fråga först. På en enskild väg bestämmer ägaren om du får köra där.
 
-## Rastplatser
+## Rastplatsen är ingen camping
 
-Enligt Naturvårdsverket är det i regel tillåtet att övernatta på rastplatser i högst 24 timmar på vardagar. På helger och helgdagar får du stanna till nästa vardag, om inte en skylt säger något annat.
+[Trafikverket](https://www.trafikverket.se/resa-och-trafik/vag/rastplatser/) påpekar att rastplatserna främst är till för kortare vila. Vill du ta fram bord, stolar och markis passar en camping bättre.
 
-## Kolla lokala regler
+Du kan inte heller tömma gråvatten där. Lösa toalettkassetter får du tömma på de rastplatser som har latrintömning. Trafikverkets karta visar vilka det är.
 
-Kommuner kan ha egna regler för övernattning och uppställning, och enskilda vägar kan ha förbud mot motortrafik eller parkering. Kolla skyltningen och fråga kommunen om du är osäker.
+## Kommunen kan säga nej
 
-## Lämna inga spår
+Reglerna skiljer sig mer än många tror. I Östersund, Åre, Krokom, Strömsund och Ragunda är det förbjudet att campa med husbil på offentlig plats. I grannkommunerna Berg, Bräcke och Härjedalen finns inget sådant förbud, enligt länsstyrelsen.
 
-Töm aldrig toalett eller gråvatten i naturen. Använd tömningsstationer på ställplatser, campingar och vissa bensinstationer.
+Naturreservat har också egna regler. På [Gotland](https://lansstyrelsen.se/download/18.1b1d393819324610c374c2dc/1732523217088/Husvagnar%20och%20husbilar%20p%C3%A5%20Gotland%20%E2%80%93%20Vad%20g%C3%A4ller%20egentligen?.pdf=) förbjuder en del reservat camping även på parkeringen.
+
+## Gör så här före kvällen
+
+1. Sök på kommunens namn och ”lokala ordningsföreskrifter”. Hittar du inget, ring kommunens växel.
+2. Läs skyltarna vid infarten, även de små tilläggstavlorna.
+3. Ha en ställplats i närheten som reserv.
+4. Ta med allt skräp och töm bara på platser som är avsedda för det.

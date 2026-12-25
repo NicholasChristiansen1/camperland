@@ -1,6 +1,6 @@
 ---
 title: "Plåtis eller husbil – så väljer du rätt storlek"
-lead: "Campervanen är smidig och lätt att parkera. Husbilen har mer plats och bekvämlighet. Här är skillnaderna som spelar roll."
+lead: "Nästan en och en halv meter skiljer dem åt på vägen. Men det är inte alltid den stora som får lasta mest."
 date: "2026-12-19T09:45:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -10,32 +10,54 @@ imageAlt: "Campingbilar på en parkering med snöklädda alptoppar bakom"
 imageCredit: "Paolo Bici / Unsplash"
 ---
 
-Campervans, även kallade plåtisar, är ombyggda skåpbilar. De har blivit väldigt populära. Men passar de dig, eller ska du välja en traditionell husbil?
+En plåtis är en ombyggd skåpbil. En traditionell husbil har ett eget karosseri bakom hytten. Skillnaden märks när du parkerar, duschar och packar.
 
-## Campervanens fördelar
+## Två bilar från samma märke
 
-- **Smidig att köra:** Den är ungefär lika lätt att köra som en stor personbil.
-- **Lätt att parkera:** Den får plats på många vanliga parkeringsplatser och i stadskärnor.
-- **Fungerar som vardagsbil:** Många använder campervanen även hemma.
-- **Ofta lägre bränsleförbrukning** än en större husbil.
+Vi har jämfört två modeller från tyska Carado, båda med totalvikten 3 500 kilo.
 
-## Husbilens fördelar
+**[Plåtisen CV600](https://carado.com/de/en/motorhomes/camper-van/cv600)**
 
-- **Mer plats:** Fasta sängar, större sittgrupp och mer förvaring.
-- **Badrum:** Oftast en riktig dusch och toalett.
-- **Bättre för familjer:** Fler sovplatser och mer utrymme när det regnar.
-- **Större tankar:** Längre tid utan att fylla vatten och tömma.
+- Längd: 5,99 meter
+- Bredd: 2,05 meter
+- Höjd: 2,58 meter
+- Sovplatser: 2 till 3
+- Färskvatten: 100 liter
+- Tjänstevikt: 2 756 kilo
 
-## Fråga dig själv
+**[Husbilen T447](https://carado.com/se/sv/husbilar/halvintegrerade/t447)**
 
-**Hur många är ni?** För två personer fungerar en campervan bra. Med barn blir det trångt.
+- Längd: 7,41 meter
+- Bredd: 2,32 meter
+- Höjd: 2,90 meter
+- Sovplatser: 2 till 5
+- Färskvatten: 122 liter
+- Tjänstevikt: 2 911 kilo
 
-**Hur länge reser ni?** På en helgresa är storleken mindre viktig. Under en månad kan en riktig dusch och fast säng göra stor skillnad.
+## Det som förvånar
 
-**Var ska ni resa?** Smala vägar i Europas bergsbyar och gamla stadskärnor gynnar campervanen.
+Plåtisen har 744 kilo kvar att lasta, och husbilen 589. Den som är liten utanpå får alltså ta med mer i vikt. Problemet är platsen: i en plåtis tar det slut på skåp innan det tar slut på kilon. I en större husbil är det ofta tvärtom.
 
-**Var står den hemma?** En husbil kan vara för hög för garaget och för lång för uppfarten.
+T447 är en stor husbil, och det finns kortare. Skillnaden blir då mindre på längden, men räkna på samma sätt. Siffrorna gäller utan tillval. Tjänstevikten kan också skilja mellan två likadana bilar, så fråga alltid om den bil du tittar på.
 
-## Testa båda
+## Välj plåtis om
 
-Hyr en campervan en helg och en husbil en annan. Det är det snabbaste sättet att ta reda på vad som passar er.
+- ni oftast är två
+- ni vill in i städer och på smala vägar
+- bilen även ska användas i vardagen
+- ni flyttar er nästan varje dag
+
+## Välj husbil om
+
+- ni är fler än två, eller har barnbarn på besök
+- ni gärna står flera nätter på samma plats
+- ni vill ha sängen bäddad och en rymligare dusch
+- ni reser även när det regnar och är kallt
+
+## Mät hemma före provkörningen
+
+Mät uppfarten, carporten och kurvan in till huset. Räkna med att dörrar, markis och cykelställ behöver plats. Kontrollera också om parkeringen där du bor har en gräns för längd eller vikt.
+
+## Det bästa testet
+
+Hyr en av varje, en helg i taget, och gör samma resa. Laga mat, duscha och bädda i båda. Fråga sedan vem som längtade hem först, och varför.
