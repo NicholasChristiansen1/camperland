@@ -12,7 +12,10 @@ export const SCOPES = ['pages_show_list', 'pages_read_engagement', 'pages_manage
 export const REDIRECT = `${SITE}/api/facebook`;
 const MAX_PER_RUN = Number(process.env.FB_MAX_PER_KORNING ?? 2);
 // Artiklar som ägaren redan delat för hand. Den automatiska delningen hoppar över dem.
-const MANUELLT_DELADE = ['https://camperland.se/nyheter/valkommen-till-camperland'];
+const MANUELLT_DELADE = [
+  'https://camperland.se/nyheter/valkommen-till-camperland',
+  'https://camperland.se/nyborjarskolan/nivellera-husbilen', // Nicho delar själv (2026-12-25)
+];
 const MAX_AGE_H = 48; // äldre artiklar delas inte (t.ex. hela arkivet första gången)
 
 const opts = { access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true };
