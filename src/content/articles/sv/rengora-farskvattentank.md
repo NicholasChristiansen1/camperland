@@ -35,7 +35,7 @@ Det billiga alternativet är vanlig Klorin. Caravan Clubs tidning anger [0,25 de
 
 ## Glöm inte duschen
 
-Legionella är bakterien att ha respekt för. Den sprids med fina vattendroppar i luften, till exempel när du duschar. Folkhälsomyndigheten skriver att risken för tillväxt ökar när [kallvattnet blir varmare än 20 till 25 grader](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/smittskydd-och-sjukdomar/smittsamma-sjukdomar-a-o/legionellainfektion/tillsynsvagledning-om-legionella/fragor-och-svar-om-legionella/). Myndighetens råd gäller byggnader, och husbilar nämns inte, men vattnet i en solvarm bil kan bli minst lika varmt. Byt därför vattnet, även i beredaren, innan du duschar i en bil som har stått.
+Legionella är bakterien att ha respekt för. Den sprids med fina vattendroppar i luften, till exempel när du duschar. Folkhälsomyndigheten skriver att risken för tillväxt ökar när [kallvattnet blir varmare än 20 till 25 grader](https://www.folkhalsomyndigheten.se/regler-och-tillsyn/tillsynsvagledning-och-stod/halsoskydd-vagledning-och-tillsyn/vagledning-om-smitta-fran-objekt-och-djur/tillsynsvagledning-om-legionella/fragor-och-svar-om-legionella/). Myndighetens råd gäller byggnader, och husbilar nämns inte, men vattnet i en solvarm bil kan bli minst lika varmt. Byt därför vattnet, även i beredaren, innan du duschar i en bil som har stått.
 
 ## Så håller det sig friskt
 
