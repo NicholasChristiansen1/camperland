@@ -1,6 +1,6 @@
 ---
 title: "Solceller på taket – så mycket ström ger de"
-lead: "Solpaneler gör husbilen friare från campingens el. Men hur mycket ger de egentligen, och hur stort ska systemet vara? Här är grunderna."
+lead: "I juni kan en enda panel nästan driva kylen. I december räcker den knappt till mobilen. Så räknar du ut vad solen ger på just ditt tak."
 date: "2026-12-25T09:00:00+01:00"
 section: "teknik"
 sub: "El"
@@ -10,34 +10,41 @@ imageAlt: "Solpanel monterad på taket av ett fordon"
 imageCredit: "Caspar Rae / Unsplash"
 ---
 
-Solceller på taket laddar boddelens batteri när solen skiner. Med ett väl dimensionerat system kan du stå flera dagar utan landström på sommaren. På vintern i Sverige ger de däremot väldigt lite.
+Säljaren pratar om watt. Men siffran på panelen är vad den ger i ett labb, inte på ett dammigt husbilstak i Dalarna. Det som avgör är när på året du reser och vad du gör av med.
 
-## Watt är inte det du får
+## Sommaren är 25 gånger bättre
 
-Panelens effekt anges i watt peak (Wp). Det är vad den ger under perfekta förhållanden i labbet. I verkligheten påverkas utbytet av:
+SMHI:s [normalvärden](https://www.smhi.se/download/18.6ae791dc18fc9e7539e1c7c4/1717698802504/Meteorologi_84%20Normalv%C3%A4rden%20f%C3%B6r%20perioden%201961-90%20av%20globalstr%C3%A5lning%20och%20solskenstid%20i%20Sverige..pdf) visar hur mycket sol som når en plan yta i Stockholm. I juni är det drygt 176 kilowattimmar per kvadratmeter. I december är det 7. Siffrorna gäller åren 1961 till 1990, men solen står lika lågt i december nu som då.
 
-- **Solens höjd:** mitt på sommaren ger panelen mycket mer än vår och höst.
-- **Moln:** ett tunt molntäcke kan halvera utbytet eller mer.
-- **Skugga:** även en liten skugga från en takbox eller ett träd kan sänka effekten kraftigt.
-- **Värme:** solpaneler blir mindre effektiva när de blir varma.
-- **Vinkel:** platta paneler på taket får inte solen rakt på sig.
+För en panel på 100 watt som ligger platt på taket betyder det i teorin:
 
-## Räkna på förbrukningen först
+- **Juni:** knappt 600 wattimmar per dygn.
+- **December:** drygt 20 wattimmar per dygn.
 
-Börja med att räkna vad du gör av med per dygn. Kyl, vattenpump, belysning, laddning av mobiler och dator och kanske en router. Förbrukningen anges ofta i ampere vid 12 volt eller i wattimmar. Jämför sedan med vad panelerna rimligen ger på de platser och årstider där du reser.
+I verkligheten blir det mindre. Moln, smuts, värme och förluster i kablar och regulator tar sin del. I Luleå är december ännu mörkare, bara runt en kilowattimme per kvadratmeter på hela månaden.
 
-## Regulatorn
+## Räkna på vad du gör av med
 
-Mellan panel och batteri sitter en laddregulator. En MPPT-regulator utnyttjar panelens effekt bättre än en enklare PWM-regulator, särskilt när det är kallt eller molnigt. Regulatorn ska också vara inställd för rätt batterityp.
+Multiplicera effekten med antalet timmar. Några exempel per dygn:
 
-## Batteriet avgör
+- Kompressorkyl: ungefär [470 wattimmar](https://www.thetford.com/en/inspiration/compressor-absorption/) vid 25 grader, enligt Thetfords mätning av en egen modell.
+- Dator, 60 watt i tre timmar: 180 wattimmar.
+- Belysning, 10 watt i fyra timmar: 40 wattimmar.
 
-Solcellerna fyller på, men det är batteriet som lagrar. Litiumbatterier tar emot laddning snabbare och kan användas djupare än blybatterier. Har du små batterier hjälper det inte med stora paneler.
+Summan blir nästan 700 wattimmar. Då räcker inte en panel på 100 watt ens i juni. Två är en rimligare start för sommaren, och en tredje ger marginal för gråväder. På våren och hösten behövs mer. Har du [absorptionskyl på gasol](/kopguider/kompressorkyl-eller-absorptionskyl) klarar du dig med betydligt mindre.
 
-## Montering
+## Se upp med skuggan
 
-Panelerna limmas eller skruvas på taket, och kablarna dras ner genom en genomföring. Den måste tätas noga för att inte orsaka fuktskador. Kontrollera också att takets lastkapacitet räcker och att bilens totalvikt fortfarande håller.
+En takbox, en antenn eller ett träd kan sänka effekten kraftigt, även om bara en liten del av panelen hamnar i skugga. Planera placeringen innan någon borrar. Parkera också med eftertanke: skön skugga för dig betyder mindre ström till batteriet.
 
-## Vintern
+## Regulator och batteri
 
-Under de mörkaste månaderna ger solceller i Sverige bara en bråkdel av sommarens utbyte, och snö på panelerna stoppar dem helt. Den som vintercampar behöver räkna med landström eller annan laddning.
+Mellan panel och batteri sitter en regulator. En MPPT-regulator får ut mer av panelen än den enklare PWM-typen. Den ska vara inställd för rätt sorts batteri.
+
+Batteriet måste också kunna ta emot det solen ger. Stora paneler hjälper inte om batteriet är fullt klockan elva.
+
+## Taket är den känsliga delen
+
+Genomföringen för kablarna måste tätas noga, annars byter du strömproblem mot fuktskada. Kontrollera även taklasten och att bilens totalvikt håller. Är du osäker på el eller tätning, låt en verkstad göra jobbet.
+
+På vintern behöver du ett annat sätt att ladda. Räkna med landström.

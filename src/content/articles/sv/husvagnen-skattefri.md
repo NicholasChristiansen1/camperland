@@ -1,6 +1,6 @@
 ---
 title: "Glöm skatten – husvagnen skattefri sedan februari"
-lead: "Sedan den 1 februari 2026 betalar du ingen fordonsskatt för husvagnar upp till 3 000 kg. Har du betalat för mycket får du pengarna tillbaka."
+lead: "En vanlig husvagn kostar inte längre en krona i fordonsskatt. Men står det mer än 3 000 kilo i registreringsbeviset får du fortsätta betala."
 date: "2026-12-28T09:00:00+01:00"
 section: "lagar"
 sub: "Skatt"
@@ -12,20 +12,24 @@ imageAlt: "Husvagn parkerad vid en väg med träd bakom"
 imageCredit: "Joseph Prospere / Unsplash"
 ---
 
-Har du missat det? Sedan den 1 februari 2026 är husvagnen och många andra släp befriade från fordonsskatt.
+Kommer det ingen skatteavi för husvagnen är det inget fel. Den 1 februari 2026 slopades fordonsskatten för de flesta släp, och husvagnen är ett av dem.
 
-## Vilka släp gäller det?
+## Det är totalvikten som avgör
 
-Skatten slopades för släp med en totalvikt mellan 751 och 3 000 kilo. Det gäller alla typer: husvagnar, hästsläp, båttrailers och vanliga släpkärror. Enligt Transportstyrelsen berörs ungefär 850 000 släp.
+Skatten är borta för släp med en [totalvikt mellan 751 och 3 000 kilo](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/slopad-fordonsskatt-for-husvagnar-och-andra-slap/). Det gäller också hästsläp och båttrailers. Lättare släp var skattefria redan tidigare. Ungefär 850 000 släp berörs, enligt Transportstyrelsen.
 
-Släp som väger mer än 3 000 kilo är fortfarande skattepliktiga.
+Väger ditt släp mer än 3 000 kilo i totalvikt gäller skatten fortfarande. Det är alltså inte vad vagnen väger på vågen som räknas, utan totalvikten i registreringsbeviset.
 
 ## Så mycket sparar du
 
-Skatten för ett släp har legat på ungefär 350–500 kronor om året. Hade du redan betalat skatt för perioden efter 1 februari betalas överskjutande belopp tillbaka, om det är mer än 100 kronor.
+Det handlar om ungefär 350 till 500 kronor om året. Hade du redan betalat för tiden efter den 1 februari skulle överskottet betalas tillbaka, om det var mer än 100 kronor. Saknar du pengar som du tror att du borde ha fått, fråga Transportstyrelsen.
 
-## Husbilen påverkas inte
+Besiktning, försäkring och bromsar påverkas inte. En skattefri vagn måste fortfarande vara i skick.
 
-Ändringen gäller släp. För husbilar betalar du fordonsskatt som tidigare.
+## Och husbilen?
+
+Den är inte skattefri. Men för nyare husbilar blev det billigare redan ett år tidigare. Sedan den 1 februari 2025 slipper husbilar den [förhöjda malusskatten](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2025/nyare-husbilar-far-sankt-fordonsskatt/) under de tre första åren.
+
+Samtidigt blev det svårare att spara skatt på korta stopp. En husbil måste nu vara avställd i minst 15 dygn för att du ska slippa skatten för den tiden. Tidigare var gränsen fyra dagar.
 
 *Källa: Transportstyrelsen.*
