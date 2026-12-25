@@ -1,7 +1,7 @@
 ---
 title: "Slingrar husvagnen? – kolla kultrycket först"
 lead: "Några tunga saker på fel ställe kan räcka för att husvagnen ska börja vandra på vägen. Så mäter du kultrycket, lastar rätt och tar dig ur en slingring."
-date: "2027-01-01T09:00:00+01:00"
+date: "2026-12-28T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"
 translationKey: "kultryck-husvagn"

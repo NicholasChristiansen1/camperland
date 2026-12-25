@@ -1,7 +1,7 @@
 ---
 title: "Första natten på ställplats – 9 oskrivna regler"
 lead: "Bordet ute, grannen tätt inpå och motorn på tomgång klockan sex. Så blir du inte den som alla på ställplatsen pratar om."
-date: "2026-12-30T09:00:00+01:00"
+date: "2026-12-26T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Ställplats"
 translationKey: "stallplats-etikett"

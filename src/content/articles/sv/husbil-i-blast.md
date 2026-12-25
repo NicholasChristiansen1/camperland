@@ -1,7 +1,7 @@
 ---
 title: "Hård vind på vägen – 7 råd för husbilen"
 lead: "En husbil är en vägg på hjul, och vissa broar stoppar lätta husvagnar redan vid 15 meter per sekund. Så vet du när du ska sakta ner, och när du ska stå kvar."
-date: "2027-01-02T09:00:00+01:00"
+date: "2026-12-29T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Körning"
 translationKey: "husbil-i-blast"
