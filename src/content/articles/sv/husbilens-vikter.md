@@ -1,45 +1,59 @@
 ---
 title: "Tjänstevikt, totalvikt, lastvikt – så räknar du"
-lead: "Husbilens vikter är bland det mest missförstådda i hela hobbyn. Här är begreppen förklarade och hur du tar reda på om du kör överlastat."
-date: "2026-12-25T09:00:00+01:00"
+lead: "500 kilo låter som gott om plats. Räkna in familjen, cyklarna och vattnet, så är det nästan borta. Så här gör du sista räkningen på en våg."
+date: "2027-01-02T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vikter"
 translationKey: "husbilens-vikter"
 image: "/bilder/husbilens-vikter.jpg"
 imageAlt: "Husbil uppställd på ett bildäck på en färja"
 imageCredit: "Julia Taubitz / Unsplash"
-draft: true
+draft: false
 ---
 
-Många husbilar körs tyngre än de får. Det beror sällan på slarv, utan på att vikterna i papperen är svåra att förstå. Så här hänger de ihop.
+Den viktigaste siffran om din husbil är inte vad den väger. Det är vad du har kvar att lasta.
 
-## Begreppen
+## Fyra ord att kunna
 
-- **Tjänstevikt:** bilens vikt med förare, fulla tankar och viss utrustning enligt en standardberäkning. Exakt vad som ingår kan skilja sig, så läs registreringsbeviset och tillverkarens uppgifter.
-- **Totalvikt:** den högsta vikt bilen får väga när den rullar, med allt och alla ombord.
-- **Lastvikt:** skillnaden mellan totalvikt och tjänstevikt. Det är vad du har kvar till passagerare, packning, vatten, cyklar och tillbehör.
-- **Axeltryck:** varje axel har ett eget högsta tillåtna tryck. Även om totalvikten håller kan en axel vara överlastad.
+Så här förklarar [Transportstyrelsen](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/vikter/) begreppen:
 
-## Lastvikten är ofta mindre än du tror
+- **Tjänstevikt:** bilen i körklart skick, med bränsle, olja, vatten, verktyg, eventuellt reservhjul och förare.
+- **Totalvikt:** tjänstevikten plus alla passagerare och allt gods som bilen är byggd för. Det är bilens övre gräns.
+- **Maximilast:** totalvikt minus tjänstevikt. Det är det som många kallar lastvikt.
+- **Bruttovikt:** det bilen faktiskt väger just nu, med allt ombord. Det är den vågen visar.
 
-Extrautrustning som markis, cykelställ, solceller, extra batterier och dragkrok väger. Lägg till passagerare, mat, kläder, gasol och vatten och lastvikten kan vara uppäten fortare än man tror.
+Varje axel har också en egen gräns. Bilen kan alltså klara totalvikten men ändå ha för mycket last bak.
 
-## Väg bilen
+## Ett räkneexempel
 
-Det säkraste sättet är att väga bilen fullpackad, inför en riktig resa:
+Vi hittar på en husbil med totalvikten 3 500 kilo och tjänstevikten 3 000 kilo. Den får lasta 500 kilo:
 
-1. Kör till en fordonsvåg. Det finns hos vissa återvinningscentraler, åkerier och grustag.
-2. Väg hela bilen med alla som ska åka med.
-3. Väg gärna varje axel för sig, om vågen tillåter det.
-4. Jämför med totalvikten och axeltrycken i registreringsbeviset.
+- En vuxen och två barn: 140 kilo
+- Två elcyklar och cykelställ: 65 kilo
+- Markis och extra batteri som monterats i efterhand: 55 kilo
+- Kläder, mat och husgeråd: 100 kilo
+- Bord, stolar, verktyg och leksaker: 60 kilo
 
-## Om du ligger över
+Summan blir 420 kilo. Då återstår 80 kilo, och ingen har handlat till grillen än.
 
-- Ta bort det som inte behövs.
-- Res med mindre vatten i tanken och fyll på närmare målet.
-- Flytta tunga saker så att axlarna belastas jämnare.
-- Undersök om bilen kan få en högre totalvikt. Det kräver ofta ändring och ny registrering, och det kan påverka vilket körkort som krävs.
+Kontrollera hur din tillverkare har räknat vattnet. Ingår bara en liten mängd i tjänstevikten måste du lägga till resten. En liter vatten väger ett kilo.
 
-## Körkortet
+## Väg bilen på riktigt
 
-Med B-körkort får du normalt köra fordon med en totalvikt på högst 3 500 kilo. Det finns undantag och nya regler som kan påverka vad som gäller. Kontrollera alltid aktuella regler hos Transportstyrelsen.
+1. Packa som inför semestern och ta med alla som ska åka.
+2. Ring och fråga efter en fordonsvåg. Återvinningscentraler, åkerier och grustag kan ha en.
+3. Väg hela bilen och sedan varje axel för sig, om vågen klarar det.
+4. Jämför med totalvikten och axelgränserna i registreringsbeviset.
+
+## Står det för mycket på vågen?
+
+- Lämna det du inte använde förra resan.
+- Kör med mindre vatten och fyll på nära målet.
+- Flytta tunga saker lågt och mellan axlarna.
+- Fråga tillverkaren om totalvikten går att höja. Men läs nästa stycke först.
+
+## 3 500 kilo styr körkortet
+
+Med vanligt B-körkort är gränsen [3 500 kilos totalvikt](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/regler-for-olika-fordonsslag/personbil-lastbil-och-buss/personbil/). Är husbilen tyngre krävs C1 eller C. Den som tog B-körkort före den 1 juli 1996 får köra tyngre husbil, om behörigheten inte har varit återkallad sedan dess.
+
+Det är totalvikten i registreringsbeviset som räknas, inte vad bilen väger för dagen. EU har beslutat om [nya regler för husbilar upp till 4 250 kilo](/lagar-och-regler/b-korkort-4250-kg), men de gäller inte i Sverige än.
