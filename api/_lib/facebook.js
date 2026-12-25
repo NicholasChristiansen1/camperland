@@ -14,8 +14,28 @@ const MAX_PER_RUN = Number(process.env.FB_MAX_PER_KORNING ?? 2);
 // Artiklar som ägaren redan delat för hand. Den automatiska delningen hoppar över dem.
 const MANUELLT_DELADE = [
   'https://camperland.se/nyheter/valkommen-till-camperland',
-  'https://camperland.se/nyborjarskolan/nivellera-husbilen', // Nicho delar själv (2026-12-25)
 ];
+
+// Färdiga texter som används i stället för AI-texten (godkända av ägaren).
+const FASTA_TEXTER = {
+  'https://camperland.se/nyborjarskolan/nivellera-husbilen': `Glider kaffekoppen över bordet i husbilen? ☕
+
+Då står du snett, och det kan störa mer än nattsömnen. En kyl som kan gå på gasol behöver stå någorlunda plant för att kyla.
+
+Så här löser du det på några minuter:
+
+1⃣ Lägg ett vattenpass på golvet, eller använd en app i mobilen.
+2⃣ Lägg kilar vid hjulen på den låga sidan.
+3⃣ Kör upp långsamt, med någon utanför som säger stopp.
+4⃣ Lägg i en växel (eller P) och dra åt parkeringsbromsen.
+
+Och kom ihåg: stödbenen är ingen domkraft. Kilar först, stödben sist.
+
+Hela guiden, med tips för gräs och is:
+https://camperland.se/nyborjarskolan/nivellera-husbilen
+
+Hur gör du: kilar varje gång, eller sover du hellre lite snett? 😄`,
+};
 const MAX_AGE_H = 48; // äldre artiklar delas inte (t.ex. hela arkivet första gången)
 
 const opts = { access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true };
@@ -86,6 +106,7 @@ Svara bara med själva texten.`;
 const fallback = (a) => (a.lead || a.title).trim();
 
 export async function postText(a) {
+  if (FASTA_TEXTER[a.url]) return { text: FASTA_TEXTER[a.url], ai: false };
   try {
     if ((await spentToday()) + 0.002 > DAGSBUDGET) return { text: fallback(a), ai: false };
     const meter = {};
