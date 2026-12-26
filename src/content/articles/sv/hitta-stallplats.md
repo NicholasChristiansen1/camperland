@@ -1,41 +1,60 @@
 ---
 title: "Hitta ställplats – så letar du som en van"
-lead: "Det finns tusentals ställplatser i Europa. Konsten är att hitta en bra för kvällen, utan att köra runt i timmar."
-date: "2026-12-26T15:00:00+01:00"
+lead: "Klockan är åtta, platsen är full och alla ombord är hungriga. Så slipper du den kvällen, hemma och utomlands."
+date: "2027-01-14T09:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"
 translationKey: "hitta-stallplats"
 image: "/bilder/hitta-stallplats.jpg"
 imageAlt: "Campingbil på en klippväg vid havet"
 imageCredit: "Toms / Unsplash"
-draft: true
+draft: false
 ---
 
-Ställplatser finns i allt från stadskärnor till gårdar och hamnar. I vissa länder, som Tyskland och Frankrike, är de mycket vanliga. Så här hittar du dem.
+Den vane letar inte efter den bästa platsen. Den vane har tre som duger och bestämmer sig före middagen.
 
-## Appar och webbplatser
+## Regeln om tre
 
-Det finns flera appar och sajter med användarnas egna recensioner, bilder och priser. Läs de senaste omdömena, eftersom regler och priser ändras. Ha gärna mer än en app, eftersom täckningen skiljer sig mellan länder.
+Välj tre platser längs vägen innan du startar på morgonen:
 
-## Kommuner och turistbyråer
+1. **Förstahandsvalet**, dit du helst vill.
+2. **Reserven**, högst en halvtimme bort.
+3. **Nödlösningen**, en större camping eller en plats som du vet har gott om utrymme.
 
-Många kommuner har egna ställplatser och listar dem på sina webbplatser eller hos turistbyrån. Det kan vara billigare och lugnare än de mest kända platserna.
+Bestäm också en tid, till exempel klockan 16. Är ni inte framme då ringer du och frågar om det finns plats, eller kör till reserven. Kan du inte boka gäller först till kvarn.
 
-## Gårdar och vingårdar
+## Leta på flera ställen
 
-I flera länder finns nätverk där gårdar, vingårdar och små producenter tar emot husbilar en natt, ofta mot att du handlar något. Det kräver ofta medlemskap.
+- **Appar** med omdömen från andra resenärer är snabbast. Sortera på de senaste. Ett toppbetyg från för tre år sedan säger lite om dagens pris.
+- **Kommunens webbplats** har ofta platser som inte syns så väl i apparna, med rätt pris och regler.
+- **Gästhamnar** tar ibland emot husbilar, särskilt före och efter högsäsongen.
 
-## Planera en reserv
+Spara platserna i mobilen, så hittar du dem även utan täckning.
 
-Kom fram i god tid under högsäsong och ha alltid en reserv på kartan. Populära platser blir fulla tidigt på eftermiddagen.
+## Läs omdömen som en detektiv
 
-## Vad ska du titta efter?
+Hoppa över betyget och leta efter fakta. Skriver flera om buller, lera eller en trång infart stämmer det troligen. Titta på bilderna: hur stora är bilarna som står där? Är din sju meter lång hjälper det inte att en plåtis fick plats.
 
-- **Underlaget:** plant och fast är bäst. Grus och gräs kan bli lerigt efter regn.
-- **Service:** vatten, latrintömning, el och sophantering.
-- **Läget:** nära sevärdheter eller kollektivtrafik, men inte vid en bullrig väg.
-- **Säkerheten:** belysning och andra husbilar på plats känns ofta tryggare.
+## Tyskland: 5 500 att välja på
 
-## Fricamping
+I Tyskland fanns det 2024 ungefär [5 500 ställplatser](https://www.civd.de/wp-content/uploads/2025/10/2025-CIG-Planungshilfe.pdf) med plats för 77 000 bilar, enligt branschens planeringsguide. Där går det ofta bra att åka på vinst och förlust, utom på helger i populära vinbyar.
 
-Vill du stå fritt i naturen gäller allemansrätten i Sverige, men reglerna för motorfordon är strängare än för tält. Utomlands gäller ofta helt andra regler. Läs vår guide om fricamping och allemansrätten.
+## Frankrike: sov på vingården
+
+Nätverket [France Passion](https://www.france-passion.com/images/m1_MTMxNw_26-Communique-Agriviti-France-Passion-pdf.pdf) har omkring 2 200 gårdar och hantverkare som låter medlemmar stå gratis i 24 timmar. Medlemskapet kostar, så räkna på om ni hinner använda det. Högst fem bilar tas emot per natt, och du måste ha egen toalett och eget vatten. Säg hej när du kommer. En flaska vin eller en ost är ett trevligt tack.
+
+## Rastplatsen är till för en paus
+
+I Sverige får du normalt stå högst [24 timmar](https://www.trafikverket.se/resa-och-trafik/vag/rastplatser/) på en rastplats. Den är till för vila, inte för camping. Utomlands skiljer sig reglerna. I Italien är det till exempel förbjudet att campa utanför campingar och ställplatser, enligt [ADAC](https://presse.adac.de/meldungen/adac-ev/verkehr/urlaub-mit-dem-reisemobil.html).
+
+Vad som gäller för fria nätter hemma läser du i guiden om [allemansrätten](/lagar-och-regler/fricamping-och-allemansratten).
+
+## Fem minuter innan du ställer dig
+
+- Är marken fast, även om det regnar i natt?
+- Kommer du ut om grannen ställer sig framför?
+- Vad säger skylten om tid, avgift och markis?
+- Hörs vägen när du öppnar fönstret?
+- Var finns vatten och tömning?
+
+Känns något fel, åk vidare. Det är därför du har en reserv.

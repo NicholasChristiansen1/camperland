@@ -1,42 +1,64 @@
 ---
 title: "Läcker takluckan? – så hittar och tätar du"
-lead: "Ett läckage i taket kan ge dyra fuktskador innan du ens märker det. Upptäck läckan tidigt och täta på rätt sätt."
-date: "2026-12-23T17:00:00+01:00"
+lead: "En droppe i taket kan ha kommit in en meter bort. Leta metodiskt innan du tar fram tätningsmassan."
+date: "2027-01-16T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "tata-takluckan"
 image: "/bilder/tata-takluckan.jpg"
 imageAlt: "Husbil parkerad på en grusväg vid havet"
 imageCredit: "Rodrigo Curi / Unsplash"
-draft: true
+draft: false
 ---
 
-Takluckor, solcellsgenomföringar, antenner och skarvar i taket utsätts för sol, kyla och regn hela året. Tätningsmassan torkar och spricker med tiden, och då kan vatten tränga in.
+Först en enkel fråga: är det verkligen en läcka? På vintern rinner kondens från kalla takluckor och ser likadan ut.
 
-## Tecken på läckage
+## Läcka eller kondens?
 
-- Vattendroppar eller fukt runt takluckans ram inne i bilen.
-- Missfärgningar i taket eller på väggen under luckan.
-- Mjukt tak eller vägg när du trycker försiktigt.
-- Unken lukt.
+Torka torrt och vänta.
 
-## Hitta läckan
+- **Kommer vattnet kalla nätter**, när ni har sovit eller lagat mat, är det troligen kondens. Då hjälper [bättre ventilation](/teknik/kondens-och-ventilation).
+- **Kommer det efter regn**, även när bilen har stått tom, är det en läcka.
 
-1. Klättra försiktigt upp, eller använd en stege, och inspektera taket. Kontrollera först i bilens manual hur mycket taket tål att belastas.
-2. Leta efter sprickor, luckor och ställen där tätningsmassan släppt runt luckor, genomföringar och skarvar.
-3. Be någon spola vatten med en vanlig trädgårdsslang runt ett område i taget, medan du tittar inifrån. Börja längst ner och arbeta dig uppåt.
+Bruna fläckar, mjukt tak eller unken lukt tyder på att det har pågått länge. Boka ett fukttest innan du tätar, annars stänger du in vattnet.
 
-## Täta rätt
+## Hitta stället med en trädgårdsslang
 
-- **Använd rätt massa.** Det finns tätningsmassor avsedda för husbilar och husvagnar som fäster i plåt, aluminium och plast och förblir elastiska. Vanligt silikon fäster dåligt och gör det svårt att täta om senare.
-- **Rengör noga.** Ta bort gammal, lös massa och tvätta ytan. Massan fäster inte på smuts eller gamla rester.
-- **Arbeta torrt och inte för kallt.** Läs på förpackningen vilken temperatur massan kräver.
-- **Lägg ett jämnt lager** och jämna ut det.
+1. Lägg handdukar inne och ta bort innerramen om den går att lossa.
+2. Låt en person sitta inne med ficklampa.
+3. Låt vatten rinna försiktigt på taket nedanför luckan. Vänta fem minuter.
+4. Flytta uppåt, en sida i taget, och till sist över själva luckan.
+5. När det droppar har du hittat området. Sätt en bit tejp där.
 
-## Byt tätningslisten
+Använd aldrig högtryck. Det kan trycka in vatten där det annars är tätt. Jobba från en stabil stege som någon håller i, och gå inte på taket om manualen inte tillåter det.
 
-Gummilisten i själva luckan kan också torka och spricka. Den går ofta att köpa som reservdel.
+## Tre vanliga orsaker
 
-## Fukttest
+- **Gummilisten i luckan** är torr eller platt. Rengör den och byt den om det inte hjälper.
+- **Fogen runt ramen** har spruckit eller släppt.
+- **Något annat på taket**, som en antenn, en solcellskabel eller en skarv. Vattnet kan rinna långt innan det syns.
 
-Har det läckt en längre tid, låt en verkstad göra ett fukttest. Det visar om fukten spridit sig i väggar eller tak och behöver åtgärdas mer än ytligt.
+## Välj rätt massa
+
+Det finns två huvudtyper, och de gör olika jobb:
+
+- **Plastisk massa** stelnar aldrig helt. Den passar mellan ramen och taket, eftersom luckan går att lossa igen. Butylband är ett alternativ på rulle. Ett exempel på massa är [Dekaseal 8936](https://www.abe.co.nz/wp-content/uploads/2017/11/Technical-Data-Sheet-Dekaseal-8936.pdf).
+- **Elastiskt lim** härdar och sitter hårt. Det passar till fästen och genomföringar som ska sitta kvar.
+
+Undvik vanligt badrumssilikon. Rester av det är svåra att få bort, och ny massa fäster dåligt ovanpå.
+
+Kontrollera att massan passar materialet. Plast i luckor kan spricka av fel medel.
+
+## Så tätar du
+
+1. Välj en torr dag. Båda produkttyperna från tillverkaren Dekalin kräver [minst 5 grader](https://nomadem.cz/data/files/dekasyl%20ms%205.pdf).
+2. Skrapa bort all lös massa med ett verktyg av plast.
+3. Rengör och låt torka helt. Massa på smuts håller inte.
+4. Lägg en obruten sträng, utan glapp i hörnen.
+5. Vänta så länge som förpackningen anger. Gör sedan om provet med slangen.
+
+Att bara smeta ny massa ovanpå den gamla döljer läckan, men lagar den sällan.
+
+## När du ska lämna in bilen
+
+Är taket mjukt, återkommer läckan eller hittar du inte stället är det dags för verkstad. Fråga också om tätheten omfattas av en garanti innan du gör något själv. Egna reparationer kan påverka den.

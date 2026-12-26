@@ -1,36 +1,48 @@
 ---
 title: "Innan du kör iväg – 12 punkter på 5 minuter"
-lead: "Takluckan öppen, steget ute eller elkabeln kvar i stolpen. Med en snabb runda runt bilen innan avfärd slipper du de vanligaste missarna."
-date: "2026-12-25T15:00:00+01:00"
+lead: "En elkabel på släp och en taklucka på vid gavel. Gör samma runda varje gång, så slipper du bli morgonens underhållning på campingen."
+date: "2027-01-15T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Körning"
 translationKey: "kontroll-fore-avfard"
 image: "/bilder/kontroll-fore-avfard.jpg"
 imageAlt: "Backspegel på en husbil under färd"
 imageCredit: "Paul Siewert / Unsplash"
-draft: true
+draft: false
 ---
 
-Den som haft husbil ett tag har sett det: någon som kör iväg med elkabeln släpande efter sig eller med takluckan på vid gavel. Gör det till en vana att gå runt bilen innan du startar.
+Missarna händer sällan för att du inte kan. De händer för att någon avbryter dig. Gå därför alltid åt samma håll, och börja om från början om du blir störd.
 
-## Utanför
+## Inne: börja längst bak
 
-1. **Elkabeln** är urkopplad och inrullad.
-2. **Vattenslangen** är bortplockad.
-3. **Steget** är infällt.
-4. **Markisen** är infälld och låst.
-5. **Serviceluckor** och förvaringsluckor är stängda och låsta.
-6. **Kilar och stödben** är bortplockade och uppfällda.
-7. **Cyklar och last** på cykelstället sitter fast.
-8. **Däcken** ser normala ut, och trycket är kontrollerat om det var länge sedan.
+1. **Takluckor och fönster.** Stäng och lås alla. En öppen lucka kan slitas loss av fartvinden.
+2. **Skåp, lådor och kyl.** Tryck på varje lås. Kylen glöms oftast.
+3. **Lösa saker.** Töm bord, bänk och spis. [Föraren ansvarar](https://www.transportstyrelsen.se/sv/vagtrafik/trafikregler-och-vagmarken/trafikregler/lasta-dra/lastsakring/) för att lasten är säkrad, även inne i bilen.
+4. **Vatten och gasol.** Stäng av pumpen. Stäng gasolen, om inte bilens manual säger att den får vara på under färd.
+5. **Bordet och stolarna.** Fäll ner eller lås bordet. Vrid förarstolen framåt och kontrollera att den har låst sig.
 
-## Inuti
+## Ute: gå medurs runt bilen
 
-9. **Takluckor och fönster** är stängda.
-10. **Skåp och lådor** är stängda och låsta.
-11. **Lösa saker** ligger undan, till exempel på bord och köksbänk.
-12. **Gasolen** är avstängd under färd om din bil inte har utrustning som gör det säkert att ha den på. Följ tillverkarens anvisningar.
+6. **Elkabeln.** Dra ur den, rulla ihop den och stäng luckan.
+7. **Vatten och avlopp.** Ta bort slangen, skruva på tanklocket och stäng gråvattenventilen.
+8. **Markisen.** Den ska vara helt inne och låst.
+9. **Steget.** Lita inte bara på summern. Titta.
+10. **Kilar och stödben.** Kör ner från kilarna och lägg dem på sin plats.
+11. **Luckor och cyklar.** Dra i varje handtag och skaka cykelstället.
+12. **Däck och mark.** Ser något däck mjukt ut? Titta också under bilen efter läckor och kvarglömda saker.
 
-## Ett tips
+## Har du husvagn också?
 
-Sätt upp listan på insidan av ingångsdörren eller vid förarplatsen. Låt den som står utanför och visar vägen ut ta den yttre rundan, så går det snabbt.
+Lägg till fyra saker: kulkopplingen är låst, säkerhetsvajern sitter i, stödhjulet är uppe och alla lampor fungerar. Lossa sedan handbromsen på vagnen. Har du flyttat om lasten bör du kontrollera [kultrycket](/nyborjarskolan/kultryck-husvagn).
+
+## Dela upp det, men byt inte
+
+Är ni två tar den ena insidan och den andra utsidan, samma varje gång. När båda är klara säger ni det högt. Frågan "har du tagit kabeln?" är ingen kontroll. "Jag har tagit kabeln" är det.
+
+Reser du ensam kan du hänga en lapp på ratten när du ansluter elkabeln. Lappen får inte tas bort förrän kabeln är inne.
+
+## Stanna efter hundra meter
+
+Rulla ut från platsen, stanna där det är säkert och titta tillbaka. Ligger det en kil, en dörrmatta eller en fotboll kvar? Lyssna också efter skrammel innan ni kommer ut på vägen.
+
+Skriv av listan och tejpa upp den vid dörren. Efter tio resor sitter den, men låt den hänga kvar till dagen då det regnar och alla har bråttom.
