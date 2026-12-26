@@ -1,6 +1,6 @@
 ---
 title: "Batteriet laddas inte – lösningen: DC/DC-laddare"
-lead: "Nyare bilar har smarta generatorer som inte alltid laddar boddelens batteri ordentligt. Så vet du om du behöver en DC/DC-laddare."
+lead: "Du har kört i fyra timmar och ändå är bodelsbatteriet halvtomt. Felet kan vara att bilen är för smart."
 date: "2026-12-19T11:10:00+01:00"
 section: "teknik"
 sub: "El"
@@ -10,28 +10,41 @@ imageAlt: "Campingbil med solpaneler på taket, sedd ovanifrån vid kusten"
 imageCredit: "Erik Fabian / Unsplash"
 ---
 
-I en äldre husbil kopplades boddelens batteri ofta direkt till bilens generator via ett relä. När motorn gick laddades båda batterierna. I många nyare bilar fungerar det inte lika bra längre.
+Förr var det enkelt. Motorn gick, generatorn laddade och båda batterierna blev fulla. I många nyare bilar stämmer inte det längre.
 
-## Smarta generatorer
+## Varför generatorn sviker
 
-För att spara bränsle och minska utsläppen har många moderna bilar generatorer som varierar spänningen. Generatorn laddar mest när du bromsar och mindre när du gasar. Det fungerar för startbatteriet, men boddelens batteri får ofta för låg spänning för att bli fulladdat.
+En smart generator sparar bränsle genom att ändra spänningen hela tiden. Den kan pendla mellan ungefär [12,5 och 15 volt](https://www.victronenergy.com/media/pg/Orion_XS_1400_DC-DC_Battery_Charger/en/operation,-configuration-and-monitoring.html), enligt tillverkaren Victron. Startbatteriet klarar det. Bodelsbatteriet får ofta för låg spänning för att bli fullt.
 
-## Vad gör en DC/DC-laddare?
+Problemet är vanligast i bilar som uppfyller avgasklasserna Euro 5 och Euro 6.
 
-En DC/DC-laddare sitter mellan bilens elsystem och boddelens batteri. Den tar emot den varierande spänningen från bilen och laddar boddelens batteri med rätt spänning och rätt laddkurva för batteritypen.
+## Vad laddaren gör
 
-## När behöver du en?
+En DC/DC-laddare sitter mellan bilens elsystem och bodelsbatteriet. Den tar emot den ojämna spänningen och skickar vidare den spänning som batteriet behöver. När motorn stannar slutar den ladda, så att startbatteriet inte töms.
 
-Det är vanligt att behöva en DC/DC-laddare om:
+## Testa innan du köper
 
-- Bilen har smart generator och boddelens batteri inte blir fulladdat under körning.
-- Du har bytt till litiumbatteri. Litium kräver en annan laddkurva än bly och kan dra mycket ström från bilens generator.
-- Avståndet mellan startbatteriet och boddelens batteri är långt, så att spänningsfallet blir stort.
+1. Se till att landström och solceller är urkopplade.
+2. Läs av bodelsbatteriets spänning eller laddström med motorn avstängd. Siffran finns ofta på panelen vid dörren. Annars behöver du en multimeter.
+3. Starta motorn och läs av igen efter några minuter.
+4. Läs av en gång till när du har kört en längre sträcka.
 
-## Hur stor?
+Händer nästan ingenting kan laddningen vara för svag. Det kan också bero på en trasig säkring, ett relä eller ett gammalt batteri. Låt en verkstad mäta innan du beställer en ny laddare.
 
-Storleken anges i ampere. En större laddare laddar snabbare men belastar generatorn mer. Rätt storlek beror på batteriets kapacitet, batteritypen och vad bilens generator klarar. Låt en elektriker eller husbilsverkstad räkna på det, och följ tillverkarens anvisningar för både batteri och laddare.
+## När brukar den behövas?
 
-## Gör inte själv om du är osäker
+- När bilen har smart generator och batteriet aldrig blir fullt av körning
+- När du byter till litium, som kan dra så mycket ström att generatorn överbelastas
+- När kabeln mellan batterierna är lång och spänningen sjunker på vägen
 
-Felaktiga elinstallationer kan orsaka brand. Fel säkringar eller för klena kablar är vanliga misstag.
+## Så mycket laddar den
+
+Ett räkneexempel: en laddare på 30 ampere ger i bästa fall 30 amperetimmar per körd timme. Tre timmar på vägen blir 90. Ett litiumbatteri på 100 Ah går då från nästan tomt till nästan fullt. Bly laddar långsammare mot slutet, så där tar det längre tid.
+
+Större är inte alltid bättre. Strömmen ska passa både batteriet och generatorn. På en del laddare går den att ställa ner. Victrons [Orion XS](https://www.victronenergy.com/upload/documents/Datasheet-Orion-XS-DC-DC-battery-charger-EN.pdf) kan ställas in mellan 1 och 50 ampere.
+
+## Lämna kablarna till proffs
+
+Laddaren drar mycket ström. Därför krävs grova kablar, rätt säkringar och luft runt enheten. För en laddare på 50 ampere kräver Victron [minst 16 kvadratmillimeter](https://www.victronenergy.com/upload/documents/Orion_XS_1400_DC-DC_Battery_Charger/124067-Orion_XS_DC-DC_battery_charger-pdf-en.pdf) i kabeln, även när den är kort. En för klen kabel kan bli brandfarligt varm.
+
+Be verkstaden om ett pris på laddare, kablar och arbete tillsammans. Fråga också om de ställer in laddaren för just din batterityp.

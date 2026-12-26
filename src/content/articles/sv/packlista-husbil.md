@@ -10,61 +10,77 @@ imageAlt: "Lådor och utrustning packade i husbilens förvaringsutrymme"
 imageCredit: "Wild Huang / Unsplash"
 ---
 
-Den första husbilsresan brukar avslöja vad som saknas. Oftast är det småsaker som är svåra att få tag på när du väl står på en camping långt hemifrån. Gå igenom listan och anpassa den efter din bil och dina resor.
+Den bästa packlistan löser problem klockan tio på kvällen, när butiken är stängd. Här är 35 saker, sorterade efter var de hör hemma i bilen.
 
-## El
+## El: för den första kvällen
 
-- Förlängningssladd med CEE-kontakt (den blå campingkontakten), gärna 25 meter
-- Adapter från CEE till vanligt jordat uttag, och åt andra hållet
-- Reservsäkringar till både bilen och boddelen
-- Laddkablar och en extra USB-laddare för 12 volt
-- Pannlampa och en ficklampa med extra batterier
+- Kabel med blå CEE-kontakt i båda ändar, gärna 25 meter, 2,5 kvadratmillimeter och avsedd för utomhusbruk
+- Adapter mellan CEE och vanligt jordat uttag
+- Reservsäkringar till både bil och bodel
+- Laddkablar för 12 volt
+- Pannlampa, så att du har händerna fria
 
-## Vatten och avlopp
+Rulla alltid ut hela kabeln. En upprullad kabel kan bli varm när du värmer på el.
 
-- Vattenslang som är godkänd för dricksvatten
-- Kranadaptrar i flera storlekar, eftersom kranar ser olika ut från plats till plats
-- Vattendunk eller hink för påfyllning där slang inte går
-- Sanitetsvätska eller sanitetspåsar till toalettkassetten
-- Gummihandskar för tömning
+## Vatten och toalett
+
+- Slang som är godkänd för dricksvatten
+- Kopplingar till kranar i flera storlekar
+- Vattenkanna för platser där slangen inte når
+- Vätska eller påsar till toalettkassetten
+- Gummihandskar som bara används vid tömning
 - Toalettpapper som löses upp lätt
 
 ## Gasol och kök
 
-- En full reservflaska gasol, om bilen har plats för två
-- Rätt regulator och slang om du reser utomlands, där flaskorna kan ha andra kopplingar
-- Tändare eller tändstickor som reserv om tändningen krånglar
-- Diskmedel, disktrasa och diskbalja
-- Grytlappar och en kastrull som passar spisen
+- Reservflaska, om gasolskåpet är byggt för två
+- Packningar eller adapter som passar din regulator
+- Tändare i reserv
+- Kastrull med lock som passar spisen
+- Diskbalja, som också bär disk till servicehuset
 
-## Utrustning runt bilen
+## Säkerhet
 
-- Nivåkilar och ett vattenpass
+- Varningstriangel
+- Reflexväst till varje person, inne i bilen och inte i garaget
+- Pulversläckare på minst två kilo
+- Brandfilt
+- Reservbatterier till brandvarnaren och kolmonoxidvarnaren
+- Första hjälpen-låda
+- Däcktrycksmätare
+
+## Runt bilen
+
+- Nivåkilar
 - Arbetshandskar
-- Hopfällbar spade eller snöspade beroende på säsong
 - Startkablar
-- Varselvästar till alla i bilen, plus varningstriangel
-- Brandsläckare och brandfilt
-- Förbandslåda
-- Däcktrycksmätare och kompressor om bilen saknar reservhjul
-
-## Papper och planering
-
-- Registreringsbevis, försäkringsbrev och körkort
-- Gröna kortet om försäkringsbolaget kräver det för resmålet
-- Utskrivna kopior av bokningar ifall mobilen dör
-- Kontaktuppgifter till vägassistans
-- Campingkort om du har ett
-- Miljömärken eller vinjetter som krävs i länderna du ska köra genom
-
-## Bra att ha
-
-- Klädnypor och en tvättlina
+- Liten spade
 - Silvertejp och buntband
-- En liten verktygssats med skruvmejslar, tång och skiftnyckel
-- Myggnät eller myggmedel
-- Kortlek eller spel för regniga kvällar
+- Skruvmejslar, tång och skiftnyckel
 
-## Tips: packa i lådor
+## Papper och telefon
 
-Lådor som passar i bilens förvaringsutrymmen håller ordning och minskar skrammel. Lägg tunga saker lågt och nära bilens mitt, och väg gärna bilen fullpackad innan semestern så att du vet att du håller dig under den tillåtna totalvikten.
+- Försäkringsbrev och telefonnummer till vägassistansen
+- Grönt kort, om resmålet kräver det
+- Miljömärken och vinjetter för länderna på vägen
+- Bokningar sparade så att de går att läsa utan nät
+
+## Mot långtråkighet
+
+- Kortlek eller spel
+- Tvättlina och klädnypor
+
+## Det här är krav, inte bara bra att ha
+
+I Sverige ska bilen ha en [varningstriangel](https://www.transportstyrelsen.se/TSFS/TSFS%202013_63k.pdf). Utomlands kan det krävas mer:
+
+- **Reflexväst:** bland annat Norge, Frankrike, Italien, Spanien och Österrike kräver att föraren bär väst när bilen har stannat på vissa vägar, enligt [ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/warnweste-warntafel/).
+- **Skylt på cykelstället:** Italien och Spanien kräver en rödvit skylt på 50 gånger 50 centimeter, även när stället är tomt.
+- **Första hjälpen:** krävs i [Österrike](https://www.swedenabroad.se/sv/om-utlandet-f%C3%B6r-svenska-medborgare/osterrike/reseinformation/ambassadens-reseinformation/trafiks%C3%A4kerhet/).
+- **Grönt kort:** behövs inte i EU och Norge, men i till exempel [Turkiet, Marocko och Albanien](https://www.tff.se/sv/mer-innehall/utomlands/gront-kort---resa-utomlands-med-fordon/). Beställ det av försäkringsbolaget i god tid, eftersom det kommer med posten.
+
+Rådet om släckare på två kilo kommer från [Brandskyddsföreningen](https://www.brandskyddsforeningen.se/brandsakerhet-i-hemmet/fritid/husvagn/).
+
+## Packa för vikten
+
+Lägg tunga saker lågt och nära bilens mitt. Fyll inte skåpen bara för att de finns. Har du inte använt en sak på två resor kan den stanna hemma.

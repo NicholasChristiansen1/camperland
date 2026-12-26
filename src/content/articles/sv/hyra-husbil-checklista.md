@@ -26,9 +26,9 @@ Det är vanligt att få hyra från 18 år, men ofta med en extra avgift om du ä
 
 ## Milen
 
-Hos [en annan uthyrare](https://hyrhusbil.se/hyresvillkor/) ingår 30 mil per dag eller 200 mil per vecka. Sedan kostar varje mil 15 kronor.
+En del uthyrare har fria mil. I det andra avtalet ingår ett visst antal mil per dag eller vecka, och sedan kostar varje extra mil.
 
-Hyr du tre dagar ingår alltså 90 mil. Kör du 130 blir det 600 kronor extra. Räkna på din rutt innan du väljer det billigaste paketet.
+Räkna därför på din rutt innan du bokar. Ett påhittat exempel: ingår 25 mil per dag och varje extra mil kostar 20 kronor, blir en helg på tre dagar och 120 mil 900 kronor dyrare. Då kan ett dyrare paket med fria mil bli billigast.
 
 ## Städning och tömning
 

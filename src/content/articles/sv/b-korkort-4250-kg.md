@@ -1,6 +1,6 @@
 ---
 title: "4,25 ton på B-körkort – Sverige har inte bestämt"
-lead: "EU:s nya körkortsregler öppnar för tyngre husbilar med vanligt B-körkort. Men hur det blir i Sverige är fortfarande oklart."
+lead: "EU öppnar för tyngre husbilar på B-körkort. Men svenska husbilsägare får vänta, och ett svenskt förslag dröjer till sommaren 2027."
 date: "2026-12-19T08:30:00+01:00"
 section: "lagar"
 sub: "Körkort"
@@ -13,21 +13,39 @@ imageAlt: "Vit skåpbil kör på en smal väg mot ett snöklätt berg"
 imageCredit: "Jordan Irving / Unsplash"
 ---
 
-Många husbilsägare har väntat på beskedet: får man snart köra husbil över 3,5 ton med vanligt B-körkort? EU:s nya körkortsdirektiv öppnar för det, men Sverige har ännu inte bestämt hur reglerna ska se ut här.
+Köp inte en husbil på 4 250 kilo i tron att ditt B-körkort snart räcker. Reglerna är på väg, men de gäller inte än och ingen vet exakt vad Sverige kommer att kräva.
 
-## Det här säger EU-direktivet
+## Det här har EU bestämt
 
-Enligt Transportstyrelsen innehåller direktivet två delar som berör husbilsfolk:
+Det nya körkortsdirektivet gör det möjligt att köra husbil med en totalvikt på upp till 4 250 kilo med B-körkort. Det räcker inte att bara vänta ut datumet. Enligt [Transportstyrelsen](https://www.transportstyrelsen.se/sv/om-oss/dina-rattigheter-lagar-och-regler/lagar-och-regler/regler-for-vag/kommande-korkortsregler/) krävs en särskild utbildning, ett godkänt körprov eller båda.
 
-- **Bilar med alternativa bränslen**, till exempel el eller biogas, får väga upp till 4 250 kg om föraren haft B-körkort i minst två år.
-- **Husbilar** får väga upp till 4 250 kg efter en utbildning, ett körprov eller båda. Med släp får hela ekipaget väga högst 5 000 kg.
+Med släp får hela ekipaget ha en totalvikt på högst 5 000 kilo.
 
-## Det är inte klart för Sverige
+Varje land väljer själv mellan utbildning och prov. Sverige har inte valt.
 
-Transportstyrelsen skriver att det ännu inte är klart vad Sverige väljer, varken för bilar eller husbilar. Reglerna för bilar upp till 4 250 kg ska tillämpas från den 26 november 2027. Det mesta av det nya direktivet börjar gälla den 26 november 2029.
+## Datumen att hålla koll på
 
-## Vad betyder det för dig?
+- **16 juli 2027:** då ska en utredare senast ha föreslagit vad som ska krävas i Sverige.
+- **Därefter:** förslaget skickas på remiss och regeringen tar ställning.
+- **26 november 2028:** reglerna ska vara införda i svensk lag.
+- **26 november 2029:** husbilsreglerna ska börja användas.
 
-Har du B-körkort gäller tills vidare gränsen 3 500 kg totalvikt. Ska du köpa husbil nu, kolla totalvikten i registreringsbeviset, inte bara tjänstevikten. Räkna också med vad du lastar i, för det är lätt att hamna över gränsen med full vattentank, passagerare och packning.
+Datumen kommer från [regeringens svar i riksdagen](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/skriftlig-fraga/implementeringen-av-eus-nya-korkortsdirektiv-for_hd11815/) den 26 maj 2026.
 
-*Uppgifterna kommer från Transportstyrelsens sida om kommande körkortsregler, senast uppdaterad 23 oktober 2026.*
+## Blanda inte ihop två regler
+
+Du kanske har sett att 4 250 kilo gäller redan från den 26 november 2027. Det stämmer, men inte för husbilar. Den regeln gäller bilar som drivs med el, biogas eller andra alternativa bränslen, och föraren ska ha haft B-körkort i minst två år. Transportstyrelsen skriver uttryckligen att campingbilar och husbilar inte ingår.
+
+## Det här gäller i dag
+
+- **Vanligt B-körkort:** husbil med en totalvikt på högst 3 500 kilo.
+- **B-körkort från före den 1 juli 1996:** tyngre husbil är tillåten, om behörigheten [inte har varit återkallad](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/regler-for-olika-fordonsslag/personbil-lastbil-och-buss/personbil/) sedan dess.
+- **C1 eller C:** krävs för övriga som vill köra tyngre husbil.
+
+Det är totalvikten i registreringsbeviset som avgör. En husbil som är registrerad för 4 250 kilo får du alltså inte köra på vanligt B, även om den råkar väga 3 400 den dagen.
+
+## Så gör du om du ska köpa nu
+
+1. Räkna på vad du behöver lasta. Ryms det under 3 500 kilo kan du köpa i dag.
+2. Räcker det inte, ta reda på vad ett C1-körkort kostar hos en trafikskola.
+3. Vill du vänta på de nya reglerna, räkna med att det kan dröja till slutet av 2029.
