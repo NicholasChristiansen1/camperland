@@ -1,54 +1,63 @@
 ---
 title: "Vårstart – 10 kontroller efter vinterförvaringen"
-lead: "När husbilen ska ut efter vintern är det läge att gå igenom den ordentligt. Här är checklistan för en trygg första resa."
-date: "2026-12-26T09:00:00+01:00"
+lead: "Börja med papperen, inte med tvättsvampen. En missad besiktning stoppar resan snabbare än ett dött batteri."
+date: "2027-03-01T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "varstart-husbil"
 image: "/bilder/varstart-husbil.jpg"
 imageAlt: "Husbil på en camping omgiven av skog och berg"
 imageCredit: "Rafael Peier / Unsplash"
-draft: true
+draft: false
 ---
 
-Efter en vinter på uppställning har bilen stått still länge. Det är lätt att missa något, och de flesta problem upptäcks enklast hemma, inte på väg till första campingen.
+De flesta fel från vintern går att hitta på en förmiddag hemma. Gör rundan två till tre veckor före första resan, så hinner du få tid på verkstad.
 
-## 1. Batterierna
+## 1. Papperen
 
-Ladda både startbatteriet och boddelens batteri fullt och kontrollera spänningen. Ett batteri som stått urladdat i kylan kan ha tagit skada.
+Är bilen avställd måste du [ställa på den](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/stall-av-eller-pa-ditt-fordon/stalla-pa-ditt-fordon/) innan du kör, och den måste vara trafikförsäkrad. Kontrollera också besiktningen. Den som missat den har körförbud, även om bilen är påställd.
 
-## 2. Däcken
+Så ofta ska husbilen besiktas:
 
-Kontrollera trycket och titta efter sprickor och platta partier. Kolla däckens ålder på däcksidan.
+- **Upp till 3 500 kilo:** första gången inom [36 månader](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/fordonsbesiktning/besiktningsregler/personbil-och-lastbil-som-inte-overstiger-3500-kg-i-totalvikt/), sedan inom 24 och därefter inom 14 månader.
+- **Över 3 500 kilo:** [var tolfte månad](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/fordonsbesiktning/besiktningsregler/tunga-fordon/), redan från början.
 
-## 3. Bromsarna
+## 2. Fukten
 
-Bromsar som stått still kan ha rostat. Provbromsa försiktigt de första kilometrarna och lyssna efter ljud.
+Gör det här innan du vädrar. Kliv in, stäng dörren och lukta. Känn i hörnen, runt takluckorna och under dynorna. Mjuka väggar eller fläckar ska kontrolleras av en verkstad. Mer hjälp finns i guiden om [fukt i begagnad husbil](/kopguider/fukt-begagnad-husbil).
 
-## 4. Vätskor
+## 3. Taket
 
-Kontrollera olja, kylarvätska, bromsvätska och spolarvätska.
+Titta på fogarna runt luckor, antenn och solceller. Sprickor ska tätas innan vårregnet. Stå på en stabil stege, ha någon som håller i den och gå inte på taket om manualen inte tillåter det.
 
-## 5. Vattensystemet
+## 4. Batterierna
 
-Stäng avtappningsventilerna, fyll på och kontrollera att det inte läcker någonstans. Rengör och desinficera färskvattensystemet.
+Ladda både startbatteriet och bodelsbatteriet fullt. Låt dem sedan vila ett dygn och mät spänningen. Tappar batteriet snabbt börjar det ta slut, även om det startar bilen i dag.
 
-## 6. Gasolen
+## 5. Däcken
 
-Öppna gasolen och kontrollera att spis, värmare och kyl tänder. Känner du lukt av gasol, stäng direkt och låt en fackman kontrollera. Se till att gasolsystemet har en giltig täthetskontroll.
+Pumpa till rätt tryck och leta efter sprickor. Sommardäck måste ha minst [1,6 millimeter](https://transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/dack/) mönster. Dubbdäck är förbjudna från den 16 april, om det inte är vinterväglag.
 
-## 7. Fukt
+## 6. Bromsarna
 
-Lukta och känn efter fukt i hörn, runt fönster och takluckor. Har bilen inte fukttestats på ett tag kan våren vara ett bra tillfälle.
+Provbromsa i låg fart på en tom väg. Lite skrap de första gångerna är vanlig ytrost. Drar bilen snett eller fortsätter oljudet är det dags för verkstad. Har handbromsen fastnat ska du inte försöka rycka loss den med gasen.
 
-## 8. Tätningar och tak
+## 7. Vattnet
 
-Inspektera taket och tätningarna runt luckor och genomföringar. Vintern är hård mot tätningsmassa.
+Stäng alla ventiler och fyll tanken till hälften. Slå på pumpen och stäng kranarna. Fortsätter pumpen att gå läcker det någonstans. Känn efter under diskhon, i duschen och vid beredaren. Rengör sedan [hela vattensystemet](/gor-det-sjalv/rengora-farskvattentank).
 
-## 9. Brandsäkerhet
+## 8. Gasolen
 
-Testa brandvarnare, gasolvarnare och kolmonoxidvarnare. Kontrollera brandsläckarens mätare och datum.
+Öppna flaskan och prova spis, värme och kyl, en i taget. Luktar det gasol ska du stänga flaskan, vädra och låta bli allt som kan ge en gnista. Ring en fackman. Läs också om [gasol i husbilen](/teknik/gasol-i-husbilen).
 
-## 10. Papper
+## 9. Varnarna
 
-Kontrollera att besiktning, försäkring och skatt är i ordning, och att vägassistansen gäller för resan.
+Tryck på testknappen på brandvarnaren, gasolvarnaren och kolmonoxidvarnaren. Titta efter bäst före-datum, eftersom sensorerna åldras. Kontrollera att brandsläckarens mätare står på grönt.
+
+## 10. Motorn
+
+Kontrollera olja, kylarvätska, bromsvätska och spolarvätska. Titta efter bitmärken på kablar och slangar. Möss gillar en varm motorhuv i november.
+
+## Sov hemma först
+
+Tillbringa första natten på uppfarten. Använd allt: dusch, spis, värme och toalett. Då upptäcker du felen med verktygslådan inom räckhåll.

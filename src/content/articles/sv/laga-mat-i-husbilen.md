@@ -1,54 +1,58 @@
 ---
 title: "Laga mat i husbilen – 10 smarta knep"
-lead: "Ett litet kök kräver lite planering. Med rätt utrustning och några enkla knep blir matlagningen i husbilen både enkel och god."
-date: "2026-12-26T11:00:00+01:00"
+lead: "Två lågor, en skärbräda och kö till diskhon. Med lite planering blir det god mat ändå, utan att bilen luktar lök i morgon."
+date: "2027-01-11T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "laga-mat-i-husbilen"
 image: "/bilder/laga-mat-i-husbilen.jpg"
 imageAlt: "Gryta på en campingkök med matvaror bredvid"
 imageCredit: "Erik Fabian / Unsplash"
-draft: true
+draft: false
 ---
 
-Husbilsköket har ofta två eller tre gaslågor, en liten diskho och minimal bänkyta. Det räcker långt om du planerar rätt.
+Du behöver inget större kök. Du behöver färre kastruller och en plan för de första dagarna.
 
-## 1. Planera menyn
+## 1. Bestäm tre middagar hemma
 
-Bestäm ungefär vad ni ska äta de första dagarna innan ni handlar. Det minskar svinnet och trängseln i kylen.
+Resten kan du handla på vägen. Välj rätter där samma råvaror återkommer: paprikan i grytan på måndag hamnar i omeletten på tisdag.
 
-## 2. En gryta, flera måltider
+## 2. Laga allt i en gryta
 
-Grytor, soppor och pastarätter går att göra i en kastrull och räcker till nästa dag.
+Pasta som kokar direkt i såsen, linsgryta eller risotto kräver en låga och en kastrull. Då är den andra lågan ledig till kaffet.
 
-## 3. Stapelbara kastruller
+## 3. Skär innan du åker
 
-Kastruller med avtagbart handtag som passar i varandra sparar mycket plats.
+Hacka lök, riv ost och blanda kryddor hemma. Du slipper skräpet i bilen och diskar en skärbräda mindre.
 
-## 4. Laga mat ute
+## 4. Frys in den första middagen
 
-En grill eller ett gasolkök utomhus håller värmen och matoset ute ur bilen. Kolla platsens regler för grillning och eldning först.
+En fryst gryta hjälper kylen medan den tinar. Den är klar att värma när ni kommer fram trötta och hungriga.
 
-## 5. Ventilera
+## 5. Håll 4 grader i kylen
 
-Öppna takluckan eller ett fönster när du lagar mat. Det minskar kondensen och lukten.
+Lägg en termometer bland maten. Livsmedelsverkets råd vid strömavbrott visar varför: mat som börjar på 4 grader klarar sig [upp till 7 timmar](https://www.livsmedelsverket.se/4aa0bb/globalassets/publikationsdatabas/faktablad/elavbrott_saker-mat-infoblad-a5.pdf) utan kyla. Börjar den på 8 grader är gränsen 4 timmar.
 
-## 6. Förbered hemma
+## 6. Låt drycken bo i kylväskan
 
-Skär grönsaker, gör marinader och baka bröd hemma innan resan.
+Drycken är det som får kyldörren att öppnas hela dagen. Flytta ut den, så får maten vara i fred.
 
-## 7. Torrvaror i burkar
+## 7. Vädra innan det kokar
 
-Mjöl, ris och pasta i burkar med lock står stadigt och tål skakningar.
+Öppna takluckan innan du tänder lågan och lägg lock på kastrullen. Ångan sätter sig annars på rutor och väggar. Täck aldrig för de fasta ventilerna. Läs mer om [kondens i husbilen](/teknik/kondens-och-ventilation).
 
-## 8. Diska smart
+## 8. Stek ute, men aldrig i förtältet
 
-Torka av tallrikar och kastruller med hushållspapper innan disk. Det sparar vatten och gråvattentankens kapacitet.
+Fisk och bacon gör sig bäst utomhus. Fråga först om platsen tillåter grillning. Regnar det väljer du grytan i stället. Kolgrillen ska stå minst [en meter från bilen](https://www.energigas.se/media/2275/brandsaeker-camping-msb26602.pdf), enligt en broschyr från MSB. Ta aldrig in den i förtältet, för glödande kol avger giftig gas. Kolen kan vara varma i upp till tre dygn, så släng dem bara på anvisad plats.
 
-## 9. Kylväska som extra kyl
+## 9. Torka före disken
 
-En kylväska med kylklampar avlastar kylskåpet vid storhandling.
+Torka ur kastrullen med papper innan du diskar. Det sparar vatten, och fettet hamnar inte i gråvattentanken.
 
-## 10. Säkra allt innan du kör
+## 10. Gör en sista runda
 
-Lock på kastruller, burkar i lådor och inget löst på spisen när ni rullar.
+Stäng gasolen till spisen, lås kylen och töm bänken innan ni rullar. En kastrull på spisen blir en projektil när du bromsar hårt.
+
+## Köp inte allt på en gång
+
+En stor gryta, en stekpanna, en bra kniv och en skärbräda räcker för den första resan. Skriv upp vad ni saknade. Det som inte står på listan efter en vecka behöver ni inte.

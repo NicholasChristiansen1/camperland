@@ -1,50 +1,54 @@
 ---
 title: "Försäkra husbilen – 8 frågor att ställa"
-lead: "En husbil är både fordon och bostad. Försäkringen behöver täcka båda. Här är frågorna du bör ställa innan du skriver på."
-date: "2026-12-26T17:00:00+01:00"
+lead: "Taket för en vattenskada kan vara 20 000 kronor hos ett bolag och obegränsat hos ett annat. Ställ frågorna innan skadan är ett faktum."
+date: "2027-01-09T09:00:00+01:00"
 section: "kopguider"
 sub: "Försäkring"
 translationKey: "forsakra-husbilen"
 image: "/bilder/forsakra-husbilen.jpg"
 imageAlt: "Gul folkabuss vid en väg med berg bakom"
 imageCredit: "Kevin Schmid / Unsplash"
-draft: true
+draft: false
 ---
 
-Villkoren skiljer sig mycket mellan försäkringsbolagen. Jämför inte bara priset, utan vad som faktiskt ingår. Ställ de här frågorna.
+Två husbilsförsäkringar kan se likadana ut på papperet och ändå ge helt olika skydd. Skillnaden märks först när något har hänt. Siffrorna här kommer från [Konsumenternas Försäkringsbyrå](https://www.konsumenternas.se/forsakringar/fordonsforsakringar/husbilsforsakringar/valja-husbilsforsakring/), som är oberoende.
 
-## 1. Vad ingår i grundskyddet?
+## 1. Hel eller halv?
 
-Trafikförsäkring är obligatorisk. Halv- och helförsäkring lägger till skydd för stöld, brand, glas, räddning och skador på din egen bil. Fråga vad varje nivå täcker.
+Trafikförsäkring måste du ha så länge bilen är påställd, men den betalar inte skador på din egen husbil. Halvförsäkringen lägger till bland annat stöld, brand, glas och räddning. Bara helförsäkringen täcker vagnskador, till exempel om du kör in i en stolpe.
 
-## 2. Gäller fuktskador?
+De flesta behöver helförsäkring, eftersom husbilar är dyra. Är bilen nästan ny kan en vagnskadegaranti ingå, men det är ovanligt för husbilar.
 
-Fukt är den vanligaste dyra skadan i husbilar. Många försäkringar täcker inte fukt som uppstått långsamt. Fråga vad som gäller och om fukttest krävs.
+## 2. Vad händer vid en vattenläcka?
 
-## 3. Hur försäkras lösöret?
+Fråga om läckage i boendedelen ingår och vad taket är. Skador av frusna ledningar ingår normalt inte. Fråga också om fukt som har kommit in långsamt genom en otät skarv. Be att få svaret skriftligt.
 
-Kläder, elektronik, cyklar och utrustning i bilen kan omfattas av husbilsförsäkringen, hemförsäkringen eller ingen av dem. Ta reda på vad som gäller och upp till vilket belopp.
+## 3. Hur mycket är sakerna i bilen värda?
 
-## 4. Vad gäller utomlands?
+Ersättningen för personliga saker stannar ofta mellan 20 000 och 80 000 kronor. För stöldbegärliga saker, som datorer och mobiler, är taket ofta lägre. Räkna ihop vad ni har med er. Kontrollera sedan om hemförsäkringen täcker resten.
 
-Kontrollera i vilka länder försäkringen gäller och hur länge du får vara borta. Fråga om du behöver ett grönt kort.
+## 4. Vart får jag åka?
 
-## 5. Ingår räddning och hemtransport?
+Försäkringen gäller i länder som är med i systemet med grönt kort. Fråga om alla länder på resan ingår och om det finns en gräns för hur länge du får vara borta. Det är viktigt för dig som övervintrar söderut.
 
-Om bilen går sönder långt hemifrån: betalar försäkringen bärgning, reparation på plats, hotell eller hemtransport av bilen och familjen?
+## 5. Vad får vi om semestern spricker?
 
-## 6. Vilken självrisk?
+Semesteravbrott ger ofta 300 till 500 kronor per dag i 21 till 45 dagar. Hos vissa bolag krävs helförsäkring. Fråga också vem som betalar bärgning, hotell och hemresa.
 
-En lägre premie kan betyda högre självrisk. Räkna på vad som passar dig.
+## 6. Hur gammal får motorn vara?
 
-## 7. Krävs stöldskydd?
+Maskinskyddet upphör vid en viss ålder eller körsträcka. Gränsen brukar ligga vid 8 till 10 år eller 10 000 till 15 000 mil. Köper du en äldre husbil kan skyddet alltså redan ha gått ut.
 
-Vissa bolag kräver eller ger rabatt för spårsändare, larm eller godkända lås.
+## 7. Vilka krav ställer ni på mig?
 
-## 8. Vad gäller vid uthyrning?
+Vissa bolag [kräver spårsändare](https://www.konsumenternas.se/forsakringar/fordonsforsakringar/husbilsforsakringar/regler-och-fakta/) för att ersätta stöld. Andra krav kan gälla service och lås. Bryter du mot dem kan ersättningen bli lägre. Läs mer om [stöldskydd för husbilen](/prylar/stoldskydd-husbil).
 
-Hyr du ut husbilen privat gäller ofta inte den vanliga försäkringen. Fråga om det finns en tilläggsförsäkring.
+## 8. Får någon annan köra?
 
-## Läs villkoren
+Att låna ut bilen går normalt bra, men självriskerna kan bli högre. Ska du hyra ut den behövs oftast en särskild försäkring.
 
-Be om villkoren skriftligt och läs undantagen. Det är där skillnaderna finns.
+## Så jämför du
+
+Skicka samma åtta frågor till tre bolag och lägg svaren bredvid varandra. Titta på självrisk och tak före priset. En låg premie är ingen vinst om självriskerna äter upp den vid första stenskottet. Konsumenternas har också en [jämförelse av husbilsförsäkringar](https://www.konsumenternas.se/konsumentstod/jamforelser/fordonsforsakringar/jamfor-husbilsforsakringar/).
+
+Har du redan en försäkring kan du oftast bara byta vid huvudförfallodagen. Skriv in datumet i kalendern nu.

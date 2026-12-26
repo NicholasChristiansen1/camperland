@@ -1,45 +1,57 @@
 ---
 title: "Internet i husbilen – router, antenn eller mobil?"
-lead: "Vill du jobba, streama eller bara ha stabil uppkoppling på resan finns tre vägar. Här är skillnaderna."
-date: "2026-12-24T09:00:00+01:00"
+lead: "Två timmar film varje kväll kan äta över 40 gigabyte på en vecka. Så väljer du uppkoppling utan att betala för mycket."
+date: "2027-01-10T09:00:00+01:00"
 section: "teknik"
 sub: "El och uppkoppling"
 translationKey: "internet-i-husbilen"
 image: "/bilder/internet-i-husbilen.jpg"
 imageAlt: "Arbetsplats och kök i en campingbil med utsikt över bergen"
 imageCredit: "Leo_Visions / Unsplash"
-draft: true
+draft: false
 ---
 
-Campingens wifi räcker sällan när alla ska streama på kvällen. De flesta husbilsägare som vill ha bra uppkoppling löser det med mobilnätet. Frågan är hur.
+Campingens wifi fungerar fint klockan tio på förmiddagen. Klockan åtta på kvällen vill alla se film samtidigt. Då är det bra att ha ett eget nät.
 
-## Alternativ 1: Dela mobilen
+## Räkna först, köp sedan
 
-Det enklaste är att dela internet från mobiltelefonen. Det kostar inget extra, men telefonens antenn sitter inne i bilen, som dämpar signalen. Batteriet går också åt snabbt.
+Film är det som drar mest. Netflix anger [upp till 3 gigabyte i timmen](https://help.netflix.com/sv-se/node/87) i HD och 1 gigabyte i standardkvalitet. Två timmar varje kväll i en vecka blir alltså:
 
-**Passar:** den som surfar lite och mest behöver kartor och mejl.
+- **HD:** upp till 42 gigabyte
+- **Standard:** upp till 14 gigabyte
 
-## Alternativ 2: Mobil router
+Sänk kvaliteten i appen, eller ladda ner filmerna hemma. Det kostar ingenting och kan räcka hela vägen.
 
-En 4G- eller 5G-router med eget SIM-kort skapar ett wifi-nät i bilen som alla kan använda. Den kan drivas från 12 volt och står kvar i bilen.
+## Dela från mobilen
 
-**Passar:** familjer och den som streamar eller jobbar på resan.
+Mobilen kan bli wifi för hela bilen på några sekunder. Lägg den vid ett fönster och sätt den på laddning. Nackdelen är att nätet försvinner när telefonens ägare går till stranden.
 
-## Alternativ 3: Router med takantenn
+**Passar:** helgresor, kartor, mejl och lite film.
 
-Signalen blir oftast tydligt bättre om antennen sitter på taket, utanför plåten. Det finns kombinerade antenner för mobilnät, wifi och GPS. Det kräver ett genomföringshål i taket, som måste tätas ordentligt för att inte orsaka fuktskador.
+## Mobil router
 
-**Passar:** den som reser mycket i glesbygd och vill ha bästa möjliga täckning.
+En router för 4G eller 5G har eget SIM-kort och står kvar i bilen. Barnens plattor och datorn ansluter av sig själva. Välj en som går på 12 volt, så slipper du omvägen över 230 volt.
 
-## Abonnemanget
+**Passar:** familjer och den som arbetar på resan.
 
-- Kontrollera hur mycket data som ingår och vad som gäller i andra länder. Inom EU gäller särskilda roamingregler, men operatörerna kan ha begränsningar för mycket data och för långa vistelser utomlands. Läs villkoren.
-- Ett separat datakort till routern gör att du inte äter upp mobilens surf.
+## Router med takantenn
 
-## Satellit
+Plåten i en plåtis dämpar signalen. En antenn på taket kommer runt problemet. Men ingen antenn hjälper där det inte finns något nät. Prova därför routern utan antenn först.
 
-Satellitinternet med en liten mottagare på taket har blivit ett alternativ för den som reser där mobilnätet inte räcker. Utrustning och abonnemang kostar mer, och strömförbrukningen är högre än för en router. Jämför noga innan du väljer.
+Kabeln kräver ofta ett hål i taket. Täta det noga, eller låt en verkstad göra jobbet.
 
-## Strömmen
+**Passar:** den som ofta står i utkanten av täckningen.
 
-Allt som går på 12 volt i bilen drar från boddelens batteri. Räkna med routerns förbrukning när du planerar elen, särskilt om du står utan landström.
+## Utomlands: kontrollera taket
+
+I EU får du surfa som hemma, även i Norge, Island och Liechtenstein. Sedan årsskiftet 2026 ingår också [Moldavien och Ukraina](https://www.consilium.europa.eu/en/policies/consumer-protection-call-text-and-surf/). Schweiz och Storbritannien omfattas inte av reglerna. Kontrollera priset där innan du kör över gränsen.
+
+Fri surf hemma betyder inte alltid fri surf utomlands. Operatören får sätta en gräns, och den räknas ut efter [vad du betalar](https://europa.eu/youreurope/citizens/consumers/telecoms-internet/mobile-roaming-costs/index_sv.htm). Kostar abonnemanget 300 kronor utan moms har du rätt till ungefär 50 gigabyte i månaden, enligt vår uträkning med 2026 års belopp, [1,10 euro per gigabyte](https://www.ancom.ro/en/about-us/media-en/press-releases/good-news-for-mobile-users58-lower-roaming-tariffs-and-roam-like-at-home-in-the-republic-of-moldova-and-ukraine-from-1-january-2026/). Från 2027 sänks beloppet till 1 euro, och då blir det något mer. Är du borta mer än hemma under fyra månader kan operatören dessutom höra av sig.
+
+## Satellit där mobilen är tyst
+
+Satellitinternet fungerar långt från närmaste mast, men behöver fri sikt mot himlen. Se upp med strömmen. Starlinks lilla modell drar [25 till 40 watt](https://www.starlink.com/public-files/specification_sheet_mini_sv-SE.pdf). Dygnet runt blir det 600 till 960 wattimmar. Det är mer än kompressorkylen i vår guide om [solceller](/teknik/solceller-husbil). Stäng av den på natten.
+
+## Vårt råd
+
+Börja med mobilen på nästa resa och se hur mycket ni använder. Räcker det inte, köp en router. Antenn och satellit är för den som vet att routern inte räcker.
