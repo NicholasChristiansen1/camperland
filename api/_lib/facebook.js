@@ -4,6 +4,7 @@
 import { createHmac } from 'node:crypto';
 import { put, get } from '@vercel/blob';
 import { safeEqual, SITE } from './common.js';
+import { EGNA_INLAGG } from './egna-inlagg.js';
 import { ask, textOf, spentToday, addSpend, DAGSBUDGET } from './claude.js';
 
 export const GRAPH = `https://graph.facebook.com/${process.env.FB_GRAPH_VERSION ?? 'v24.0'}`;
@@ -141,6 +142,34 @@ export async function shareOne(path) {
   return { postId: r.id, title: a.title };
 }
 
+// Antal följare på sidan, eller null om det inte går att hämta.
+export async function followers(conn) {
+  const r = await graph('GET', `/${conn.pageId}`, { fields: 'followers_count', access_token: conn.token }).catch(() => null);
+  return r?.followers_count ?? null;
+}
+
+// Lägger ut egna bildinlägg vars tid passerat. Äldre än EGET_MAX_AGE_H hoppas över, så att inget kommer i klump.
+const EGET_MAX_AGE_H = 14;
+export const dueOwn = (now, shared) => EGNA_INLAGG.filter((p) => {
+  const age = now.getTime() - new Date(p.at).getTime();
+  return !shared[`eget:${p.id}`] && age >= 0 && age < EGET_MAX_AGE_H * 3600e3;
+});
+async function postOwn(conn, shared, now) {
+  const done = [];
+  for (const p of dueOwn(now, shared)) {
+    try {
+      const r = await graph('POST', `/${conn.pageId}/photos`, { url: `${SITE}${p.image}`, caption: p.text, access_token: conn.token });
+      shared[`eget:${p.id}`] = { postId: r.post_id ?? r.id, at: now.toISOString() };
+      await saveShared(shared);
+      done.push({ eget: p.id, postId: r.post_id ?? r.id });
+    } catch (e) {
+      if (e.code === 190) throw e; // bruten koppling: ägaren mejlas
+      console.error('fb-eget', p.id, e); // ett fel här ska inte stoppa artiklarna
+    }
+  }
+  return done;
+}
+
 // Delar artiklar som syns på sajten men inte delats än. Äldsta först, högst MAX_PER_RUN per körning.
 export async function shareNew(now = new Date()) {
   const conn = await loadConnection();
@@ -151,7 +180,7 @@ export async function shareNew(now = new Date()) {
     .filter((a) => { const t = new Date(a.date).getTime(); return t <= now.getTime() && now.getTime() - t < MAX_AGE_H * 3600e3; })
     .sort((a, b) => new Date(a.date) - new Date(b.date))
     .slice(0, MAX_PER_RUN);
-  const done = [];
+  const done = await postOwn(conn, shared, now);
   for (const a of fresh) {
     const msg = await postText(a);
     const r = await graph('POST', `/${conn.pageId}/feed`, { message: msg.text, link: a.url, access_token: conn.token });
