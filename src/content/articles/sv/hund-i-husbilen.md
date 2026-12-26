@@ -1,45 +1,59 @@
 ---
 title: "Hunden med på husbilssemestern – checklistan"
-lead: "Husbilen är ett av de bästa sätten att semestra med hund. Med lite planering blir det bra för både hunden och resten av familjen."
-date: "2026-12-24T15:00:00+01:00"
+lead: "25 grader i bilen är lagens gräns, och den nås snabbare än du tror. Här är reglerna som gör resan trygg för hunden."
+date: "2027-01-05T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "hund-i-husbilen"
 image: "/bilder/hund-i-husbilen.jpg"
 imageAlt: "Hund sitter i gräset vid en husvagn"
 imageCredit: "Zendure Power Station / Unsplash"
-draft: true
+draft: false
 ---
 
-Många väljer husbil just för att hunden kan följa med. Hunden har sin säng, sin vattenskål och sin familj med sig hela tiden. Här är det du behöver tänka på.
+För hunden är husbilen perfekt: samma säng, samma skål och hela flocken på plats. Men några regler måste du kunna innan ni rullar.
 
-## Säkerhet under färd
+## Siffrorna att lägga på minnet
 
-Hunden ska sitta säkert under körning, precis som människorna. En fastspänd bur eller ett hundbälte som är krocktestat skyddar både hunden och de andra i bilen vid en inbromsning. En lös hund i en husbil kan bli farlig vid en kollision.
+De här gränserna kommer från [Jordbruksverket](https://jordbruksverket.se/djur/hundar-katter-och-smadjur/hundar/transportera-hundar):
 
-## Värmen är den stora faran
+- **+25 och -5 grader:** kan det bli varmare eller kallare än så i bilen får hunden aldrig lämnas utan tillsyn.
+- **3 timmar:** så länge får hunden högst vara i en bil som står still.
+- **6 timmar:** minst så ofta ska hunden rastas och få vatten under resan.
 
-En husbil i solen blir snabbt mycket varm inuti, även med öppna takluckor. Lämna aldrig hunden ensam i bilen när det är varmt. Det finns larm och termometrar som skickar en varning till mobilen om temperaturen stiger, men de ersätter inte sunt förnuft.
+Är du osäker på hur tretimmarsregeln gäller när husbilen står på en camping, fråga länsstyrelsen.
 
-## Papper vid resor utomlands
+Räkna med att gränsen på 25 grader nås även en vanlig svensk sommardag. Då måste någon stanna hos hunden eller ta med den ut. En öppen taklucka är ingen garanti. En termometer som larmar i mobilen hjälper, men bara om du hinner tillbaka och har täckning.
 
-Inom EU behöver hunden normalt ett EU-pass för sällskapsdjur, id-märkning och giltig rabiesvaccination, och vissa länder har fler krav. Reglerna kan ändras. Kontrollera alltid vad som gäller hos Jordbruksverket och i landet du reser till i god tid före avresan.
+## Fast under färd
 
-## Campingar och ställplatser
+Hunden ska vara säkrad om du bromsar hårt. Använd bur eller hundbälte och fäst buren i bilen, inte bara i en matta. Välj gärna ett skydd som är krocktestat.
 
-De flesta campingar tar emot hundar, men många har regler om koppel, särskilda hundrastgårdar och ibland en avgift. Vissa stränder och områden är förbjudna för hundar under sommaren. Kolla i förväg.
+Mät buren efter hunden. Den ska vara minst tio procent längre än hunden från nos till sittbensknöl, och hunden ska kunna stå normalt i den.
 
-## Packlistan
+## Pappren för utlandet
 
-- Mat för hela resan, eller veta var du kan köpa samma sort
-- Vattenskål och en extra dunk vatten under färd
-- Koppel, extra koppel och en lång lina
-- Bajspåsar
-- Handduk och filt för leriga tassar
-- Fästingborttagare
-- Hundens mediciner och vaccinationsintyg
-- Kontaktuppgifter till veterinärer längs vägen
+Inom EU behöver hunden [pass, chip och vaccination mot rabies](https://jordbruksverket.se/djur/hundar-katter-och-smadjur/hundar/resor-och-handel-med-hundar-mellan-lander/fora-ut-hundar-fran-sverige). Så här hänger det ihop:
 
-## Pauser
+1. Chipet ska vara på plats före vaccinationen.
+2. Valpen måste vara minst 12 veckor när den vaccineras.
+3. Efter den första sprutan väntar du 21 dagar innan ni reser.
 
-Planera in pauser för rastning ungefär lika ofta som för människorna. En trött hund som fått röra på sig är en lugn reskamrat.
+Börja alltså minst en månad före avresan. Finland, Irland, Malta och Norge kräver dessutom avmaskning mot dvärgbandmask. För Norge ska den göras av veterinär [24 till 120 timmar](https://www.mattilsynet.no/en/animals/mandatory-treatment-for-echinococcosis-for-dogs-imported-to-norway) före gränsen.
+
+## På väg hem
+
+Kontrollera att vaccinationen gäller hela resan, även om ni blir borta längre än planerat. Hunden ska också anmälas till Tullverket när ni kommer tillbaka. Det går att göra i förväg på webben. Läs vad som gäller för just ditt land i [Jordbruksverkets reseguide](https://jordbruksverket.se/djur/hundar-katter-och-smadjur/reseguide-for-hundar-och-katter).
+
+## Packa det här
+
+- Foder för hela resan, plus några dagar
+- Vattenskål och en extra dunk vatten
+- Kort koppel, långlina och reservkoppel
+- Pass, försäkring och numret till en veterinär nära målet
+- Fästingplockare, mediciner och bajspåsar
+- Handduk och en filt som luktar hemma
+
+## Ring campingen först
+
+Fråga om hundar är välkomna, vad det kostar och om det finns en rastgård. Badstranden bredvid kan ha hundförbud på sommaren. Då är det bättre att veta det innan ni har bokat en vecka.

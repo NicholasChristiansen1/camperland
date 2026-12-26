@@ -1,43 +1,52 @@
 ---
 title: "Gasol utomlands – därför passar inte flaskan"
-lead: "Gasolflaskor och kopplingar ser olika ut i Europa. Den som reser länge riskerar att stå utan gasol. Så förbereder du dig."
-date: "2026-12-27T11:00:00+01:00"
+lead: "Den svenska flaskan är tom och macken har bara främmande kopplingar. Så undviker du kall middag långt hemifrån."
+date: "2027-01-06T09:00:00+01:00"
 section: "resor"
 sub: "Utomlands"
 translationKey: "gasol-utomlands"
 image: "/bilder/gasol-utomlands.jpg"
 imageAlt: "Kastrull på ett portabelt gasolkök"
 imageCredit: "Erik Fabian / Unsplash"
-draft: true
+draft: false
 ---
 
-I Sverige är det enkelt att byta gasolflaska. Utomlands är det inte alltid lika lätt, eftersom flaskor, kopplingar och system skiljer sig mellan länder.
+Gasolen ser likadan ut överallt. Det är flaskorna, kopplingarna och reglerna som skiljer sig, och de ändras vid nästan varje gräns.
 
-## Problemet
+## Det är flaskan som är problemet
 
-Varje land har ofta egna flasktyper och leverantörer. En svensk flaska går sällan att byta i ett annat land, och en utländsk flaska passar inte alltid din regulator.
+Varje land har sina egna leverantörer och flasktyper. Därför ska du inte räkna med att kunna byta en svensk flaska utomlands. Även stora länder har problemet. Tyska flaskor fylls till exempel inte på i Storbritannien, Irland eller Portugal, enligt ADAC:s campingsajt [Pincamp](https://www.pincamp.de/magazin/ratgeber/tipps-tricks/gasflaschen-und-gasversorgung).
 
-## Lösning 1: Ta med två fulla flaskor
+## Tre sätt att klara resan
 
-För en resa på några veckor räcker ofta två fulla flaskor på sommaren. Det är den enklaste lösningen.
+**1. Ta med så att det räcker.** Enklast för en till tre veckor på sommaren. Åk med fulla flaskor och använd el när du har landström. Ryms bara en flaska är några nätter med el den enklaste reserven.
 
-## Lösning 2: Adaptrar
+**2. Köp en flaska på plats.** Då behöver du en adapter mellan den utländska flaskan och din regulator. Köp ett europaset, alltså flera adaptrar i samma förpackning, innan du reser. Låt en verkstad visa hur de kopplas.
 
-Det finns adaptrar för att koppla in utländska flaskor till ditt system. Köp dem innan resan och kontrollera att de passar din bil och regulator. Låt gärna en fackman visa hur de används.
+**3. Tanka själv.** En godkänd tankflaska eller fast tank går att fylla på vissa mackar. Det passar den som reser länge, men installationen kostar mer och ska göras av fackman.
 
-## Lösning 3: Påfyllningsbara flaskor eller tankar
+Fyll aldrig en vanlig bytesflaska själv vid en pump. Den saknar det skydd mot överfyllning som en tankflaska har.
 
-Vissa husbilar har en fast gasoltank eller påfyllningsbara flaskor som går att tanka på bensinstationer med gasol för fordon. Det kräver godkänd utrustning och rätt installation, och tillgången till tankställen varierar mellan länder.
+## Rätt munstycke i rätt land
 
-## Säkerheten
+Den som tankar gasol behöver också rätt adapter till pumpen. Så här fördelar de sig, enligt [Pincamp](https://www.pincamp.de/magazin/ratgeber/zubehoer/lpg-adapter-tanken):
 
-- Gasolsystemet ska vara täthetskontrollerat.
-- Gör inga egna ombyggnader.
-- Använd bara utrustning som är godkänd för ändamålet.
-- Fråga en husbilsverkstad om du är osäker på vad som passar din bil.
+- **Dish:** Sverige, Danmark, Österrike, Italien, Kroatien, Polen, Tjeckien och Portugal
+- **Bajonett:** Norge, Nederländerna, Storbritannien och Spanien
+- **Acme:** framför allt Belgien
+- **Euronozzle:** förekommer i Spanien och Portugal
 
-## Spara gasol
+I Italien får mackarna inte fylla gasol i en husbils fasta tank, och i Grekland säljer de bara till fordon som går på gas. Fråga alltid personalen innan du kopplar på.
 
-- Kör kylen på el när du har landström.
-- Använd campingens el för värmaren om den har elpatron.
-- Laga mat ute eller med lock på kastrullen.
+## Räkna på hur länge den räcker
+
+En stor kylskåpsmodell från Thetford drar 468 gram gasol per dygn. En 11-kilosflaska räcker då i drygt tre veckor till bara kylen. På sommaren kan två flaskor alltså gå långt. På vintern är det tvärtom, eftersom värmaren kan dra mer på en natt än kylen gör på en vecka.
+
+## Kontrollera före avresan
+
+1. Är gasolsystemet täthetskontrollerat?
+2. Hur gamla är slang och regulator? Trumas råd är att byta dem [senast efter tio år](https://www.truma.com/gb/faq-product-category/gas-supply-gb/).
+3. Finns en reservpackning till kopplingen?
+4. Vet alla ombord var huvudkranen sitter?
+
+Bygg aldrig om systemet själv för att få en främmande flaska att passa. Läs också vår guide om [gasol i husbilen](/teknik/gasol-i-husbilen).

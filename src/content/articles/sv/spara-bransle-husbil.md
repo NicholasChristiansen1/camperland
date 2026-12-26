@@ -1,50 +1,54 @@
 ---
 title: "Dyr diesel? – 8 sätt att sänka förbrukningen"
-lead: "En husbil drar mer än en personbil, men skillnaden mellan ett lugnt och ett stressat körsätt kan vara stor. Här är det som gör mest nytta."
-date: "2026-12-23T15:00:00+01:00"
+lead: "Sänk farten med tio kilometer i timmen och spara 10 till 20 liter på 200 mil. Och det är bara det första rådet."
+date: "2027-01-08T09:00:00+01:00"
 section: "teknik"
 sub: "Körning"
 translationKey: "spara-bransle-husbil"
 image: "/bilder/spara-bransle-husbil.jpg"
 imageAlt: "Husbil på en väg genom höstfärgad skog, sedd ovanifrån"
 imageCredit: "Tim Gouw / Unsplash"
-draft: true
+draft: false
 ---
 
-En husbil är tung, hög och har stor frontyta. Därför påverkas förbrukningen mycket av hur du kör och lastar. Små förändringar ger märkbar skillnad på en lång resa.
+Du kan inte ändra att husbilen är hög, bred och tung. Men högerfoten, däcken och cykelstället bestämmer du över.
 
-## 1. Sänk farten
+## 1. Sänk farten med tio
 
-Luftmotståndet ökar kraftigt med farten. För en hög och bred bil betyder några kilometer i timmen lägre marschfart ofta en tydligt lägre förbrukning. Det är den åtgärd som ger mest.
+För varje 10 kilometer i timmen över ungefär 70 ökar förbrukningen med [0,5 till 1 deciliter per mil](https://www.transportstyrelsen.se/sv/vagtrafik/miljo/klimat-och-energi/sparsam-korning/), enligt Transportstyrelsen. På en resa på 200 mil blir det 10 till 20 liter.
 
-## 2. Kör jämnt
+Siffran gäller bilar i allmänhet. En husbil har större front, så skillnaden lär vara minst lika stor. Tidsförlusten är mindre än den känns: 20 mil tar drygt en kvart längre i 80 än i 90.
 
-Planera körningen, släpp gasen tidigt inför rödljus och rondeller och undvik onödiga inbromsningar. Varje accelerering av en tung bil kostar bränsle.
+## 2. Flytta cyklarna från taket
 
-## 3. Rätt däcktryck
+Luftmotståndet är dyrt. [ADAC](https://presse.adac.de/regionalclubs/nordrhein-westfalen/so-sparen-autofahrer-sprit-bei-der-fahrt-in-den-urlaub-adac-in-nrw-gibt-tipps.html) har mätt på personbil. Två cyklar på taket höjde förbrukningen med upp till 40 procent, och cyklar på dragkroken med omkring 18.
 
-För lågt tryck ökar rullmotståndet och slitaget. Kontrollera trycket när däcken är kalla och följ det som rekommenderas för din bil och last, ofta angivet i manualen eller på en dekal.
+På en husbil hamnar cyklarna oftast bakom karossen, så siffrorna blir andra. Men principen är densamma: ta av det som inte ska användas.
 
-## 4. Lasta lätt
+## 3. Kontrollera däcktrycket
 
-Varje kilo måste accelereras och lyftas upp för backar. Res med lagom mycket vatten i tanken och töm gråvattnet innan du kör. Rensa bort saker som bara åker med.
+Ett tryck som är 0,5 bar för lågt höjer förbrukningen med omkring 5 procent, enligt ADAC. Mät när däcken är kalla och följ värdet för din bil och last.
 
-## 5. Minska luftmotståndet
+## 4. Lämna 100 kilo hemma
 
-Takboxar, cykelställ och utstickande saker ökar luftmotståndet. Ta av det som inte behövs på resan.
+Varje 100 kilo kan kosta upp till 0,3 liter per 10 mil. Töm gråvattnet innan du kör och fyll inte mer vatten än du behöver till nästa stopp.
 
-## 6. Använd farthållaren rätt
+## 5. Titta långt fram
 
-På plan väg hjälper farthållaren dig att hålla jämn fart. I kuperad terräng kan den bli onödigt aggressiv uppför. Släpp den hellre där.
+Släpp gasen tidigt mot rondeller och rödljus. Varje gång du bromsar en tung bil slänger du bort bränsle som du redan har betalat för.
 
-## 7. Låt bli tomgång
+## 6. Farthållare på slätten, foten i backarna
 
-Tomgångskörning för att värma eller kyla kupén drar bränsle och är dessutom förbjudet i längre stunder på många platser.
+Farthållaren är bra på plan väg. I backar gasar den ofta hårt för att hålla farten. Stäng av den och låt bilen tappa lite uppför.
 
-## 8. Underhåll bilen
+## 7. Kyl hytten med förstånd
 
-Ett igensatt luftfilter, fel hjulinställning eller gammal olja kan öka förbrukningen. Följ serviceintervallen.
+Luftkonditioneringen drar 0,3 till 1,5 liter per 10 mil, enligt ADAC. Vädra ut den värsta hettan först och ställ in 22 till 25 grader, inte 18.
 
-## Mät själv
+## 8. Sköt servicen
 
-Nollställ tripmätaren och anteckna förbrukningen på några tankningar. Då ser du vad som faktiskt gör skillnad för din bil.
+Smutsigt luftfilter, bromsar som ligger på och fel hjulinställning märks i tanken. Drar bilen plötsligt mer än förra året är det skäl att låta en verkstad titta.
+
+## Mät, annars är det en gissning
+
+Tanka fullt, nollställ trippmätaren och kör. Tanka fullt igen och dela antalet liter med antalet mil. Gör samma sak på nästa resa i lägre fart. Då får du veta vad rådet är värt i just din bil.

@@ -1,42 +1,46 @@
 ---
 title: "Kylen kyler dåligt? – felsök innan du ringer"
-lead: "Ett kylskåp som inte orkar är ett av de vanligaste problemen på sommaren. Ofta finns en enkel förklaring som du kan åtgärda själv."
-date: "2026-12-25T11:00:00+01:00"
+lead: "Smöret rinner och verkstaden har tre veckors kö. Börja med fem kontroller som du gör själv, utan verktyg."
+date: "2027-01-07T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Kyl"
 translationKey: "kylen-kyler-daligt"
 image: "/bilder/kylen-kyler-daligt.jpg"
 imageAlt: "Inredning med kök och bädd i en campingbil"
 imageCredit: "Balkan Campers / Unsplash"
-draft: true
+draft: false
 ---
 
-Det finns två huvudtyper av kylskåp i husbilar: absorptionskylar, som kan gå på gasol, 12 volt och 230 volt, och kompressorkylar, som går på el. Felsökningen skiljer sig lite åt.
+En kyl som ger upp i värmen är inte alltid trasig. Ofta får den fel ström, för lite luft eller för mycket varm mat på en gång.
 
-## Absorptionskyl
+## Vet du vilken sort du har?
 
-**Står bilen plant?** Absorptionskylar behöver stå någorlunda plant för att fungera. Kontrollera med ett vattenpass.
+Kan den gå på gasol är det en absorptionskyl. Går den bara på el och brummar till ibland är det troligen en kompressorkyl. De felsöks på olika sätt.
 
-**Rätt energikälla?** På 12 volt fungerar de flesta absorptionskylar bara när motorn går. Står du stilla utan landström ska den gå på gasol.
+## Fem kontroller för absorptionskylen
 
-**Ventilationen:** bakom kylskåpet sitter galler på utsidan av bilen. Där ska värmen ut. Är gallren blockerade, eller står bilen med den sidan mot gassande sol, orkar kylen sämre. Se till att luften kan cirkulera fritt.
+1. **Står bilen plant?** Kylen ska [stå plant](https://www.thetford.com/int/thetford-service-and-support/n4000-series/) för att fungera. Manualen visar hur mycket lutning den tål. Flytta bilen eller använd nivåkilar.
+2. **Rätt energi?** 12 volt är bara till för [när motorn går](https://media.dometic.com/externalassets/dometic-rmd-8505_9105706505_54223.pdf), enligt Dometic. Stå på landström eller gasol när du har parkerat.
+3. **Får den luft?** Gå ut och titta på gallren. Vinterskydd som sitter kvar, löv eller getingbon stoppar värmen från att komma ut.
+4. **Är det för varmt?** Thetford anger 10 till 32 grader för en av sina serier. Blir det hetare orkar kylen sämre. Parkera med kylsidan i skugga. En extra fläkt bakom gallret kan också hjälpa.
+5. **Har den fått tid?** Räkna med minst 8 timmar innan du lägger in maten. Dometic rekommenderar 12.
 
-**Varmt ute:** absorptionskylar har svårare att kyla när det är mycket varmt. En extra fläkt vid ventilationsgallret kan hjälpa.
+## Tre kontroller för kompressorkylen
 
-## Kompressorkyl
+1. **Batteriet.** Vid låg spänning stänger kylen av sig för att skydda batteriet. Prova med landström. Fungerar den då ligger felet i elen, inte i kylen.
+2. **Luften.** Även kompressorn måste bli av med värme. Packa inte väskor framför gallret.
+3. **Säkringen och kontakten.** En glapp kontakt kan ge samma fel som ett tomt batteri.
 
-**Batterispänning:** kompressorkylar stänger av sig om batterispänningen blir för låg. Kontrollera batteriet.
+## Vanorna som gör skillnad
 
-**Ventilation:** även kompressorn behöver kunna bli av med värmen.
+- Lägg in mat som redan är kall.
+- Lämna luft mellan varorna. Täck inte kylflänsarna.
+- Frosta av när isen är ungefär tre millimeter tjock.
+- Testa listen: stäng dörren om ett papper. Går det lätt att dra ut sluter dörren dåligt.
+- Sätt en termometer i skåpet. Då vet du om det faktiskt är för varmt.
 
-## För båda
+## Sluta själv här
 
-- **Packa inte för tätt.** Kall luft måste kunna röra sig i skåpet.
-- **Ställ inte in varma saker.** Kyl ner maten hemma innan resan.
-- **Öppna dörren så lite som möjligt.**
-- **Kontrollera tätningslisten.** Lägg ett papper i dörren och stäng. Går det lätt att dra ut är tätningen dålig.
-- **Frosta av** om det bildats is på kylelementet.
+Luktar det ammoniak ska du stänga av kylen, vädra och ringa en verkstad. Ammoniak är köldmediet i en absorptionskyl. Ring också om lågan inte tänder eller om kylen inte kyler på någon energikälla.
 
-## När ska verkstaden titta?
-
-Om kylen inte kyler alls på någon energikälla, om det luktar ammoniak från en absorptionskyl eller om gasolen inte tänder, ska du låta en fackman felsöka. Försök inte reparera gasolsystemet själv.
+Berätta då vad du redan har testat. Säg om den fungerar på 230 volt men inte på gasol, eller tvärtom. Då kan verkstaden börja leta på rätt ställe.
