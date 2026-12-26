@@ -1,6 +1,6 @@
 ---
 title: "Husbilsboomen fortsätter – plus 19,8 % i november"
-lead: "224 nya husbilar registrerades i Sverige i november. Hittills i år är ökningen över 40 procent, medan husvagnarna fortsätter att tappa."
+lead: "Årets ökning är över 40 procent. Men en del av den beror på en regeländring, inte på att fler har köpt husbil."
 date: "2026-12-19T09:30:00+01:00"
 section: "statistik"
 sub: "Registreringar"
@@ -13,18 +13,32 @@ imageAlt: "Husbil kör på en landsväg genom skogen"
 imageCredit: "Bart van der Lugt / Unsplash"
 ---
 
-Intresset för husbil i Sverige fortsätter att vara starkt, även när säsongen är slut. I november registrerades 224 nya husbilar, jämfört med 187 samma månad i fjol. Det är en ökning med 19,8 procent, enligt branschstatistik från HRF.
+I november registrerades 224 nya husbilar i Sverige, mot 187 samma månad i fjol. Det är en ökning med 19,8 procent, enligt [branschstatistik från HRF](https://www.placera.se/telegram/kabe-group-husbilsregistreringarna-okade-med-19-8-procent-i-november-husvagnar-minskade-hrf-branschstatistik-20261201).
 
-## Över 40 procent upp i år
+## Bästa året sedan 2018
 
-Räknar man hela året ser det ännu starkare ut. Från januari till och med november har 5 708 nya husbilar registrerats, en ökning med 41,6 procent jämfört med samma period förra året.
+Från januari till och med november registrerades 5 708 nya husbilar, 41,6 procent fler än i fjol. Bara 2017 och 2018 var siffran högre vid samma tid på året, i statistik som går tillbaka till 2002.
+
+## Så ska du läsa siffran
+
+En del av ökningen är teknisk. I början av året registrerades husbilar i förväg för att klara nya avgasregler, innan de hade sålts till någon kund. Hur många det rör sig om framgår inte. Det skrev [HRF](https://www.mynewsdesk.com/se/husvagnsbranschens-riksfoerbund/pressreleases/fortsatt-stark-uppgaang-foer-nyregistreringen-av-husbilar-branschen-laddar-foer-elmia-3463862) i september. Förbundet anser ändå att marknaden är tydligt positiv.
+
+Ökningen har också minskat under året. Efter augusti var den 50,4 procent, nu är den 41,6.
+
+En annan sak har ändrats sedan tidigare år: nya husbilar slipper den höga malusskatten sedan [den 1 februari 2025](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2025/nyare-husbilar-far-sankt-fordonsskatt/). Hur mycket det har påverkat försäljningen framgår inte av statistiken.
 
 ## Husvagnen tappar
 
-För husvagnarna går det åt andra hållet. I november registrerades 38 nya husvagnar, mot 44 för ett år sedan, en minskning med 13,6 procent. Hittills i år har 1 264 husvagnar registrerats, vilket är 10,4 procent färre än i fjol.
+I november registrerades 38 nya husvagnar, mot 44 för ett år sedan. Hittills i år är det 1 264, en minskning med 10,4 procent. HRF har pekat på hushållens ekonomi och på att en del väljer begagnat i stället.
 
-## Sverige går mot strömmen
+## Sverige går åt ett håll, Tyskland åt ett annat
 
-Utvecklingen skiljer sig från Tyskland, Europas största husbilsmarknad. Där har nyregistreringarna av husbilar minskat med 8,1 procent under årets första tio månader, enligt den tyska branschorganisationen CIVD.
+I [Tyskland](/statistik/tyskland-farre-nya-husbilar-2026) minskade registreringarna av nya husbilar med 8,1 procent under årets första tio månader.
 
-*Siffrorna avser nyregistrerade fordon och kommer från HRF:s månadsstatistik, publicerad den 1 december 2026.*
+## Vad betyder det för dig som ska köpa?
+
+- **Fråga efter bilar som redan är registrerade.** Står en sådan osåld hos handlaren kan det finnas utrymme att pruta. Kontrollera när garantin började gälla, för den kan ha tickat sedan i vintras.
+- **Jämför begagnat.** Många nya bilar i dag betyder fler begagnade om några år.
+- **Köp inte av stress.** Höga siffror i statistiken är inget skäl att hoppa över provkörningen.
+
+*Siffrorna avser nyregistrerade fordon. HRF:s novemberstatistik publicerades den 1 december 2026. Artikeln uppdaterades den 26 december.*
