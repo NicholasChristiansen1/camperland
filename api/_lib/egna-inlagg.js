@@ -3,17 +3,6 @@
 // Fakta kommer från våra publicerade guider. Varje inlägg är unikt och ska inte kopieras till grupper.
 export const EGNA_INLAGG = [
   {
-    id: '2026-12-27-platis-eller-alkov', at: '2026-12-27T19:00:00+01:00', image: '/facebook/01-platis-eller-alkov.jpg',
-    text: `Du får nycklarna i dag. Vilken tar du?
-
-🚐 Plåtisen: smidig i stan och lätt att parkera.
-🏠 Alkoven: extra sovplats över hytten och mer plats för familjen.
-
-Skriv P eller A, och gärna varför. Kör du något helt annat vill vi höra om det också.
-
-Foto: Paolo Bici / Unsplash`,
-  },
-  {
     id: '2026-12-28-skogen-en-natt', at: '2026-12-28T19:00:00+01:00', image: '/facebook/02-skogen-en-natt.jpg',
     text: `Tältet får stå i skogen över natten. Men husbilen?
 
@@ -74,5 +63,16 @@ En husbil står mycket och rullar lite, så däcken kan bli för gamla långt in
 Vilka siffror står det på dina?
 
 Foto: atarin michaeli / Unsplash`,
+  },
+  {
+    id: '2027-01-03-platis-eller-alkov', at: '2027-01-03T19:00:00+01:00', image: '/facebook/01-platis-eller-alkov.jpg',
+    text: `Du får nycklarna i dag. Vilken tar du?
+
+🚐 Plåtisen: smidig i stan och lätt att parkera.
+🏠 Alkoven: extra sovplats över hytten och mer plats för familjen.
+
+Skriv P eller A, och gärna varför. Kör du något helt annat vill vi höra om det också.
+
+Foto: Paolo Bici / Unsplash`,
   },
 ];
