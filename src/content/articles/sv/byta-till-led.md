@@ -1,40 +1,56 @@
 ---
 title: "Byt till LED – så sparar du batteriet"
-lead: "Gamla halogenlampor drar mycket ström från boddelens batteri. Att byta till LED är ett av de enklaste och billigaste sätten att stå längre utan el."
-date: "2026-12-23T11:00:00+01:00"
+lead: "Fem gamla lampor kan ta en tredjedel av batteriet på en kväll. Bytet tar några minuter och kräver sällan mer än fingrarna."
+date: "2027-01-13T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "El"
 translationKey: "byta-till-led"
 image: "/bilder/byta-till-led.jpg"
 imageAlt: "Campingbil med tänd innerbelysning under natthimmel"
 imageCredit: "sentidos humanos / Unsplash"
-draft: true
+draft: false
 ---
 
-I äldre husbilar och husvagnar sitter ofta halogenlampor eller lysrör. De ger ett varmt ljus men drar betydligt mer ström än LED och blir varma. Ett byte är ofta enkelt att göra själv.
+Står du utan landström är belysningen något av det lättaste att spara på. Har bilen redan LED kan du sluta läsa här. Blir lamporna för varma att ta på är det dags att byta.
 
-## Varför LED?
+## Så mycket sparar du
 
-- **Lägre förbrukning:** LED ger samma ljus för en bråkdel av strömmen. Det märks när du står utan landström.
-- **Mindre värme:** LED blir inte lika varm, vilket är skönare och säkrare nära textilier och plast.
-- **Längre livslängd.**
+En vanlig halogenlampa med stift drar 20 watt. En LED-lampa från Ledvance som ger lika mycket ljus drar [1,5 watt](https://www.ledvance.com/shortlink/4058075431966). Vi har räknat på fem lampor som lyser fyra timmar:
 
-## Så gör du
+- **Halogen:** 400 wattimmar, cirka 33 amperetimmar vid 12 volt
+- **LED:** 30 wattimmar, cirka 2,5 amperetimmar
 
-1. **Stäng av strömmen** till boddelen med huvudbrytaren.
-2. **Ta ut den gamla lampan** och se vilken sockel den har. Vanliga i husbilar är G4, G4 sidopinne, BA15s och olika lysrörslängder.
-3. **Köp LED-lampor för 12 volt** med samma sockel. Kontrollera att de passar i armaturen, eftersom LED-lampor ibland är längre.
-4. **Välj färgtemperatur.** Runt 2700–3000 kelvin ger ett varmt ljus som liknar halogen. Högre värden ger kallare, blåare ljus.
-5. **Sätt i och testa.** Fungerar lampan inte, vänd på den. Vissa LED-lampor är känsliga för polaritet.
+Från ett batteri på 100 amperetimmar tar halogenlamporna alltså en tredjedel. LED-lamporna märks knappt. Har du ett blybatteri är det ännu viktigare, eftersom ett sådant inte bör [tömmas helt](/teknik/litium-eller-blybatteri). Skillnaden är störst på vintern, när kvällarna är långa och solcellerna ger lite.
 
-## Dimmer och flimmer
+## Köp rätt lampa
 
-Vissa LED-lampor fungerar dåligt med äldre dimrar och kan flimra. Välj lampor som är märkta som dimbara om du har dimmer.
+Ta med den gamla lampan till butiken. Fyra saker ska stämma:
 
-## Elsystemet
+1. **Sockeln.** G4 med två små stift är vanlig, liksom BA15 med bajonett.
+2. **Måtten.** LED-lampan är ofta större än halogenlampan. Mät hur mycket plats som finns under glaset.
+3. **Ljusmängden.** Titta på [lumen, inte watt](https://www.energimyndigheten.se/effektiv-energianvandning/hushall/nar-du-ska-kopa-nya-produkter/belysning/fran-watt-till-lumen/), råder Energimyndigheten. Exemplet ovan ger 200 lumen.
+4. **Färgen.** 2 700 kelvin är varmt och ombonat. 4 000 och uppåt passar bättre i garaget än i sovdelen.
 
-LED tål spänningsvariationer olika bra. Lampor avsedda för fordon och båtar är byggda för de spänningar som förekommer i ett 12-voltssystem. Billiga lampor kan gå sönder eller störa radio och tv.
+## Se upp med spänningen
 
-## Lysrör
+Ett system på 12 volt håller sällan exakt 12 volt. När batteriet laddas kan det bli över 14. Lampor gjorda för hemmet kan då få kort liv. Välj hellre sådana som är märkta för fordon eller båt, till exempel 10 till 30 volt.
 
-Lysrörsarmaturer kan ofta byggas om med LED-rör eller bytas ut mot nya LED-armaturer. Kontrollera om armaturen har ett förkopplingsdon som måste kopplas bort. Är du osäker, låt en elektriker göra det.
+## Så byter du
+
+1. Stäng av strömmen till bodelen och koppla ur landströmmen.
+2. Låt lampan svalna. Halogen kan bränna fingrarna.
+3. Dra den rakt ut, utan att bända.
+4. Sätt i den nya och slå på strömmen.
+5. Lyser den inte? Ta ut den och vänd på den. En del LED-lampor fungerar bara åt ett håll.
+
+Börja med en enda lampa och lev med den en kväll. Är ljuset för kallt eller för svagt har du bara köpt en för mycket.
+
+## När det krånglar
+
+- **Flimmer:** en äldre dimmer klarar kanske inte den låga effekten. Köp dimbara lampor eller byt dimmern.
+- **Brus i radion:** billiga lampor kan störa. Släck en i taget så hittar du den skyldiga.
+- **Lysrör:** där sitter ofta extra elektronik som måste kopplas bort. Byt hela armaturen, eller låt en verkstad göra det.
+
+## Byt där det lönar sig
+
+Börja med lamporna ni har tända varje kväll, oftast över bordet och köket. Lampan i garderoben kan vänta tills den går sönder.

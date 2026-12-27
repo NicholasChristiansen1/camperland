@@ -1,40 +1,53 @@
 ---
 title: "Markisen – så håller den i många år"
-lead: "Markisen ger husbilen ett extra rum, men går lätt sönder av vind och regn. Så använder och sköter du den rätt."
-date: "2026-12-25T17:00:00+01:00"
+lead: "Den tål sol, men inte mycket annat. En enda vindby eller en vattenpöl i duken räcker för att förstöra den."
+date: "2027-03-15T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "skota-markisen"
 image: "/bilder/skota-markisen.jpg"
 imageAlt: "Folkabuss med tak och slinga på en camping i solnedgång"
 imageCredit: "Kevin Schmid / Unsplash"
-draft: true
+draft: false
 ---
 
-En markis är ett av de mest använda tillbehören på en husbil. Den är också en av de vanligaste orsakerna till skador, oftast för att vinden tagit tag i den.
+Markisen ser ut som ett tak och används som ett tak. Men tillverkaren Fiamma är tydlig: den är gjord för att skydda [mot sol](https://www.manualslib.fr/manual/26117/Fiamma-F45S.html?page=13), inte mot regn, vind eller snö.
 
-## Vind är fienden
+## In med den när det blåser
 
-- Fäll in markisen när du lämnar bilen.
-- Fäll in den när det börjar blåsa, även om det ser ut att lugna sig.
-- Använd stormband eller markiskit som förankrar markisen i marken om du har den ute en längre tid.
+Vinden tar tag underifrån och lyfter. Då kan armarna knäckas och fästena slitas ur väggen. Så här undviker du det:
 
-## Regn
+- Rulla in markisen när du lämnar platsen och när du går och lägger dig, även om kvällen är lugn.
+- Rulla in den när träden börjar röra sig, inte när stolarna gör det.
+- Fäst alltid benen i marken. Stormband över duken ger extra skydd, men ersätter inte att rulla in.
 
-Vatten kan samlas i markisduken och tynga ner den så att armarna böjs. Sänk ena sidan av markisen så att vattnet rinner av. Fäll inte in en blöt markis för gott. Rulla ut den och låt den torka så snart du kan, annars kan den mögla.
+Har den redan blivit stående i hårt väder ska du vara försiktig. Thule varnar för att en markis som har tagit skada av vind eller fyllts med vatten kan [röra sig plötsligt eller gå av](https://www.thule.com/-/s/approved/std.lang.all/22/12/1542212.pdf?rev=2.2). Håll alla borta tills det har lugnat sig.
 
-## Rengöring
+## Luta den när det regnar
 
-- Borsta bort löv och smuts innan du fäller in markisen.
-- Tvätta duken med ljummet vatten och ett milt rengöringsmedel. Använd inte högtryckstvätt.
-- Låt torka helt.
+Sänk det ena benet, så rinner vattnet av i stället för att samlas i duken. Vatten väger ett kilo per liter, så en liten pöl blir snabbt en tung last. Vid ösregn ska markisen in.
 
-## Mekaniken
+## Rullade du in den blöt?
 
-- Kontrollera att skruvar och fästen sitter som de ska.
-- Smörj leder och rörliga delar med det medel som tillverkaren rekommenderar.
-- Kontrollera att markisen låses ordentligt i infällt läge innan du kör.
+Ibland måste man. Rulla ut den igen så snart du kan och låt den torka helt, annars kommer möglet. Skriv en lapp och lägg den på förarstolen. Det är lätt att glömma när solen skiner hemma.
 
-## Om den går sönder
+## Tvätta varsamt
 
-Duk, armar och kassett går ofta att byta var för sig. Kontakta en husbilsverkstad eller markistillverkarens återförsäljare. Ta bilder och notera markisens modell och mått innan du ringer.
+1. Rulla ut markisen en torr och vindstilla dag.
+2. Borsta bort löv, kvistar och sand.
+3. Tvätta med vatten och en mjuk trasa eller borste. Räcker det inte, ta ett milt medel som passar duken.
+4. Skölj och låt båda sidorna torka.
+
+Använd aldrig högtryckstvätt, lösningsmedel eller skurmedel. Titta samtidigt på tejpen och sömmarna. En liten reva är lätt att laga, men växer varje gång duken rullas.
+
+## Smörj, men inte med olja
+
+Går armarna trögt kan du använda silikonspray på lederna, enligt både Thule och [Hymer](https://helpcenter.hymer.com/hc/en-gb/articles/14219837135005-What-do-I-need-to-know-about-awnings). Olja drar åt sig smuts och kan ge fläckar på duken.
+
+## Före varje resa
+
+Kontrollera att markisen är helt inne och låst. Dra lätt i framkanten med handen. Sitter den inte fast ska du inte köra.
+
+## Om den ändå går sönder
+
+Fotografera skadan och skriv av modell och serienummer på kassetten. Duk, armar och ben går ofta att köpa var för sig, så be om pris på delen innan du byter allt. Fråga också försäkringsbolaget. Läs villkoren om vind och slarv innan du behöver dem.

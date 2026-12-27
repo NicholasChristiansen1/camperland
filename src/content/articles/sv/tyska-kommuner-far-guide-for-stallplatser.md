@@ -1,6 +1,6 @@
 ---
 title: "Fler ställplatser på väg – tyska kommuner får stöd"
-lead: "Tyska husbilsbranschen vill få fler kommuner att bygga ställplatser och har tagit fram ett underlag för politiker och tjänstemän."
+lead: "Tyskland har redan 5 500 ställplatser. Nu vill husbilsbranschen få fler kommuner att bygga, och hjälper dem med argumenten."
 date: "2026-12-19T09:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"
@@ -12,16 +12,35 @@ imageAlt: "Campingbilar parkerade vid havet, bord och stolar i förgrunden"
 imageCredit: "Erik Fabian / Unsplash"
 ---
 
-Den tyska branschorganisationen CIVD har gett ut ett nytt underlag för kommuner som funderar på att bygga ställplatser för husbilar. Det ska hjälpa dem att svara på frågor som var en ställplats passar, vilken modell som passar kommunen och vad som måste utredas innan man sätter igång.
+Ska en liten stad satsa på husbilsturister? Den frågan vill den tyska branschorganisationen CIVD hjälpa politiker att svara på. I november gav den ut ett [nytt underlag för kommuner](https://www.presseportal.de/pm/50926/6385491).
 
-– Det avgörande är att plats, efterfrågan och kommunens mål passar ihop, säger CIVD:s vd Daniel Onggowinarso.
+Det handlar om var en ställplats passar, vilken modell som är rätt och vad som måste utredas först.
 
-## Exempel från Kitzingen
+– Det avgörande är att plats, efterfrågan och kommunens mål passar ihop, säger CIVD:s vd Daniel Onggowinarso i pressmeddelandet.
 
-Underlaget lyfter fram den bayerska staden Kitzingen som exempel på hur en ställplats kan stärka turismen lokalt. Det tar också upp vanliga missuppfattningar om ställplatser och innehåller fakta om hur stor ekonomisk betydelse husbilsturismen har.
+Han påpekar också att alla kommuner inte behöver samma utbud.
 
-## Varför det spelar roll för svenskar
+## Hälften fler på åtta år
 
-Tyskland är ett av de populäraste resmålen för svenska husbilsresenärer, och en av de stora vinsterna med att resa där är det täta nätet av ställplatser. Fler kommunala ställplatser betyder fler billiga övernattningar nära stadskärnor.
+Tyskland hade 2024 ungefär [5 500 ställplatser](https://www.civd.de/wp-content/uploads/2025/10/2025-CIG-Planungshilfe.pdf) med plats för 77 000 fordon. Det är 51 procent fler ställplatser än 2016, enligt branschens egen planeringsguide.
 
-*Uppgifterna kommer från CIVD:s pressmeddelande den 6 november 2026.*
+De används också. Under 2025 gjordes omkring [20 miljoner övernattningar](https://www.presseportal.de/pm/50926/6389204) på ställplatser utanför campingarna. Det var rekord.
+
+## Kitzingen är förebilden
+
+Underlaget lyfter fram Kitzingen i Bayern. Staden används som exempel på hur en ställplats kan stärka turismen på orten. Kom ihåg vem som är avsändare: CIVD företräder tillverkarna och tjänar på att det blir fler platser.
+
+## Vad betyder det för dig?
+
+Inte så mycket till sommaren, och rubriken är ingen garanti. En ny ställplats måste planeras, godkännas och byggas. Men på sikt kan det bli lättare att hitta en plats nära centrum i mindre städer.
+
+Till nästa resa kan du redan nu göra så här:
+
+- **Välj småstaden före storstaden.** Där är det oftare lugnt och nära till centrum.
+- **Läs kommunens webbplats.** Sök på stadens namn och ordet "Wohnmobilstellplatz".
+- **Kom i tid på helgerna.** Fler platser hjälper inte om alla vill till samma stad.
+- **Handla på orten.** Det är det bästa argumentet för att kommunen ska behålla platsen.
+
+Är du osäker på skillnaden mellan ställplats och camping? Den förklarar vi i [vår guide](/nyborjarskolan/stallplats-eller-camping).
+
+*Uppgifterna kommer från CIVD:s pressmeddelanden den 6 och 12 november 2026. Citatet är översatt från tyska. Artikeln uppdaterades den 26 december.*

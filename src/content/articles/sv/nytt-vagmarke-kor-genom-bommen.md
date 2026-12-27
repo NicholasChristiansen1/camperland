@@ -1,6 +1,6 @@
 ---
 title: "Nytt vägmärke: kör genom bommen"
-lead: "Från den 5 januari 2027 börjar två nya vägmärken införas vid svenska järnvägskorsningar. Det ena uppmanar föraren att köra rakt genom bommen om bilen blir instängd på spåret."
+lead: "Fastnar du mellan bommarna ska du köra rakt igenom dem. Från den 5 januari får rådet en egen skylt."
 date: "2026-12-20T13:35:00+01:00"
 section: "lagar"
 sub: "Trafikregler"
@@ -13,36 +13,36 @@ translationKey: "nytt-vagmarke-kor-genom-bommen"
 inskick: "6a10fecc-3766-487c-b331-21cdb15f7431"
 ---
 
-Transportstyrelsen inför två nya vägmärken vid järnvägskorsningar. Det ena är ett nytt utseende på ett befintligt varningsmärke. Det andra är ett helt nytt anvisningsmärke.
+Bommen går ner bakom dig, och framför dig är det också stängt. Då är det lätt att bli stående. Det nya vägmärket E35 säger vad du ska göra i stället: kör.
 
-– Det är bra att varna och förtydliga vad som gäller. Syftet är att göra skyltningen tydligare och öka trafiksäkerheten, säger Kristofer Elo, utredare vid Transportstyrelsen.
+– Bommarna är gjorda för att kunna tryckas undan eller gå sönder utan att skada fordonet allvarligt, säger Kristofer Elo, utredare vid [Transportstyrelsen](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/har-ar-de-nya-vagmarkena/).
 
-Bakgrunden är att FN 2025 beslutade om ändringar i den internationella konventionen om vägmärken och signaler. Konventionen ska göra vägmärken lättare att känna igen i olika länder. Regeringen har nu ändrat vägmärkesförordningen för att möjliggöra de nya märkena.
+## Två märken
 
-## Bom i stället för grind
+- **E35, "Kör genom bommen".** Helt nytt. Sitter på baksidan av bommen, så att du ser det om du har blivit instängd.
+- **A35, "Varning för järnvägskorsning med bommar".** Ny bild av en järnvägsbom, i stället för den gamla grinden.
 
-Det nuvarande varningsmärket för järnvägskorsning med bommar får ett nytt utseende. Den gamla grindsymbolen ersätts av en modernare bild av en järnvägsbom. Det nya märket heter A35.
+Märkena börjar införas den 5 januari 2027. Du kommer inte att se dem överallt på en gång. De 3 500 gamla varningsmärkena ska bytas fram till och med 2041, i takt med vanligt underhåll. För E35 avgör Trafikverket och kommunerna själva om det ska sättas upp.
 
-Totalt behöver 3 500 vägmärken bytas ut till och med 2041. Bytet ska ske successivt i samband med ordinarie underhåll.
+– I dag kan det finnas en skriftlig uppmaning, men med den här bilden blir det väldigt tydligt hur man ska agera även om man inte kan läsa svenska, säger Kristofer Elo.
 
-## Kör genom bommen
+Rådet gäller även där skylten saknas.
 
-Det nya anvisningsmärket E35 har uppmaningen ”Kör genom bommen”. Det placeras på baksidan av järnvägsbommar och visar hur föraren ska göra om fordonet blir instängt mellan nedfällda bommar.
+Bakgrunden är att FN 2025 ändrade den internationella konventionen om vägmärken. Tanken är att märkena ska gå att känna igen i olika länder.
 
-– I dag kan det finnas en skriftlig uppmaning, men med den här bilden blir det väldigt tydligt hur man ska agera även om man inte kan läsa svenska. Bommarna är gjorda för att kunna tryckas undan eller gå sönder utan att skada fordonet allvarligt, säger Kristofer Elo.
+## Extra viktigt med husbil och husvagn
 
-Trafikverket och kommunerna avgör själva om märket ska sättas upp.
+Ett långt ekipage behöver mer plats på andra sidan. Med bil och husvagn kan du vara över tolv meter lång. Räkna därför så här innan du kör ut:
 
-## Fakta
+1. **Titta förbi spåren.** Får hela ekipaget plats bakom bilen framför? Vänta annars före spåren.
+2. **Vänta in bommarna.** Kör inte förrän de är helt uppe och det röda ljuset har slocknat.
+3. **Stanna aldrig på spåret**, inte ens i en kö som rullar.
 
-- **När:** Från den 5 januari 2027
-- **A35:** ”Varning för järnvägskorsning med bommar”, med ny symbol
-- **E35:** ”Kör genom bommen”, nytt märke på bommens baksida
-- **Utbyte:** 3 500 märken ska bytas till och med 2041
+## Om det ändå händer
 
-## Trafikverkets råd vid järnvägskorsning
+- **Instängd mellan bommarna:** kör igenom dem. En skråma i fronten är ingenting mot ett tåg, som inte hinner stanna. Tveka inte för lackens skull.
+- **Motorn dör eller du sitter fast:** få ut alla ur bilen och bort från spåret. Ring sedan 112.
 
-- Kör inte ut på övergången om du inte är säker på att kunna passera hela korsningen utan att stanna.
-- Stanna före spåren vid kö. Vänta tills det finns plats på andra sidan.
-- Kör inte över när det röda ljuset blinkar eller bommarna är fällda.
-- Blir du instängd mellan bommarna, kör igenom dem. Tåg har lång bromssträcka och kan inte stanna snabbt.
+Vid fel på en järnvägskorsning når du [Trafikverket](https://www.trafikverket.se/resa-och-trafik/trafiksakerhet/sakerhet-vid-jarnvag/sakerhet-vid-plankorsningar/) på 0771-66 11 00. Varje korsning har ett femsiffrigt nummer på baksidan av kryssmärket. Uppge det när du ringer.
+
+*Artikeln uppdaterades den 26 december.*

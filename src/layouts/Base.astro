@@ -10,7 +10,8 @@ interface Props {
 }
 const { lang, title, description = t(lang, 'site.description'), current, image, type = 'website', alternates = [] } = Astro.props;
 const fullTitle = title ? `${title} | camperland` : `camperland – ${t(lang, 'site.tagline')}`;
-const canonical = new URL(Astro.url.pathname, Astro.site);
+// build.format 'file' ger .html i sökvägen, men sajten visas utan (cleanUrls i vercel.json).
+const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/', Astro.site);
 ---
 <!doctype html>
 <html lang={lang}>
