@@ -5,7 +5,7 @@
 // GET ?status=1      → visar om sidan är kopplad.
 // GET (Vercel Cron)  → delar nya artiklar på sidan.
 import { json, html, esc, sendMail, TO, SITE } from './_lib/common.js';
-import { connect, shareNew, shareOne, loadConnection, makeState, readState, SCOPES, REDIRECT, PAGE_ID } from './_lib/facebook.js';
+import { connect, followers, shareNew, shareOne, loadConnection, makeState, readState, SCOPES, REDIRECT, PAGE_ID } from './_lib/facebook.js';
 
 export async function GET(request) {
   const url = new URL(request.url);
@@ -42,7 +42,8 @@ export async function GET(request) {
 
   if (q.has('status')) {
     const c = await loadConnection();
-    return html(200, 'Facebook', c ? `<p>Kopplad till <strong>${esc(c.pageName)}</strong> sedan ${esc(c.connectedAt.slice(0, 10))}.</p>` : '<p>Inte kopplad. <a href="/api/facebook?koppla=1">Koppla Facebook-sidan</a></p>');
+    const n = c ? await followers(c) : null;
+    return html(200, 'Facebook', c ? `<p>Kopplad till <strong>${esc(c.pageName)}</strong> sedan ${esc(c.connectedAt.slice(0, 10))}.</p>${n === null ? '' : `<p>Följare: <strong>${n}</strong></p>`}` : '<p>Inte kopplad. <a href="/api/facebook?koppla=1">Koppla Facebook-sidan</a></p>');
   }
 
   const secret = process.env.CRON_SECRET;

@@ -52,6 +52,12 @@ const isReportage = d.section === 'reportage';
         <div class="body"><Content /></div>
         {d.source && <p class="meta" style="border:0">{t(lang, 'article.source')}: {d.sourceUrl ? <a href={d.sourceUrl} rel="nofollow noopener">{d.source}</a> : d.source}</p>}
         <a class="share" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">{t(lang, 'article.share')}</a>
+        {lang === 'sv' && site.facebook && (
+          <aside class="follow">
+            <p><strong>Gillar du husbilsliv?</strong> Följ Camperland på Facebook, så får du nya guider och tips i flödet.</p>
+            <a href={site.facebook} target="_blank" rel="noopener">Följ oss på Facebook</a>
+          </aside>
+        )}
       </article>
       {lang === 'sv' && site.newsletter && <Newsletter source="artikel" title="Missa inga husbilsnyheter" />}
       <AdSlot pos="article" lang={lang} />
