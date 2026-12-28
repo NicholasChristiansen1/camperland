@@ -1,6 +1,6 @@
 ---
 title: "Vildmarksvägen med husbil – 876 meter upp"
-seoTitle: "Vildmarksvägen med husbil: karta, öppettider och regler"
+seoTitle: "Vildmarksvägen med husbil: öppet, regler och stopp"
 lead: "Vägen över Stekenjokk är bara öppen drygt fyra månader om året. Så planerar du resan, och här får du inte ens stanna till för att ta en bild."
 date: "2027-01-18T15:00:00+01:00"
 section: "resor"
