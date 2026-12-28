@@ -2,11 +2,11 @@
 title: "Renault Trafic som campervan – det här kostar den"
 seoTitle: "Renault Trafic campervan: pris, mått och varianter"
 lead: "Fem meter lång, två meter hög och sängplats för upp till fyra. Prislappen går från cirka 515 000 till 799 000 kronor, beroende på vem som har byggt den."
-date: "2027-01-12T15:00:00+01:00"
+date: "2026-12-28T21:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "renault-trafic-campervan"
-draft: true
+draft: false
 image: "/bilder/renault-trafic-campervan.jpg"
 imageAlt: "Uppfällt lyfttak på en campervan vid en gräsklädd kust"
 imageCredit: "Jens Meyers / Unsplash"
@@ -20,7 +20,7 @@ Den lockar dig som vill ha en enda bil till både jobbet och semestern. Men skil
 
 Priserna är från olika länder och skatten skiljer. Använd dem för att jämföra, inte som offert.
 
-- **Yucon Switch:** cirka 515 000 kronor (45 900 euro) i Tyskland. Två sovplatser och upp till sju säten. Vi har skrivit mer om den [här](/nyheter/yucon-switch-sju-sateplatser).
+- **Yucon Switch:** cirka 515 000 kronor (45 900 euro) [i Tyskland](https://www.yucon.de/en/renault-models/yucon-switch). Två sovplatser och upp till sju säten.
 - **Renault Trafic Escapade:** cirka 516 000 kronor (46 000 euro) [i Frankrike](https://www.renault.fr/camping-cars/trafic.html). Säng för två, litet kök och upp till sju säten.
 - **Antilope Van Flex:** cirka 594 000 kronor (52 900 euro) [i Tyskland](https://www.promobil.de/neuheiten/campervan-neuheiten-2026-kompakte-campingbusse-1/). Finns med en eller två sängar.
 - **Renault Trafic SpaceNomad:** cirka 668 000 kronor (59 500 euro) [i Frankrike](https://www.bodemerauto.com/blog/guide-dachat/renault-trafic-2026-spacenomad-et-nouveau-e-tech-electrique) i september, utan tillval. Lyfttak, fyra sovplatser och fem säten.
@@ -32,7 +32,7 @@ Adria Active är det enklaste svaret, för den har sålts av svenska husbilshand
 
 Escapade och SpaceNomad har vi inte hittat i Renaults svenska prislistor för Trafic. Vill du ha en får du troligen hämta den utomlands, och då ska du räkna om priset.
 
-En ny bil från ett annat EU-land [momsas i Sverige](https://skatteverket.se/privat/skatter/bilochtrafik/momspatransportmedel.4.3810a01c150939e893f1024d.html) med 25 procent. I franska priser ingår redan 20 procent fransk moms, som räknas bort. En Escapade för 516 000 kronor blir då ungefär 538 000, innan du har betalat för resan hem. Vår guide om att [köpa husbil i Tyskland](/kopguider/kopa-husbil-i-tyskland) går igenom fällorna.
+En ny bil från ett annat EU-land [momsas i Sverige](https://skatteverket.se/privat/skatter/bilochtrafik/momspatransportmedel.4.3810a01c150939e893f1024d.html) med 25 procent. I franska priser ingår redan 20 procent fransk moms, som räknas bort. En Escapade för 516 000 kronor blir då ungefär 538 000, innan du har betalat för resan hem.
 
 ## Mått och höjd: ryms den i p-huset?
 
