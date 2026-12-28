@@ -1,5 +1,6 @@
 ---
 title: "Renault Trafic som campervan – det här kostar den"
+seoTitle: "Renault Trafic campervan: pris, mått och varianter"
 lead: "Fem meter lång, två meter hög och sängplats för upp till fyra. Prislappen går från cirka 515 000 till 799 000 kronor, beroende på vem som har byggt den."
 date: "2027-01-12T15:00:00+01:00"
 section: "kopguider"
