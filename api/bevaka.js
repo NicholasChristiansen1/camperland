@@ -1,7 +1,8 @@
 // Vercel Cron: redaktionens bevakning av förstahandskällor. Nya nyheter hämtas och skickas genom AI-granskaren.
 // Bara utkast som klarar alla kvalitetsregler mejlas till ägaren, med knappen "Granska och godkänn".
 import { json, loadSubmission, listSubmissionIds, SITE } from './_lib/common.js';
-import { findCandidates, loadSeen, saveSeen, normUrl } from './_lib/bevakning.js';
+import { findCandidates, loadSeen, saveSeen, normUrl, KALLOR } from './_lib/bevakning.js';
+import { put } from '@vercel/blob';
 import { similar } from './_lib/kvalitet.js';
 import { spentToday, addSpend, DAGSBUDGET } from './_lib/claude.js';
 
@@ -43,6 +44,8 @@ export async function runWatch({ dagar = 2, max } = {}) {
   seen.urls.push(...picked.map((p) => normUrl(p.url)));
   seen.dagar = { ...Object.fromEntries(Object.entries(seen.dagar ?? {}).slice(-14)), [today]: used + picked.length };
   await saveSeen(seen);
+  // Spara vad körningen hittade, så att det går att se varför inget kom fram (Hobby-planen sparar inga gamla loggar).
+  await put('bevakning/senaste.json', JSON.stringify({ at: new Date().toISOString(), dagar, usd: meter.usd, hittade: candidates.map((c) => ({ url: c.url, titel: c.titel, publicerad: c.publicerad, vikt: c.vikt, grupp: c.grupp })), valda: picked.map((p) => p.url) }, null, 1), { access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true }).catch((e) => console.error('senaste', e.message));
   const H = { authorization: `Bearer ${process.env.ADMIN_TOKEN}`, 'content-type': 'application/json' };
   const started = await Promise.all(picked.map((p) => fetch(`${SITE}/api/admin`, { method: 'POST', headers: H, body: JSON.stringify({ action: 'redaktion', url: p.url, kalla: p.kalla, titel: p.titel, publicerad: p.publicerad }) }).then((r) => r.ok).catch(() => false)));
   return { usd: meter.usd, found: candidates.length, started: started.filter(Boolean).length, items: picked.map((p) => `${p.kalla}: ${p.titel}`) };
@@ -51,5 +54,7 @@ export async function runWatch({ dagar = 2, max } = {}) {
 export async function GET(request) {
   const secret = process.env.CRON_SECRET;
   if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) return json(401, { error: 'unauthorized' });
-  return json(200, await runWatch({ dagar: 2 }));
+  // En källgrupp per dag och sju grupper: varje grupp söks var sjunde dag, så sökningen måste täcka hela veckan
+  // (plus en dag marginal). Med bara 2 dagar missades nyheter från fem av sju dagar.
+  return json(200, await runWatch({ dagar: KALLOR.length + 1 }));
 }
