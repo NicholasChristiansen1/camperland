@@ -13,7 +13,7 @@ imageCredit: "Jens Meyers / Unsplash"
 
 En Renault Trafic som campervan är en vanlig skåpbil eller minibuss med säng, kök och ofta ett tak som går att fälla upp. Renault bygger egna versioner, och flera husbilsmärken använder samma bil.
 
-Den lockar dig som vill ha en enda bil till både jobbet och semestern. Men skillnaderna är stora mellan modellerna, och några av dem säljs inte ens i Sverige.
+Den lockar dig som vill ha en enda bil till både jobbet och semestern. Men skillnaderna är stora mellan modellerna, och alla verkar inte säljas i Sverige.
 
 ## Fem varianter och vad de kostar
 
@@ -31,7 +31,7 @@ Adria Active är det enklaste svaret, för den har sålts av svenska husbilshand
 
 Escapade och SpaceNomad har vi inte hittat i Renaults svenska prislistor för Trafic. Vill du ha en får du troligen hämta den utomlands, och då ska du räkna om priset.
 
-En ny bil från ett annat EU-land [momsas i Sverige](https://skatteverket.se/privat/skatter/bilochtrafik/momspatransportmedel.4.3810a01c150939e893f1024d.html) med 25 procent. Franska priser innehåller 20 procent. En Escapade för 516 000 kronor blir då ungefär 538 000, innan du har betalat för resan hem. Vår guide om att [köpa husbil i Tyskland](/kopguider/kopa-husbil-i-tyskland) går igenom fällorna.
+En ny bil från ett annat EU-land [momsas i Sverige](https://skatteverket.se/privat/skatter/bilochtrafik/momspatransportmedel.4.3810a01c150939e893f1024d.html) med 25 procent. I franska priser ingår redan 20 procent fransk moms, som räknas bort. En Escapade för 516 000 kronor blir då ungefär 538 000, innan du har betalat för resan hem. Vår guide om att [köpa husbil i Tyskland](/kopguider/kopa-husbil-i-tyskland) går igenom fällorna.
 
 ## Mått och höjd: ryms den i p-huset?
 
