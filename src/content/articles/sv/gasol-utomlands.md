@@ -1,5 +1,6 @@
 ---
 title: "Gasol utomlands – därför passar inte flaskan"
+seoTitle: "Gasol utomlands: flaskor och kopplingar för husbil"
 lead: "Den svenska flaskan är tom och macken har bara främmande kopplingar. Så undviker du kall middag långt hemifrån."
 date: "2027-01-06T09:00:00+01:00"
 section: "resor"

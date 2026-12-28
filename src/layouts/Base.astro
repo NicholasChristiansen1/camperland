@@ -5,11 +5,11 @@ import Footer from '../components/Footer.astro';
 import { site } from '../site.config';
 import { t, type Lang, type SectionKey } from '../i18n/config';
 interface Props {
-  lang: Lang; title?: string; description?: string; current?: SectionKey;
+  lang: Lang; title?: string; seoTitle?: string; noindex?: boolean; description?: string; current?: SectionKey;
   image?: string; type?: 'website' | 'article'; alternates?: { lang: Lang; href: string }[];
 }
-const { lang, title, description = t(lang, 'site.description'), current, image, type = 'website', alternates = [] } = Astro.props;
-const fullTitle = title ? `${title} | camperland` : `camperland – ${t(lang, 'site.tagline')}`;
+const { lang, title, seoTitle, noindex = false, description = t(lang, 'site.description'), current, image, type = 'website', alternates = [] } = Astro.props;
+const fullTitle = seoTitle ?? (title ? `${title} | camperland` : `camperland – ${t(lang, 'site.tagline')}`);
 // build.format 'file' ger .html i sökvägen, men sajten visas utan (cleanUrls i vercel.json).
 const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/', Astro.site);
 ---
@@ -20,6 +20,7 @@ const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') ||
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'max-image-preview:large'} />
     <link rel="canonical" href={canonical} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.href, Astro.site)} />)}
     <meta property="og:site_name" content="camperland" />

@@ -1,5 +1,6 @@
 ---
 title: "Övervikt i husbilen – så stora blir böterna"
+seoTitle: "Överlast i husbil: böter i Sverige och Europa"
 lead: "175 kilo för mycket kostar 1 000 kronor i Sverige. I Österrike kan resan ta slut vid vågen."
 date: "2027-01-02T15:00:00+01:00"
 section: "lagar"

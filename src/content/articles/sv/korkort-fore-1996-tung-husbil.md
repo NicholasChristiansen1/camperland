@@ -1,5 +1,6 @@
 ---
 title: "Körkort före 1996? – då får du köra tung husbil"
+seoTitle: "Körkort före 1996: så tung husbil får du köra"
 lead: "Med ett gammalt B-körkort slipper du gränsen på 3 500 kilo. Men rätten kan försvinna för alltid, och i två populära länder räcker den inte."
 date: "2027-01-03T11:00:00+01:00"
 section: "lagar"

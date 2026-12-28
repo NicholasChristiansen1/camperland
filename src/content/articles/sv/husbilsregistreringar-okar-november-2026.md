@@ -1,5 +1,6 @@
 ---
 title: "Husbilsboomen fortsätter – plus 19,8 % i november"
+seoTitle: "Nya husbilar i Sverige: statistik för november 2026"
 lead: "Årets ökning är över 40 procent. Men en del av den beror på en regeländring, inte på att fler har köpt husbil."
 date: "2026-12-19T09:30:00+01:00"
 section: "statistik"

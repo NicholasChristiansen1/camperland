@@ -1,5 +1,6 @@
 ---
 title: "Hyra ut husbilen? – så mycket tar skatten"
+seoTitle: "Hyra ut husbil privat: skatt och försäkring"
 lead: "Husbilen kan tjäna ihop till sin egen vinterplats. Men skatten räknas på ett annat sätt än många tror, och försäkringen gäller sällan."
 date: "2027-01-06T15:00:00+01:00"
 section: "lagar"

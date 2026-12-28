@@ -1,5 +1,6 @@
 ---
 title: "Kompressor eller absorption – välj rätt kyl"
+seoTitle: "Kompressorkyl eller absorptionskyl i husbilen?"
 lead: "Den ena är tyst och går på gasol. Den andra klarar värmebölja men lever på batteriet. Så väljer du kyl efter hur du faktiskt reser."
 date: "2026-12-22T17:00:00+01:00"
 section: "kopguider"

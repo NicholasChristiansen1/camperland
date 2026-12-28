@@ -1,5 +1,6 @@
 ---
 title: "Vintercamping med husbil – fem myter avlivade"
+seoTitle: "Husbil på vintern: fem myter om kyla, gasol och däck"
 lead: "Slut på gasol klockan tre, frusna rör och imma i hela bilen. Så låter skräckhistorierna. En del stämmer, men det mesta går att förebygga."
 date: "2026-12-19T10:15:00+01:00"
 section: "resor"
@@ -10,11 +11,13 @@ imageAlt: "Husvagn uppställd i snön vid en skogskant"
 imageCredit: "Kirill Sh / Unsplash"
 ---
 
+En vanlig husbil klarar ofta några minusgrader på vintern. Det kräver landström, värme dygnet runt och skydd för vattnet.
+
 Skidspår utanför dörren, tomma ställplatser och en stjärnhimmel du aldrig ser i juli. Ändå står de flesta husbilar stilla från oktober till april. Ofta är det gamla sanningar som håller dem hemma.
 
-## Myt 1: "Det kräver en dyr vinterbil"
+## Myt 1: "Husbil på vintern kräver en dyr bil"
 
-En husbil med isolerade tankar och värme i hela golvet är förstås bäst. Men många vanliga bilar klarar några minusgrader, om du har landström och låter värmen gå dygnet runt. Den svaga punkten är vattnet, inte värmen. Ta reda på var tankar och rör sitter, och om de är uppvärmda. Är du osäker, lämna tankarna tomma och ha vatten i dunk inne.
+En vinterbonad husbil med isolerade tankar och värme i hela golvet är förstås bäst. Men många vanliga bilar klarar några minusgrader, om du har landström och låter värmen gå dygnet runt. Den svaga punkten är vattnet, inte värmen. Ta reda på var tankar och rör sitter, och om de är uppvärmda. Är du osäker, lämna tankarna tomma och ha vatten i dunk inne.
 
 ## Myt 2: "Man fryser hela natten"
 

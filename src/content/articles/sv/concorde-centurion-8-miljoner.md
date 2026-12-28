@@ -1,5 +1,6 @@
 ---
 title: "8 miljoner för husbilen – Mini Cooper får plats"
+seoTitle: "Concorde Centurion: husbilen för 8 miljoner kronor"
 lead: "Elva meter lång, byggd på en lastbil och med garage för en riktig bil. Så ser husbilen ut när priset nästan inte spelar någon roll."
 date: "2027-01-05T11:00:00+01:00"
 section: "nyheter"

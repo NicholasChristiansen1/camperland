@@ -1,6 +1,7 @@
 // Redaktionens automatiska bevakning: hittar nya nyheter hos förstahandskällor, hämtar originaltexten
 // och skickar den genom samma AI-granskare och kvalitetsregler som inskick via formuläret.
 import { ask, textOf, jsonTail } from './claude.js';
+import { SOKAMNEN } from './sokamnen.js';
 import { put, get } from '@vercel/blob';
 
 // Förstahandskällor som bevakas. Konkurrerande svenska husbilsmedier är inte källor (vi skriver aldrig om deras texter),
@@ -28,6 +29,7 @@ Regler:
 - Bara nyheter publicerade inom den angivna perioden. Ange publiceringsdatum som du sett på sidan.
 - Välj det som en vanlig husbilsägare skulle klicka på i sitt Facebook-flöde och skicka vidare till en vän. Starkast är sådant som ändrar vad läsaren får betala, får göra eller riskerar: höjda priser på broar, färjor och vägtullar, nya regler och skatter, körkort och vikt, återkallelser, stölder, konflikter om ställplatser, och nya modeller med ett pris som sticker ut. Svagast är branschinterna nyheter: personbyten, omsättning, samarbeten och nya återförsäljare.
 - Sätt vikt så här: 3 = läsaren måste veta det här före nästa resa eller köp. 2 = många blir nyfikna, det finns en tydlig siffra, överraskning eller konflikt. 1 = mest intressant för branschen.
+- Svenska läsare söker just nu mycket på: ${SOKAMNEN.join('; ')}. Står valet mellan två likvärdiga nyheter, ta den som rör ett av de ämnena. Sänk aldrig kraven på källa eller nyhetsvärde för det.
 - Hellre färre och bättre: hoppa över rena reklamkampanjer, rabatter, jobbannonser och sådant som saknar koppling till Sverige eller Norden om det inte är riktigt stort.
 - Svara med varje nyhet bara en gång, även om flera källor tar upp den.
 - Prioritera det som påverkar svenska läsare direkt: nya regler, skatter och avgifter, återkallelser och säkerhetsfel, samt nya modeller och priser som gäller Sverige. Sätt vikt 3 på sådant. Kvartalsrapporter, investerarnyheter och personalnyheter får vikt 1, om de inte innebär något konkret för svenska köpare (till exempel nedlagd fabrik, konkurs eller uppköp av ett märke som säljs i Sverige).`;

@@ -1,5 +1,6 @@
 ---
 title: "Hyra husbil – kolla det här innan du betalar"
+seoTitle: "Hyra husbil: checklista för avtal, skador och avgifter"
 lead: "Otömd toalett: en tusenlapp eller mer. Skada på taket: över 50 000 kronor i värsta fall. Det är de små raderna i avtalet som avgör vad semestern kostar."
 date: "2026-12-19T11:05:00+01:00"
 section: "kopguider"

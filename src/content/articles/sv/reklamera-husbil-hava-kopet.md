@@ -1,5 +1,6 @@
 ---
 title: "Dörren glipade – köparen fick tillbaka 786 000"
+seoTitle: "Reklamera husbil: så kan du häva köpet"
 lead: "Tre försök att laga dörren räckte inte. Här är vad du själv kan kräva när den nya husbilen inte blir hel."
 date: "2027-01-08T15:00:00+01:00"
 section: "lagar"

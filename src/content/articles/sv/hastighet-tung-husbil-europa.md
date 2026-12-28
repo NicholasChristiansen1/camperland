@@ -1,5 +1,6 @@
 ---
 title: "Tung husbil? – så fort får du köra i Europa"
+seoTitle: "Hur snabbt får en husbil köra? Sverige och Europa"
 lead: "Hemma får du ligga i 110. I Danmark kan samma husbil vara begränsad till 80. Det är en siffra i registreringsbeviset som avgör."
 date: "2027-01-01T15:00:00+01:00"
 section: "lagar"
@@ -10,11 +11,13 @@ imageAlt: "Vit husbil på en väg genom tallskog"
 imageCredit: "Ariel Haifitz / Unsplash"
 ---
 
+I Sverige har en husbil som är registrerad som personbil ingen egen hastighetsgräns. Du följer skylten, oavsett vad den väger. Utomlands är det annorlunda.
+
 Du kör i högerfilen på en dansk motorväg och blir omkörd av allt utom lastbilarna. Eller så är det du som kör om, och har redan brutit mot reglerna utan att veta om det.
 
 Gränsen går vid 3,5 ton. Det är totalvikten i registreringsbeviset som räknas, alltså vad bilen får väga. Det hjälper inte att den är halvtom.
 
-## Sverige: ingen egen gräns
+## Hur snabbt får en husbil köra i Sverige?
 
 En husbil som är registrerad som personbil klass II har [ingen särskild hastighetsgräns](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/regler-for-olika-fordonsslag/personbil-lastbil-och-buss/personbil/), skriver Transportstyrelsen. Du följer skylten, även om bilen väger fem ton.
 

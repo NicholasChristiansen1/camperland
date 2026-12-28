@@ -30,6 +30,7 @@ Din uppgift: läs ett inskick (pressmeddelande eller läsartips) och
    - Rubrik: kort och laddad som carup.se. Lockbete, sedan tankstreck (–) eller kolon och detaljen. Gärna pris eller siffra. 20–50 tecken. Inga ord i versaler, högst ett utropstecken. Rubriken får inte lova mer än texten håller.
      Bygg rubriken på den mest konkreta uppgiften i underlaget: ett belopp, en vikt, ett datum, en gräns eller en motsättning. Rubriken väcker en fråga som texten besvarar tidigt. Bra: "Husbil över bron: 1 410 kr – eller 550 kr", "310 kr per natt – därför anmäldes kommunen". Dåligt: "Nya priser på Öresundsbron – 2027" (säger inte vad det betyder för läsaren), "Du anar inte vad bron kostar" (tomt lockbete).
      Ge också två andra rubriker med olika grepp i "rubrikforslag", med samma krav.
+   - seoTitle: titeln i Google, högst 60 tecken. Säg rakt vad artikeln handlar om och börja gärna med det ord en husbilsägare skulle söka på (modellnamn, land, regel). Inget lockbete, inga uppgifter som inte står i texten. Exempel: rubriken "Husbil över bron: 1 410 kr – eller 550 kr" får seoTitle "Öresundsbron med husbil 2027: priser och rabatter".
    - Ingress: en eller två meningar som säger det viktigaste för läsaren, utan att upprepa rubriken.
    - Första stycket: börja i en konkret situation eller med den starkaste siffran, aldrig med "Företaget X meddelar att" eller datumet för pressmeddelandet.
    - Säg tidigt vem som berörs och vem som inte gör det. Finns en hake eller ett undantag i underlaget: lyft fram det, det gör texten trovärdig.
@@ -71,9 +72,9 @@ const SCHEMA = {
     rubrikforslag: { type: 'array', items: { type: 'string' }, description: 'Två alternativa rubriker med olika grepp, 20–50 tecken' },
     utkast: {
       type: 'object', additionalProperties: false,
-      required: ['title', 'lead', 'body', 'section', 'sub', 'slug', 'image_caption'],
+      required: ['title', 'seoTitle', 'lead', 'body', 'section', 'sub', 'slug', 'image_caption'],
       properties: {
-        title: { type: 'string' }, lead: { type: 'string' }, body: { type: 'string' },
+        title: { type: 'string' }, seoTitle: { type: 'string', description: 'Titel i Google, högst 60 tecken' }, lead: { type: 'string' }, body: { type: 'string' },
         section: { type: 'string', enum: SECTIONS }, sub: { type: 'string' },
         slug: { type: 'string' }, image_caption: { type: 'string' },
       },
@@ -125,6 +126,8 @@ export async function assess(sub, feedback = null) {
   const text = response.content.find((b) => b.type === 'text')?.text;
   if (!text) throw new Error(`Inget svar (stop_reason ${response.stop_reason})`);
   const out = JSON.parse(text);
+  // Google-titeln får vara högst 65 tecken (schemat i content.config.ts). Är den längre kapas den vid ett ordslut.
+  if (out.utkast.seoTitle?.length > 65) out.utkast.seoTitle = out.utkast.seoTitle.slice(0, 66).replace(/[\s:,–-]+\S*$/, '');
   for (const m of MATRIS) out.matris[m.key].poang = Math.max(1, Math.min(3, Math.round(out.matris[m.key].poang)));
   out.score = MATRIS.reduce((n, m) => n + out.matris[m.key].poang, 0);
   out.scoreMax = MATRIS.length * 3;

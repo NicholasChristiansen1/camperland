@@ -1,5 +1,6 @@
 ---
 title: "Solceller på taket – så mycket ström ger de"
+seoTitle: "Solceller på husbil: så mycket ström ger de"
 lead: "I juni kan en enda panel nästan driva kylen. I december räcker den knappt till mobilen. Så räknar du ut vad solen ger på just ditt tak."
 date: "2026-12-25T09:00:00+01:00"
 section: "teknik"

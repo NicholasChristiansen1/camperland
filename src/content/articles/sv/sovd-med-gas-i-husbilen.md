@@ -1,5 +1,6 @@
 ---
 title: "Sövd med gas i husbilen? – läkarnas svar"
+seoTitle: "Sömngas i husbil: kan tjuvar söva dig med gas?"
 lead: "Historien om tjuvar som sprutar in sömngas dyker upp gång på gång. Det brittiska narkosläkarförbundet är inte imponerat."
 date: "2027-01-11T15:00:00+01:00"
 section: "resor"

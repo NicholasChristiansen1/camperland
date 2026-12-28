@@ -1,5 +1,6 @@
 ---
 title: "Gasol i husbilen – fem saker att ha koll på"
+seoTitle: "Gasol i husbil: fem kontroller för säkerheten"
 lead: "Den farligaste risken med gasol är inte att det brinner. Den varken syns eller luktar. Här är fem kontroller som tar några minuter."
 date: "2026-12-25T18:00:00+01:00"
 section: "teknik"

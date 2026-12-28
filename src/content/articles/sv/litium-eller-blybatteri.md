@@ -1,5 +1,6 @@
 ---
 title: "Litium eller bly? – så väljer du fritidsbatteri"
+seoTitle: "Litium eller bly? Välj rätt fritidsbatteri till husbilen"
 lead: "Hundra amperetimmar är inte alltid hundra amperetimmar. Så mycket ström får du ut på riktigt, och så vet du om det dyrare batteriet är värt pengarna för dig."
 date: "2026-12-27T09:00:00+01:00"
 section: "teknik"

@@ -1,5 +1,6 @@
 ---
 title: "Fler ställplatser på väg – tyska kommuner får stöd"
+seoTitle: "Ställplatser i Tyskland: fler kommuner får hjälp att bygga"
 lead: "Tyskland har redan 5 500 ställplatser. Nu vill husbilsbranschen få fler kommuner att bygga, och hjälper dem med argumenten."
 date: "2026-12-19T09:00:00+01:00"
 section: "resor"

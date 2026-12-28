@@ -1,5 +1,6 @@
 ---
 title: "Allemansrätten gäller inte – här får husbilen stå"
+seoTitle: "Fricamping med husbil i Sverige: här får du stå"
 lead: "Tältet får stå i skogen över natten, men inte husbilen. Så hittar du en laglig plats utan att gissa."
 date: "2026-12-21T11:40:00+01:00"
 section: "lagar"

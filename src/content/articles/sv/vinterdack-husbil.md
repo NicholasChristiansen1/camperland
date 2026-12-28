@@ -1,5 +1,6 @@
 ---
 title: "Vinterdäck på husbilen – 3 mm räcker inte alltid"
+seoTitle: "Vinterdäck på husbil: regler och mönsterdjup"
 lead: "Väger husbilen mer än 3 500 kilo kräver Sverige djupare mönster än på en vanlig bil. Så läser du däcken innan du kör norrut eller mot Alperna."
 date: "2026-12-30T09:00:00+01:00"
 section: "lagar"
@@ -49,3 +50,5 @@ Mät trycket innan varje längre resa. En fullastad husbil behöver ofta mer luf
 ## Öva med kedjorna hemma
 
 Ska du till fjällen eller Alperna? Köp kedjor som passar din däckdimension och lägg på dem en gång på uppfarten. Det är ett dåligt tillfälle att läsa bruksanvisningen när du redan sitter fast i en backe.
+
+Ska du sova i bilen också? Läs vår guide om [husbil på vintern](/resor/vintercamping-myter-och-fakta).

@@ -1,5 +1,6 @@
 ---
 title: "Sova gratis i Tyskland – stolen kan bli dyr"
+seoTitle: "Fricamping i Tyskland: får du sova gratis i husbilen?"
 lead: "En natt vid vägen går ofta bra. Men ställer du ut campingstolen har du bytt regler, och då kan det bli böter."
 date: "2027-01-10T15:00:00+01:00"
 section: "lagar"

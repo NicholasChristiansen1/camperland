@@ -1,5 +1,6 @@
 ---
 title: "Ställplats eller camping – så väljer du rätt"
+seoTitle: "Ställplats eller camping? Skillnaden för husbil"
 lead: "En natt på väg söderut eller en vecka vid badet? Svaret avgör var du ska ställa husbilen, och vad du får för pengarna."
 date: "2026-12-21T10:55:00+01:00"
 section: "nyborjarskolan"
@@ -26,7 +27,7 @@ Alla ställplatser följer inte de kraven. En kan ligga i en gästhamn med dusch
 
 ## Campingen: några dagar och mer plats
 
-På campingen hyr du en tomt. Där kan du oftast ta fram bord, stolar och markis. På en ställplats är det inte alltid tillåtet, så läs skylten först. Servicehus, disk och tvätt finns nära, och ofta en lekplats.
+På campingen hyr du en tomt. Där kan du oftast ta fram bord, stolar och markis. [På en ställplats](/nyborjarskolan/stallplats-etikett) är det inte alltid tillåtet, så läs skylten först. Servicehus, disk och tvätt finns nära, och ofta en lekplats.
 
 **Bra för dig som**
 

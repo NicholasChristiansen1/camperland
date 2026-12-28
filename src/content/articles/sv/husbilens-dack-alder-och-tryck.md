@@ -1,5 +1,6 @@
 ---
 title: "Fint mönster men farligt – kolla däckens ålder"
+seoTitle: "Däck till husbil: ålder, lufttryck och när du ska byta"
 lead: "Husbilsdäck blir ofta gamla långt innan de blir slitna. Fyra siffror på däcksidan avslöjar hur det står till med dina."
 date: "2027-01-07T19:00:00+01:00"
 section: "gor-det-sjalv"

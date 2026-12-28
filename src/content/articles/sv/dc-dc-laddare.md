@@ -1,5 +1,6 @@
 ---
 title: "Batteriet laddas inte – lösningen: DC/DC-laddare"
+seoTitle: "DC/DC-laddare i husbilen: när behövs den?"
 lead: "Du har kört i fyra timmar och ändå är bodelsbatteriet halvtomt. Felet kan vara att bilen är för smart."
 date: "2026-12-19T11:10:00+01:00"
 section: "teknik"
@@ -34,7 +35,7 @@ Händer nästan ingenting kan laddningen vara för svag. Det kan också bero på
 ## När brukar den behövas?
 
 - När bilen har smart generator och batteriet aldrig blir fullt av körning
-- När du byter till litium, som kan dra så mycket ström att generatorn överbelastas
+- När du byter till [litium](/teknik/litium-eller-blybatteri), som kan dra så mycket ström att generatorn överbelastas
 - När kabeln mellan batterierna är lång och spänningen sjunker på vägen
 
 ## Så mycket laddar den

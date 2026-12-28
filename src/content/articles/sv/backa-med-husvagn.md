@@ -1,5 +1,6 @@
 ---
 title: "Backa med husvagn – tricket som gör det lätt"
+seoTitle: "Backa med husvagn: så gör du, steg för steg"
 lead: "Flytta handen till rattens nederkant. Då går vagnen åt samma håll som handen, och hjärnan slipper tänka baklänges."
 date: "2027-01-12T09:00:00+01:00"
 section: "nyborjarskolan"
@@ -48,7 +49,7 @@ Medhjälparen ska stå så att du alltid ser personen i spegeln, aldrig bakom va
 - Backa in från förarsidan.
 - Backa in från passagerarsidan, som är svårast.
 
-En kort vagn reagerar snabbare än en lång. Byter du vagn behöver du öva igen.
+En kort vagn reagerar snabbare än en lång. Byter du vagn behöver du öva igen. Kontrollera också [kultrycket](/nyborjarskolan/kultryck-husvagn) innan du kör ut på vägen.
 
 ## Mover: köp dig fri
 

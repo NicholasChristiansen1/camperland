@@ -1,5 +1,6 @@
 ---
 title: "Husbil över bron: 1 410 kr – eller 550 kr"
+seoTitle: "Öresundsbron med husbil 2027: priser och rabatter"
 lead: "Från nyår blir det dyrare att ta husbilen över Öresundsbron. Men priset beror mest på hur du betalar, och skillnaden är 860 kronor per resa."
 date: "2026-12-29T07:00:00+01:00"
 section: "resor"

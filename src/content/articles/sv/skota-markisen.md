@@ -1,5 +1,6 @@
 ---
 title: "Markisen – så håller den i många år"
+seoTitle: "Markis på husbilen: skötsel, vind och regn"
 lead: "Den tål sol, men inte mycket annat. En enda vindby eller en vattenpöl i duken räcker för att förstöra den."
 date: "2027-03-15T09:00:00+01:00"
 section: "gor-det-sjalv"

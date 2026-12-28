@@ -1,5 +1,6 @@
 ---
 title: "Packlistan för husbilen – 35 saker du glömmer"
+seoTitle: "Packlista för husbil: 35 saker som är lätta att glömma"
 lead: "Det är sällan tältstolarna som glöms. Det är adaptern, slangkopplingen och reservsäkringen. Här är listan att bocka av innan första resan."
 date: "2026-12-24T09:00:00+01:00"
 section: "nyborjarskolan"
@@ -27,7 +28,7 @@ Rulla alltid ut hela kabeln. En upprullad kabel kan bli varm när du värmer på
 - Slang som är godkänd för dricksvatten
 - Kopplingar till kranar i flera storlekar
 - Vattenkanna för platser där slangen inte når
-- Vätska eller påsar till toalettkassetten
+- Vätska eller påsar till [toalettkassetten](/nyborjarskolan/tomma-toalettkassett)
 - Gummihandskar som bara används vid tömning
 - Toalettpapper som löses upp lätt
 

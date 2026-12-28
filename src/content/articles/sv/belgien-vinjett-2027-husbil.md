@@ -1,5 +1,6 @@
 ---
 title: "Belgien vill ha vinjett – 101 kronor för ett dygn"
+seoTitle: "Vinjett i Belgien 2027: pris och regler för husbil"
 lead: "Den gratis genvägen till Frankrike försvinner. Från den 1 maj ska husbilar på högst 3,5 ton betala i Belgien, men de tunga verkar slippa."
 date: "2027-01-07T11:00:00+01:00"
 section: "resor"

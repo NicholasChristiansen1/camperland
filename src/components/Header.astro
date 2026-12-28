@@ -1,8 +1,9 @@
 ---
-import { sections, sectionKeys, sectionPath, pagePath, homePath, t, type Lang, type SectionKey } from '../i18n/config';
+import { liveSections } from '../lib/articles';
+import { sections, sectionPath, pagePath, homePath, t, type Lang, type SectionKey } from '../i18n/config';
 interface Props { lang: Lang; current?: SectionKey }
 const { lang, current } = Astro.props;
-const menu = sectionKeys.filter((k) => sections[k].inMenu);
+const menu = (await liveSections(lang)).filter((k) => sections[k].inMenu);
 ---
 <header class="site-header">
   <div class="wrap bar">

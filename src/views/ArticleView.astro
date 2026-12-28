@@ -6,7 +6,7 @@ import Feed from '../components/Feed.astro';
 import AdSlot from '../components/AdSlot.astro';
 import Newsletter from '../components/Newsletter.astro';
 import { site } from '../site.config';
-import { getArticles, articlePath, fmtDate, langOf, type Article } from '../lib/articles';
+import { getArticles, relatedTo, articlePath, fmtDate, langOf, type Article } from '../lib/articles';
 import { getCollection } from 'astro:content';
 import { sections, t, type SectionKey } from '../i18n/config';
 interface Props { article: Article }
@@ -14,7 +14,8 @@ const { article } = Astro.props;
 const lang = langOf(article);
 const { Content } = await render(article);
 const all = await getArticles(lang);
-const more = all.filter((a) => a.id !== article.id).slice(0, 12);
+const related = relatedTo(article, all, 4);
+const more = all.filter((a) => a.id !== article.id && !related.includes(a)).slice(0, 12);
 const d = article.data;
 const url = new URL(articlePath(article), Astro.site).toString();
 const alternates = d.translationKey
@@ -32,7 +33,7 @@ import { readMinutes } from '../lib/reportage';
 import '../styles/reportage.css';
 const isReportage = d.section === 'reportage';
 ---
-<Base lang={lang} title={d.title} description={d.lead} current={d.section as SectionKey} image={d.image} type="article" alternates={alternates}>
+<Base lang={lang} title={d.title} seoTitle={d.seoTitle} description={d.lead} current={d.section as SectionKey} image={d.image} type="article" alternates={alternates}>
   <AdSlot pos="top" lang={lang} />
   <div class="grid">
     <div>
@@ -51,6 +52,12 @@ const isReportage = d.section === 'reportage';
         )}
         <div class="body"><Content /></div>
         {d.source && <p class="meta" style="border:0">{t(lang, 'article.source')}: {d.sourceUrl ? <a href={d.sourceUrl} rel="nofollow noopener">{d.source}</a> : d.source}</p>}
+        {related.length > 0 && (
+          <nav class="related" aria-label={t(lang, 'article.related')}>
+            <h2>{t(lang, 'article.related')}</h2>
+            <ul>{related.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ul>
+          </nav>
+        )}
         <a class="share" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">{t(lang, 'article.share')}</a>
         {lang === 'sv' && site.facebook && (
           <aside class="follow">

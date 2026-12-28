@@ -1,5 +1,6 @@
 ---
 title: "185 blir 91 kronor – norsk vägtull halveras"
+seoTitle: "Vägtull på E39 i Norge halveras 2027: pris för husbil"
 lead: "Från nyår blir det billigare att köra husbil längs norska sydkusten. Men sänkningen gäller bara ett halvår, och på andra håll i landet höjs priserna."
 date: "2026-12-31T07:00:00+01:00"
 section: "resor"

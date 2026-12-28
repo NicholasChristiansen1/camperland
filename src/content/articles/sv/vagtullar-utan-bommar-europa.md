@@ -1,5 +1,6 @@
 ---
 title: "Ingen bom, ändå räkning – vägtullen som lurar dig"
+seoTitle: "Vägtull utan bommar i Europa: så betalar du med husbil"
 lead: "I Frankrike har du 72 timmar på dig att betala, trots att ingen stoppar dig. Så klarar du vägtullarna med husbil."
 date: "2027-01-09T15:00:00+01:00"
 section: "lagar"

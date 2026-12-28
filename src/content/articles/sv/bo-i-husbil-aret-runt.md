@@ -1,5 +1,6 @@
 ---
 title: "Bo i husbilen året runt – var är du skriven?"
+seoTitle: "Bo i husbil året runt: folkbokföring, post och försäkring"
 lead: "Säg upp lägenheten, köp en husbil och åk. Drömmen är enkel. Det är Skatteverket, posten och försäkringarna som är krångliga."
 date: "2027-01-03T15:00:00+01:00"
 section: "nyborjarskolan"

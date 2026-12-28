@@ -1,5 +1,6 @@
 ---
 title: "Dyr diesel? – 8 sätt att sänka förbrukningen"
+seoTitle: "Husbilens bränsleförbrukning: 8 sätt att sänka den"
 lead: "Sänk farten med tio kilometer i timmen och spara 10 till 20 liter på 200 mil. Och det är bara det första rådet."
 date: "2027-01-08T09:00:00+01:00"
 section: "teknik"

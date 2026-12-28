@@ -1,5 +1,6 @@
 ---
 title: "Vardagsbil och camper – för cirka 515 000 kr"
+seoTitle: "Yucon Switch: campervan på Renault Trafic, upp till 7 säten"
 lead: "Yucon Switch ska klara skolskjuts på fredagen och camping på lördagen. Men diskbänken och de tre extra sätena kostar mer."
 date: "2027-01-06T11:00:00+01:00"
 section: "nyheter"
@@ -26,7 +27,7 @@ Yucon Switch bygger på Renault Trafic och kostar från cirka 515 000 kronor (4
 - **Sovplatser:** två
 - **Kylskåp:** 27 liter
 
-Höjden är viktig. Många parkeringshus stoppar allt över två meter, och där brukar en vanlig plåtis få vända. Mät ändå din egen bil innan du kör ner, för takräcke och däck kan göra den högre.
+Höjden är viktig. Många parkeringshus stoppar allt över två meter, och där brukar en [vanlig plåtis](/kopguider/campervan-eller-husbil) få vända. Mät ändå din egen bil innan du kör ner, för takräcke och däck kan göra den högre.
 
 ## Köket sitter i bakluckan
 

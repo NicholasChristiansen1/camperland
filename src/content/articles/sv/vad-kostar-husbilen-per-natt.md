@@ -1,5 +1,6 @@
 ---
 title: "Husbil – vad kostar en natt egentligen?"
+seoTitle: "Vad kostar det att ha husbil? Räkna per år och natt"
 lead: "Ställplatsen kostar några hundralappar. Räknar du in allt annat blir summan en helt annan. Så räknar du på din egen husbil."
 date: "2027-01-04T15:00:00+01:00"
 section: "kopguider"
@@ -33,6 +34,8 @@ Tre dieselbilar, räknade med Transportstyrelsens och Skatteverkets regler:
 De två sista är våra egna uträkningar efter [formeln för koldioxid](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/skatter-och-avgifter/fordonsskatt/skattens-storlek/). Din egen summa står på skattebeskedet.
 
 Nya husbilar slipper sedan februari 2025 den förhöjda skatten de första tre åren, den som kallas malus. Samtidigt [ändrades regeln för avställning](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2025/nyare-husbilar-far-sankt-fordonsskatt/). Husbilen måste vara avställd i minst 15 dygn för att du ska slippa skatt för tiden.
+
+De flesta husvagnar är däremot [skattefria](/lagar-och-regler/husvagnen-skattefri).
 
 Till skatten kommer en registeravgift. Den höjs till [80 kronor](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/klart-med-nya-avgifter-fran-2027) vid årsskiftet.
 

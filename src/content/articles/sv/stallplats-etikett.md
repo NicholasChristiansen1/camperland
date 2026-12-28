@@ -1,5 +1,6 @@
 ---
 title: "Första natten på ställplats – 9 oskrivna regler"
+seoTitle: "Regler på ställplats: 9 saker att tänka på med husbil"
 lead: "Bordet ute, grannen tätt inpå och motorn på tomgång klockan sex. Så blir du inte den som alla på ställplatsen pratar om."
 date: "2026-12-26T15:00:00+01:00"
 section: "nyborjarskolan"

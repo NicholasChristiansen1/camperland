@@ -1,8 +1,10 @@
 ---
-import { sections, sectionKeys, sectionPath, pagePath, t, type Lang } from '../i18n/config';
+import { liveSections } from '../lib/articles';
+import { sections, sectionPath, pagePath, t, type Lang } from '../i18n/config';
 import { site } from '../site.config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
+const live = await liveSections(lang);
 ---
 <footer class="site-footer">
   <div class="wrap cols">
@@ -12,7 +14,7 @@ const { lang } = Astro.props;
     </div>
     <div>
       <h3>{t(lang, 'nav.more')}</h3>
-      <ul>{sectionKeys.map((k) => <li><a href={sectionPath(lang, k)}>{sections[k].label[lang]}</a></li>)}</ul>
+      <ul>{live.map((k) => <li><a href={sectionPath(lang, k)}>{sections[k].label[lang]}</a></li>)}</ul>
     </div>
     <div>
       <h3>Kontakt</h3>
