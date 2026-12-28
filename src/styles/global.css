@@ -81,6 +81,11 @@ img { max-width: 100%; height: auto; display: block; }
 .notice { background: #fff4e0; border-left: 4px solid #e69a00; padding: 10px 14px; font-size: 14px; margin: 0 0 18px; }
 .share { display: inline-block; margin-top: 20px; background: #1877f2; color: #fff; padding: 8px 14px; border-radius: 4px; font-weight: 700; font-size: 14px; }
 .share:hover { color: #fff; opacity: .9; }
+.related { margin: 28px 0 20px; padding-top: 14px; border-top: 3px solid var(--brand); }
+.related h2 { margin: 0 0 8px; font-size: 20px; }
+.related ul { margin: 0; padding: 0; list-style: none; }
+.related li { padding: 8px 0; border-bottom: 1px solid var(--border, #e5e5e5); }
+.related a { font-weight: 700; }
 .follow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 20px; padding: 16px; background: var(--soft); border-left: 4px solid #1877f2; }
 .follow p { margin: 0; flex: 1 1 260px; }
 .follow a { background: #1877f2; color: #fff; padding: 10px 16px; border-radius: 4px; font-weight: 700; white-space: nowrap; }

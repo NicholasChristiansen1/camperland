@@ -1,5 +1,6 @@
 ---
 title: "Husbil på gatan – så länge får den stå"
+seoTitle: "Parkera husbil på gatan: så länge får den stå"
 lead: "Ett dygn i taget, sedan ska den flyttas. Men helgen räknas inte, och en avställd husbil kan sätta dig i en knepig sits."
 date: "2026-12-30T15:00:00+01:00"
 section: "lagar"

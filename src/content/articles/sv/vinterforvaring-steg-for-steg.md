@@ -1,5 +1,6 @@
 ---
 title: "Ställ av husbilen rätt – checklistan för vintern"
+seoTitle: "Vinterförvaring av husbil: checklista steg för steg"
 lead: "Har du inte hunnit än? Börja med vattnet, och gör det i dag. Resten av checklistan kan du ta i lugn takt, och den kan spara dig en dyr vår."
 date: "2026-12-21T11:45:00+01:00"
 section: "gor-det-sjalv"
@@ -26,7 +27,7 @@ Många bilar har en frostskyddsventil som öppnar själv. På Trumas vanliga mod
 
 ## 2. Töm toaletten
 
-Töm kassetten, skölj och låt den torka. Töm också spolvattnet, om toaletten har en egen tank.
+[Töm kassetten](/nyborjarskolan/tomma-toalettkassett), skölj och låt den torka. Töm också spolvattnet, om toaletten har en egen tank.
 
 ## 3. Ladda batterierna fullt
 
@@ -57,3 +58,5 @@ Ska bilen stå länge kan du slippa fordonsskatt genom att ställa av den hos Tr
 ## Titta till den
 
 Gå en runda i januari och en i mars. Lyft på dynorna, känn i hörnen och lukta. En liten läcka är billig i januari och dyr i april.
+
+Vill du hellre köra i vinter? Läs vår guide om [husbil på vintern](/resor/vintercamping-myter-och-fakta).

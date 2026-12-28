@@ -43,6 +43,7 @@ ${status}
 <form method="post">
 <input type="hidden" name="id" value="${esc(sub.id)}"><input type="hidden" name="t" value="${t}">
 <label for="title">Rubrik <span class="cnt" id="tc"></span></label><input id="title" name="title" value="${esc(a.title)}" maxlength="80" required>${sub.ai.rubrikforslag?.length ? `<p class="muted" style="margin:4px 0 0">Andra förslag: ${sub.ai.rubrikforslag.map(esc).join(' · ')}</p>` : ''}
+<label for="seoTitle">Titel i Google (högst 60 tecken, tomt = rubriken)</label><input id="seoTitle" name="seoTitle" value="${esc(a.seoTitle ?? '')}" maxlength="65">
 <label for="lead">Ingress</label><textarea id="lead" name="lead" required>${esc(a.lead)}</textarea>
 <label for="body">Brödtext (markdown)</label><textarea id="body" name="body" required>${esc(a.body)}</textarea>
 <label for="section">Vinjett</label><select id="section" name="section">${SECTIONS.map((s) => `<option${s === a.section ? ' selected' : ''}>${s}</option>`).join('')}</select>
@@ -83,7 +84,7 @@ export async function POST(request) {
   if (!existing) { const base = slug; let n = 2; while (all.some((x) => x.slug === slug)) slug = `${base}-${n++}`; }
   const publishAt = existing?.publishAt ?? nextSlot(all.map((x) => x.publishAt)).toISOString();
   const art = {
-    id: sub.id, slug, title, lead, body, section, sub: str('sub', 60), publishAt,
+    id: sub.id, slug, title, seoTitle: str('seoTitle', 65) || undefined, lead, body, section, sub: str('sub', 60), publishAt,
     image, imageAlt: str('imageAlt', 300) || title, imageCredit,
     source: sub.type === 'redaktion' ? sub.company : sub.type === 'press' ? `Pressmeddelande från ${sub.company || sub.name}` : 'Läsartips',
     sourceUrl: sub.link || undefined,

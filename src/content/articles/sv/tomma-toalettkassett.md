@@ -1,5 +1,6 @@
 ---
 title: "Tömma toakassetten – så slipper du lukten"
+seoTitle: "Tömma toalettkassetten i husbil: steg för steg"
 lead: "Ingen skaffar husbil för att få tömma toaletten. Men med rätt handgrepp går det snabbt, utan stänk och med betydligt mindre lukt."
 date: "2026-12-26T09:00:00+01:00"
 section: "nyborjarskolan"

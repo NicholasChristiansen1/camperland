@@ -1,5 +1,6 @@
 ---
 title: "Plåtis, alkov, tjänstevikt – ordlistan du behöver"
+seoTitle: "Husbilsordlista: plåtis, alkov, tjänstevikt och mer"
 lead: "Säljaren säger halvintegrerad, grannen talar om gråvatten och papperen om maximilast. Här är orden, och varför de spelar roll för dig."
 date: "2026-12-19T11:20:00+01:00"
 section: "nyborjarskolan"
@@ -14,7 +15,7 @@ Du behöver inte kunna allt. Men den som förstår de här orden ställer bättr
 
 ## Olika sorters husbil
 
-**Plåtis eller campervan:** en ombyggd skåpbil. Smal och smidig, men med mindre plats.
+**[Plåtis eller campervan](/kopguider/campervan-eller-husbil):** en ombyggd skåpbil. Smal och smidig, men med mindre plats.
 
 **Halvintegrerad:** skåpbilens hytt är kvar, men bodelen är byggd för sig.
 
@@ -24,7 +25,7 @@ Du behöver inte kunna allt. Men den som förstår de här orden ställer bättr
 
 **Chassi:** bilen under husbilen, till exempel Fiat Ducato eller Mercedes Sprinter. Avgör vilken verkstad som kan serva motorn.
 
-**Vinterbonad:** gjord för kyla, men ordet används olika. Fråga om vattentankar och rör är skyddade mot frost.
+**[Vinterbonad](/resor/vintercamping-myter-och-fakta):** gjord för kyla, men ordet används olika. Fråga om vattentankar och rör är skyddade mot frost.
 
 ## Vikterna
 
@@ -54,11 +55,11 @@ Du behöver inte kunna allt. Men den som förstår de här orden ställer bättr
 
 **Gråvatten:** det som rinner ut från disk och dusch. Ska tömmas på en tömningsplats, inte på marken.
 
-**Kassettoalett:** toalett med en tank som du drar ut från utsidan. Töms på en tömningsplats.
+**[Kassettoalett](/nyborjarskolan/tomma-toalettkassett):** toalett med en tank som du drar ut från utsidan. Töms på en tömningsplats.
 
 ## Att stanna över natten
 
-**Ställplats:** en plats för husbilar att stå kortare tid, ofta enklare än en camping.
+**Ställplats:** en plats för husbilar att stå kortare tid, ofta [enklare än en camping](/nyborjarskolan/stallplats-eller-camping).
 
 **Fricamping:** att sova på andra ställen än ställplats och camping. Kan vara lagligt på en parkering, men [aldrig med stöd av allemansrätten](/lagar-och-regler/fricamping-och-allemansratten).
 

@@ -1,5 +1,6 @@
 ---
 title: "Första mässan 2027 – 1 200 fordon i Stuttgart"
+seoTitle: "CMT 2027 i Stuttgart: datum och camping för husbil"
 lead: "CMT öppnar den 16 januari. Nytt för i år är en husbilscamping inne i staden, med gratis buss till mässan."
 date: "2026-12-19T07:30:00+01:00"
 section: "massor"

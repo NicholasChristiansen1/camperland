@@ -1,5 +1,6 @@
 ---
 title: "Vårstart – 10 kontroller efter vinterförvaringen"
+seoTitle: "Vårkontroll av husbilen: 10 punkter efter vintern"
 lead: "Börja med papperen, inte med tvättsvampen. En missad besiktning stoppar resan snabbare än ett dött batteri."
 date: "2027-03-01T09:00:00+01:00"
 section: "gor-det-sjalv"

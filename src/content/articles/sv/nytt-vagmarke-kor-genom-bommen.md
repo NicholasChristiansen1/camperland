@@ -1,5 +1,6 @@
 ---
 title: "Nytt vägmärke: kör genom bommen"
+seoTitle: "Nytt vägmärke vid järnväg: kör genom bommen"
 lead: "Fastnar du mellan bommarna ska du köra rakt igenom dem. Från den 5 januari får rådet en egen skylt."
 date: "2026-12-20T13:35:00+01:00"
 section: "lagar"

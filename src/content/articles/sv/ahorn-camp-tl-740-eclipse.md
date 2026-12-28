@@ -1,5 +1,6 @@
 ---
 title: "Ahorn Camp TL 740 – 7,5 meter för cirka 750 000 kr"
+seoTitle: "Ahorn Camp TL 740: husbil för cirka 750 000 kronor"
 lead: "Två enkelsängar och ett badrum som går att göra till ett eget rum. Men räkna på vikten innan du faller för priset."
 date: "2026-12-19T08:00:00+01:00"
 section: "nyheter"

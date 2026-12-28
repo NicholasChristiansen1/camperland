@@ -33,11 +33,34 @@ export const sections: Record<SectionKey, SectionDef> = {
 };
 
 // Kort presentation som visas överst på vinjettsidan
-export const sectionIntro: Partial<Record<SectionKey, Record<Lang, string>>> = {
+export const sectionIntro: Partial<Record<SectionKey, Partial<Record<Lang, string>>>> = {
+  nyheter: { sv: 'Nya husbilar, priser, återkallelser och branschnyheter. Vi skriver om det som påverkar dig som äger eller drömmer om en husbil, husvagn eller campervan.' },
+  prylar: { sv: 'Tillbehör och utrustning som gör skillnad på resan. Här läser du vad som är värt pengarna och vad du kan lämna hemma.' },
+  kopguider: { sv: 'Ska du köpa, sälja eller hyra husbil? Guiderna hjälper dig att välja storlek, räkna på kostnaden och hitta felen innan du skriver på.' },
+  resor: { sv: 'Ställplatser, vägtullar, färjor och regler i länderna dit svenska husbilar åker. Läs på innan du kör.' },
+  teknik: { sv: 'El, gasol, värme och ventilation i husbil och husvagn. Vi förklarar hur det fungerar och vad du ska välja.' },
+  'gor-det-sjalv': { sv: 'Underhåll och reparationer som du klarar själv. Steg för steg, och med besked om när du ska ringa en verkstad.' },
+  nyborjarskolan: { sv: 'Ny med husbil, husvagn eller campervan? Börja här. Vi går igenom orden, vikterna, första natten och allt som andra tar för givet.' },
+  lagar: { sv: 'Körkort, vikter, skatt, parkering och trafikregler för husbil och husvagn, i Sverige och utomlands. Med länkar till källorna.' },
+  massor: { sv: 'Mässor och evenemang för dig som gillar husbil och husvagn. Datum, nyheter och tips inför besöket.' },
+  statistik: { sv: 'Hur många husbilar säljs, och åt vilket håll pekar kurvan? Siffror från Sverige och Europa, förklarade på vanlig svenska.' },
   reportage: {
     sv: 'Människorna bakom ratten. Vi träffar husbilsägare, byggare, ställplatsvärdar och andra som lever med och av husbilen, och låter dem berätta.',
     de: 'Die Menschen hinter dem Steuer. Wir treffen Wohnmobilbesitzer, Selbstausbauer und Stellplatzbetreiber und lassen sie erzählen.',
   },
+};
+// Titel och beskrivning i Google för vinjettsidorna. Saknas en vinjett används namnet och den allmänna beskrivningen.
+export const sectionSeo: Partial<Record<SectionKey, Partial<Record<Lang, string>>>> = {
+  nyheter: { sv: 'Husbilsnyheter: nya modeller, priser och återkallelser' },
+  prylar: { sv: 'Tillbehör till husbil, husvagn och campervan' },
+  kopguider: { sv: 'Köpa husbil: guider om val, kostnad och begagnat' },
+  resor: { sv: 'Resa med husbil: ställplatser, vägtullar och resmål' },
+  teknik: { sv: 'Teknik i husbilen: el, gasol, värme och ventilation' },
+  'gor-det-sjalv': { sv: 'Sköta och laga husbilen själv: guider steg för steg' },
+  nyborjarskolan: { sv: 'Husbil för nybörjare: guider som får dig i gång' },
+  lagar: { sv: 'Regler för husbil: körkort, vikt, skatt och parkering' },
+  massor: { sv: 'Husbilsmässor: datum, nyheter och tips' },
+  statistik: { sv: 'Statistik om husbilar i Sverige och Europa' },
 };
 export const sectionKeys = Object.keys(sections) as SectionKey[];
 
@@ -55,6 +78,7 @@ export const ui = {
     'article.source': 'Källa',
     'article.example': 'Exempelartikel',
     'article.more': 'Fler nyheter',
+    'article.related': 'Läs också',
     'article.share': 'Dela på Facebook',
     'ad.label': 'Annons',
     'day.today': 'Idag',
@@ -79,6 +103,7 @@ export const ui = {
     'article.source': 'Quelle',
     'article.example': 'Beispielartikel',
     'article.more': 'Weitere Meldungen',
+    'article.related': 'Lesen Sie auch',
     'article.share': 'Auf Facebook teilen',
     'ad.label': 'Anzeige',
     'day.today': 'Heute',

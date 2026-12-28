@@ -1,5 +1,6 @@
 ---
 title: "Stoppa tjuven – sju sätt att skydda husbilen"
+seoTitle: "Stöldskydd för husbil: sju sätt att stoppa tjuven"
 lead: "Färre husbilar stjäls i Sverige, men fyra av tio kommer aldrig tillbaka. Så gör du din till det sämsta valet på parkeringen."
 date: "2026-12-19T10:00:00+01:00"
 section: "prylar"

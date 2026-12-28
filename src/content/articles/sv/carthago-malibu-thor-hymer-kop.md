@@ -1,5 +1,6 @@
 ---
 title: "Carthago kan få ny ägare – Hymers ägare vill köpa"
+seoTitle: "Carthago och Malibu kan köpas av Hymers ägare Thor"
 lead: "Husbilsjätten Thor vill ta över Carthago och Malibu. Då hamnar de i samma familj som Hymer och Dethleffs."
 date: "2027-01-02T07:00:00+01:00"
 section: "nyheter"

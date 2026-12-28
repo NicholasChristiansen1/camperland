@@ -1,5 +1,6 @@
 ---
 title: "Dieselskatten 2027 – 1 150 kr mer på semestern"
+seoTitle: "Dieselskatten 2027: så mycket dyrare blir husbilsresan"
 lead: "Höjningen den 1 januari märks knappt. Det som svider är att sommarens låga skatt är borta när du ska ut på nästa semester."
 date: "2027-01-01T07:00:00+01:00"
 section: "nyheter"

@@ -1,5 +1,6 @@
 ---
 title: "Kylen kyler dåligt? – felsök innan du ringer"
+seoTitle: "Kylen i husbilen kyler dåligt: så felsöker du"
 lead: "Smöret rinner och verkstaden har tre veckors kö. Börja med fem kontroller som du gör själv, utan verktyg."
 date: "2027-01-07T09:00:00+01:00"
 section: "gor-det-sjalv"

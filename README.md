@@ -33,6 +33,7 @@ Skapa `src/content/articles/sv/<adress>.md`:
 ```markdown
 ---
 title: "Rubrik i carup-stil – max 140 tecken"
+seoTitle: "Titel i Google, högst 60 tecken, med ordet folk söker på"
 lead: "Ingressen, en eller två meningar."
 date: "2026-12-18T09:40:00+01:00"
 section: "nyheter"          # se sections i src/i18n/config.ts

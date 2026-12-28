@@ -1,5 +1,6 @@
 ---
 title: "Laga mat i husbilen – 10 smarta knep"
+seoTitle: "Laga mat i husbil: 10 knep för litet kök"
 lead: "Två lågor, en skärbräda och kö till diskhon. Med lite planering blir det god mat ändå, utan att bilen luktar lök i morgon."
 date: "2027-01-11T09:00:00+01:00"
 section: "nyborjarskolan"

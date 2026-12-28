@@ -1,5 +1,6 @@
 ---
 title: "Danska vägavgiften från 3,5 ton – gäller husbil?"
+seoTitle: "Vägavgift i Danmark 2027: gäller den husbil över 3,5 ton?"
 lead: "Den 5 januari sänker Danmark gränsen för sin vägavgift från 12 till 3,5 ton. Äger du en tung husbil kan du ändå andas ut, med ett undantag att kontrollera."
 date: "2026-12-30T11:00:00+01:00"
 section: "lagar"

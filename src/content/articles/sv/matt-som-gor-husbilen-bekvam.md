@@ -1,5 +1,6 @@
 ---
 title: "Ta med måttbandet – fem mått som avgör komforten"
+seoTitle: "Mått i husbilen: takhöjd, säng och dusch att kontrollera"
 lead: "Tio centimeter till taket eller tårna mot väggen? Det syns inte på bilderna, men det känns varje kväll."
 date: "2026-12-19T10:30:00+01:00"
 section: "kopguider"

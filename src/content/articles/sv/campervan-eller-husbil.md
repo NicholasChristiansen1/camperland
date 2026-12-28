@@ -1,5 +1,6 @@
 ---
 title: "Plåtis eller husbil – så väljer du rätt storlek"
+seoTitle: "Campervan eller husbil? Skillnader i mått, vikt och plats"
 lead: "Nästan en och en halv meter skiljer dem åt på vägen. Men det är inte alltid den stora som får lasta mest."
 date: "2026-12-19T09:45:00+01:00"
 section: "kopguider"
@@ -10,7 +11,7 @@ imageAlt: "Campingbilar på en parkering med snöklädda alptoppar bakom"
 imageCredit: "Paolo Bici / Unsplash"
 ---
 
-En plåtis är en ombyggd skåpbil. En traditionell husbil har ett eget karosseri bakom hytten. Skillnaden märks när du parkerar, duschar och packar.
+En campervan, eller plåtis, är en ombyggd skåpbil. En traditionell husbil har ett eget karosseri bakom hytten. Skillnaden märks när du parkerar, duschar och packar.
 
 ## Två bilar från samma märke
 
@@ -34,13 +35,13 @@ Vi har jämfört två modeller från tyska Carado, båda med totalvikten 3 500 k
 - Färskvatten: 122 liter
 - Tjänstevikt: 2 911 kilo
 
-## Det som förvånar
+## Campervan eller husbil: vem får lasta mest?
 
 Plåtisen har 744 kilo kvar att lasta, och husbilen 589. Den som är liten utanpå får alltså ta med mer i vikt. Problemet är platsen: i en plåtis tar det slut på skåp innan det tar slut på kilon. I en större husbil är det ofta tvärtom.
 
 T447 är en stor husbil, och det finns kortare. Skillnaden blir då mindre på längden, men räkna på samma sätt. Siffrorna gäller utan tillval. Tjänstevikten kan också skilja mellan två likadana bilar, så fråga alltid om den bil du tittar på.
 
-## Välj plåtis om
+## Välj campervan om
 
 - ni oftast är två
 - ni vill in i städer och på smala vägar

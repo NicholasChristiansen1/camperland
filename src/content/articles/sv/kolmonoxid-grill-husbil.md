@@ -1,5 +1,6 @@
 ---
 title: "Grillen ser släckt ut – men kan vara livsfarlig"
+seoTitle: "Kolmonoxid i husbil och förtält: faran med grillen"
 lead: "Regnet kommer och någon lyfter in grillen i förtältet. Det är ett av campinglivets farligaste misstag."
 date: "2027-01-10T19:00:00+01:00"
 section: "teknik"

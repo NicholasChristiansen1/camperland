@@ -1,5 +1,6 @@
 ---
 title: "Sova i bilen i Danmark – ja, men lämna bordet inne"
+seoTitle: "Sova i husbil i Danmark: det här får du göra"
 lead: "Du får vila i husbilen på en vanlig parkering. Men skogen, stranden och campingbordet är en annan sak."
 date: "2027-01-11T19:00:00+01:00"
 section: "lagar"

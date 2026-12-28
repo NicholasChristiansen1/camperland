@@ -1,5 +1,6 @@
 ---
 title: "Imma varje morgon – så stoppar du kondensen"
+seoTitle: "Kondens i husbilen: så slipper du imma på morgonen"
 lead: "Två personer kan avge en halv liter vatten på en natt. Frågan är bara om det hamnar utanför bilen eller i din madrass."
 date: "2026-12-19T11:15:00+01:00"
 section: "teknik"

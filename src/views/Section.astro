@@ -5,14 +5,16 @@ import Sidebar from '../components/Sidebar.astro';
 import AdSlot from '../components/AdSlot.astro';
 import ReportageList from '../components/ReportageList.astro';
 import { getArticles } from '../lib/articles';
-import { sections, sectionIntro, t, type Lang, type SectionKey } from '../i18n/config';
+import { sections, sectionIntro, sectionSeo, t, type Lang, type SectionKey } from '../i18n/config';
 interface Props { lang: Lang; section: SectionKey }
 const { lang, section } = Astro.props;
 const all = await getArticles(lang);
 const items = all.filter((a) => a.data.section === section);
 const def = sections[section];
+// Tomma vinjetter (inga items) får noindex och syns inte i menyn eller sajtkartan förrän de har en artikel.
+const intro = sectionIntro[section]?.[lang];
 ---
-<Base lang={lang} title={def.label[lang]} current={section}>
+<Base lang={lang} title={def.label[lang]} seoTitle={sectionSeo[section]?.[lang]} description={intro} noindex={!items.length} current={section}>
   <AdSlot pos="top" lang={lang} />
   <div class="grid">
     <div>
@@ -20,7 +22,7 @@ const def = sections[section];
         <h1>{def.label[lang]}</h1>
         {def.subs && <div class="subs">{def.subs[lang].map((s) => <span>{s}</span>)}</div>}
       </div>
-      {sectionIntro[section] && <p class="section-intro">{sectionIntro[section]![lang]}</p>}
+      {intro && <p class="section-intro">{intro}</p>}
       {!items.length ? <p>{t(lang, 'empty.section')}</p>
         : section === 'reportage' ? <ReportageList lang={lang} items={items} />
         : <Feed lang={lang} items={items} showSection={false} />}

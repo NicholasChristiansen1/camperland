@@ -53,6 +53,7 @@ if (cmd === 'list') {
   const fm = [
     '---',
     `title: ${q(u.title)}`,
+    u.seoTitle && `seoTitle: ${q(u.seoTitle)}`,
     `lead: ${q(u.lead)}`,
     `date: ${q(now.toISOString())}`,
     `section: ${q(u.section)}`,

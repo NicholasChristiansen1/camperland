@@ -1,5 +1,6 @@
 ---
 title: "4,25 ton på B-körkort – Sverige har inte bestämt"
+seoTitle: "Husbil på 4,25 ton med B-körkort: vad gäller i Sverige?"
 lead: "EU öppnar för tyngre husbilar på B-körkort. Men svenska husbilsägare får vänta, och ett svenskt förslag dröjer till sommaren 2027."
 date: "2026-12-19T08:30:00+01:00"
 section: "lagar"

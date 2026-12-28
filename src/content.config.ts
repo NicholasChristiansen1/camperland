@@ -27,7 +27,7 @@ const loader: Loader = {
         const id = `sv/${a.slug}`;
         if (ctx.store.has(id)) continue; // en markdown-fil med samma adress vinner
         const data = await ctx.parseData({ id, data: {
-          title: a.title, lead: a.lead, date: a.publishAt, updated: a.updatedAt, section: a.section, sub: a.sub || undefined,
+          title: a.title, seoTitle: a.seoTitle || undefined, lead: a.lead, date: a.publishAt, updated: a.updatedAt, section: a.section, sub: a.sub || undefined,
           image: a.image, imageAlt: a.imageAlt, imageCredit: a.imageCredit, source: a.source, sourceUrl: a.sourceUrl,
           translationKey: a.slug, inskick: a.id,
         } });
@@ -43,6 +43,9 @@ const articles = defineCollection({
   loader,
   schema: z.object({
     title: z.string().max(140),
+    // Titel i Google och i webbläsarfliken: säger vad artikeln handlar om med ord som folk söker på.
+    // Rubriken på sajten och Facebook är fortfarande title. Saknas fältet används title.
+    seoTitle: z.string().max(65).optional(),
     lead: z.string(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),

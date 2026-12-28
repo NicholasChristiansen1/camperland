@@ -1,5 +1,6 @@
 ---
 title: "Internet i husbilen – router, antenn eller mobil?"
+seoTitle: "Internet i husbilen: router, antenn eller mobil?"
 lead: "Två timmar film varje kväll kan äta över 40 gigabyte på en vecka. Så väljer du uppkoppling utan att betala för mycket."
 date: "2027-01-10T09:00:00+01:00"
 section: "teknik"

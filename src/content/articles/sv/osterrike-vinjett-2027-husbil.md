@@ -1,5 +1,6 @@
 ---
 title: "Vinjetten du köpt – gäller först om 18 dagar"
+seoTitle: "Vinjett i Österrike 2027: så köper du rätt för husbil"
 lead: "Österrike har slopat klistermärket på rutan. Köper du fel digital vinjett på väg till skidorten kör du utan giltig vägavgift."
 date: "2026-12-30T07:00:00+01:00"
 section: "resor"

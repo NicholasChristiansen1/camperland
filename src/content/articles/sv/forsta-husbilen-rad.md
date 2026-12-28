@@ -1,5 +1,6 @@
 ---
 title: "Första husbilen – undvik de här misstagen"
+seoTitle: "Husbil för nybörjare: fem misstag när du köper din första"
 lead: "Snyggast i hallen är inte alltid bäst på vägen. Fem misstag är lätta att göra, och alla går att undvika innan du skriver på."
 date: "2026-12-21T11:44:00+01:00"
 section: "kopguider"
@@ -10,6 +11,8 @@ image: "/bilder/forsta-husbilen-rad.jpg"
 imageAlt: "Halvintegrerad husbil parkerad vid en utsiktsplats i bergen"
 imageCredit: "Sjoerd Verhelst / Unsplash"
 ---
+
+Den bästa husbilen för nybörjare är den som passar helgerna, inte drömresan. Räkna på vikten, prova på riktigt och få alla löften på papper.
 
 Du kliver in, sätter dig i soffan och ser semestern framför dig. Det är precis då du ska ta fram papper och penna.
 
@@ -27,7 +30,7 @@ Passagerare, cyklar, markis och packning ska rymmas i resten. Be därför sälja
 
 ## 3. Du provar inte på riktigt
 
-Ta av skorna och lägg dig i sängen, båda två. Ställ dig i duschen. Sätt dig på toaletten med dörren stängd. Låtsas laga middag medan någon annan ska förbi. Tio minuter räcker för att märka det du annars irriterar dig på i åratal.
+Ta av skorna och lägg dig i sängen, båda två. Ställ dig i duschen. Sätt dig på toaletten med dörren stängd. Låtsas laga middag medan någon annan ska förbi. Tio minuter räcker för att märka det du annars irriterar dig på i åratal. Ta gärna med måttbandet: [fem mått avgör komforten](/kopguider/matt-som-gor-husbilen-bekvam).
 
 ## 4. Du glömmer allt runt köpet
 
@@ -39,6 +42,6 @@ Priset på skylten är början. Skriv upp försäkring, skatt, besiktning, servi
 
 Är husbilen begagnad ska du också begära ett fukttest från en verkstad. En skada i väggen syns sällan i en utställningshall.
 
-## Hyr en vecka först
+## Nybörjare? Hyr en vecka först
 
 Hyr en husbil av samma typ, gärna när vädret är dåligt. Det kostar en slant, men mindre än att byta husbil efter ett år. Efter fyra regndagar vet ni om sittgruppen är stor nog. Vår [checklista för den som hyr](/kopguider/hyra-husbil-checklista) visar vad du ska titta efter i avtalet.

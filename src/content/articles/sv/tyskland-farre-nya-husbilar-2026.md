@@ -1,5 +1,6 @@
 ---
 title: "Tyskarna köper färre husbilar – minus 8,1 procent"
+seoTitle: "Nya husbilar i Tyskland 2026: försäljningen minskar"
 lead: "Europas största husbilsmarknad bromsar in medan den svenska växer. För dig som funderar på att köpa i Tyskland kan det vara goda nyheter."
 date: "2026-12-19T07:00:00+01:00"
 section: "statistik"
