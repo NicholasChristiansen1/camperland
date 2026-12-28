@@ -2,7 +2,7 @@
 title: "Pristak i Tyskland – tanka inte vid Autobahn"
 seoTitle: "Dieselpris i Tyskland 2027: så fungerar pristaket"
 lead: "Från den 6 januari bestämmer Tyskland hur dyr dieseln får bli. Men vid motorvägen får macken ta upp till 35 cent mer litern."
-date: "2027-01-05T07:00:00+01:00"
+date: "2027-01-05T13:00:00+01:00"
 section: "resor"
 sub: "Tyskland"
 source: "ADAC, tyska regeringen"
