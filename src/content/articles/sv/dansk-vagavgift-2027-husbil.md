@@ -13,11 +13,11 @@ imageAlt: "Hög hängbro över vatten under mulen himmel"
 imageCredit: "Manuel Keller / Unsplash"
 ---
 
-Står det 4 200 kilo i registreringsbeviset och ska du genom Danmark i vinter? Då har du kanske hört att det blir avgift per kilometer. Det blir det, men för den som kör gods.
+Står det 4 200 kilo i registreringsbeviset och ska du genom Danmark i vinter? Då har du kanske hört att det blir avgift per kilometer. Det blir det, men för den som kör gods.
 
 ## Det här ändras den 5 januari
 
-I dag betalar lastbilar på minst 12 ton avgift för varje kilometer på många danska vägar. Från den 5 januari 2027 gäller det från 3 501 kilo. Ungefär 6 000 fler danska lastbilar berörs, enligt [Sund & Bælt](https://via.ritzau.dk/pressemeddelelse/15367334/nu-udvides-vejafgiften-til-flere-lastbiler?lang=da), som sköter systemet.
+I dag betalar lastbilar på minst 12 ton avgift för varje kilometer på många danska vägar. Från den 5 januari 2027 gäller det från 3 501 kilo. Ungefär 6 000 fler danska lastbilar berörs, enligt [Sund & Bælt](https://via.ritzau.dk/pressemeddelelse/15367334/nu-udvides-vejafgiften-til-flere-lastbiler?lang=da), som sköter systemet.
 
 Avgiften gäller [fordon för godstransport](https://motorst.dk/nyt-til-virksomheder/nye-regler-paa-motoromraadet-fra-2027). Även privat godstransport räknas numera, enligt danska Motorstyrelsen.
 
@@ -25,7 +25,7 @@ Avgiften gäller [fordon för godstransport](https://motorst.dk/nyt-til-virksomh
 
 En vanlig husbil är registrerad som personbil och byggd för boende, inte för gods. Husbilar i fordonskategori M1 omfattas normalt inte, skriver norska [Bobilverden](https://bobilverden.no/slapp-av-det-gjelder-ikke-deg/) efter att det danska folketinget sagt ja till ändringen den 18 december.
 
-Det gäller även om husbilen väger mer än 3 500 kilo.
+Det gäller även om husbilen väger mer än 3 500 kilo.
 
 ## Undantaget: husbilen som är en lastbil
 
