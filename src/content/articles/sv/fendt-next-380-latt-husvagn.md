@@ -9,8 +9,8 @@ sourceUrl: "https://presse.fendt-caravan.com/pressreleases/die-next-erfolgsgesch
 translationKey: "fendt-next-380-latt-husvagn"
 draft: true
 image: "/bilder/fendt-next-380-latt-husvagn.jpg"
-imageAlt: "Två husvagnar på en gräsplan i kvällsljus"
-imageCredit: "Loes Klinker / Unsplash"
+imageAlt: "Sittgruppen i husvagnen Next 380 med grå dynor och gula kuddar"
+imageCredit: "Fendt-Caravan"
 ---
 
 En ny husvagn för cirka 220 000 kronor (19 550 euro). Så mycket kostar Next 380 i Tyskland, enligt [tillverkaren Fendt-Caravan](https://presse.fendt-caravan.com/pressreleases/die-next-erfolgsgeschichte-geht-in-die-saison-2027-3453558). Den som vill se instegsvagnarna på plats kan göra det på mässan CMT i Stuttgart, som öppnar den 16 januari.
