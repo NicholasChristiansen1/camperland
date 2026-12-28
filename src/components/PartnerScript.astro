@@ -1,0 +1,25 @@
+---
+// Fördelar egna banners på sidans platser: slumpad ordning, varje annons högst en gång per sida.
+---
+<script is:inline>
+  (function () {
+    var today = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Stockholm' });
+    var slots = Array.from(document.querySelectorAll('.partner-slot'));
+    if (!slots.length) return;
+    // På dator syns sidokolumnen först, på mobil ligger den längst ner.
+    if (window.matchMedia('(min-width: 901px)').matches) {
+      slots.sort(function (a, b) { return (b.dataset.pos === 'sidebar') - (a.dataset.pos === 'sidebar'); });
+    }
+    var ids = Array.from(slots[0].querySelectorAll('a'))
+      .filter(function (a) { return a.dataset.from <= today && today <= a.dataset.to; })
+      .map(function (a) { return a.dataset.id; });
+    for (var i = ids.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var x = ids[i]; ids[i] = ids[j]; ids[j] = x;
+    }
+    slots.slice(0, ids.length).forEach(function (slot, n) {
+      slot.querySelectorAll('a').forEach(function (a) { a.hidden = a.dataset.id !== ids[n]; });
+      slot.hidden = false;
+    });
+  })();
+</script>
