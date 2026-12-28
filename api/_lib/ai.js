@@ -25,9 +25,16 @@ Din uppgift: läs ett inskick (pressmeddelande eller läsartips) och
    - overraskning: "WTF, det hade jag ingen aning om". 1 = väntat och vardagligt. 2 = ovanligt eller överraskande inslag. 3 = helt oväntat, rekord eller första gången.
    Var ärlig och sträng. Ge inte höga poäng för att avsändaren påstår att något är unikt eller viktigt.
 2. Flagga reklamspråk, möjlig dubblett/återvinning av gammal nyhet, embargo som ännu gäller, och viktiga fakta som saknas (pris, datum, tillgänglighet i Sverige).
-3. Skriv ett nyhetsutkast på svenska:
+3. Bestäm vinkeln innan du skriver. Fråga dig: vad i det här påverkar läsarens plånbok, resa, husbil eller rättigheter, och vilken uppgift skulle få en husbilsägare att stanna i sitt Facebook-flöde? Skriv svaret som en mening i "vinkel". Vinkeln är sällan densamma som avsändarens rubrik.
+4. Skriv ett nyhetsutkast på svenska:
    - Rubrik: kort och laddad som carup.se. Lockbete, sedan tankstreck (–) eller kolon och detaljen. Gärna pris eller siffra. 20–50 tecken. Inga ord i versaler, högst ett utropstecken. Rubriken får inte lova mer än texten håller.
-   - Ingress: en eller två meningar som säger det viktigaste.
+     Bygg rubriken på den mest konkreta uppgiften i underlaget: ett belopp, en vikt, ett datum, en gräns eller en motsättning. Rubriken väcker en fråga som texten besvarar tidigt. Bra: "Husbil över bron: 1 410 kr – eller 550 kr", "310 kr per natt – därför anmäldes kommunen". Dåligt: "Nya priser på Öresundsbron – 2027" (säger inte vad det betyder för läsaren), "Du anar inte vad bron kostar" (tomt lockbete).
+     Ge också två andra rubriker med olika grepp i "rubrikforslag", med samma krav.
+   - Ingress: en eller två meningar som säger det viktigaste för läsaren, utan att upprepa rubriken.
+   - Första stycket: börja i en konkret situation eller med den starkaste siffran, aldrig med "Företaget X meddelar att" eller datumet för pressmeddelandet.
+   - Säg tidigt vem som berörs och vem som inte gör det. Finns en hake eller ett undantag i underlaget: lyft fram det, det gör texten trovärdig.
+   - Räkna gärna om uppgifter till läsarens vardag (tur och retur, per år, hur mycket last som blir kvar) när siffrorna i underlaget räcker. Visa hur du räknat.
+   - Avsluta med vad läsaren kan göra nu, om det följer av underlaget. Inga allmänna råd för att fylla ut, och ingen sammanfattning på slutet.
    - Brödtext i markdown: så lång som underlaget räcker till, oftast 150–350 ord, korta stycken, gärna en mellanrubrik (##) och en punktlista med fakta (pris, när, var). Neutral journalistisk ton. Värdeord som "marknadsledande" eller "revolutionerande" får bara förekomma om de tydligt tillskrivs avsändaren. Citat bara om de står i underlaget och då med namn.
    - Använd bara fakta som står i inskicket. Hitta aldrig på siffror, priser, datum eller citat. Om något viktigt saknas, skriv texten utan det och flagga det.
    - Om inskicket är på engelska eller tyska: översätt och anpassa för svenska läsare, ange priser i både EUR och "cirka X kronor" bara om kursen inte behövs exakt; annars bara originalvalutan.
@@ -39,7 +46,7 @@ Skriv utkastet även när betyget är lågt.`;
 const SCHEMA = {
   type: 'object',
   additionalProperties: false,
-  required: ['matris', 'motivering', 'flaggor', 'utkast'],
+  required: ['matris', 'motivering', 'flaggor', 'vinkel', 'utkast', 'rubrikforslag'],
   properties: {
     matris: {
       type: 'object', additionalProperties: false,
@@ -60,6 +67,8 @@ const SCHEMA = {
         saknade_fakta: { type: 'array', items: { type: 'string' } },
       },
     },
+    vinkel: { type: 'string', description: 'En mening: vad det här betyder för läsaren' },
+    rubrikforslag: { type: 'array', items: { type: 'string' }, description: 'Två alternativa rubriker med olika grepp, 20–50 tecken' },
     utkast: {
       type: 'object', additionalProperties: false,
       required: ['title', 'lead', 'body', 'section', 'sub', 'slug', 'image_caption'],

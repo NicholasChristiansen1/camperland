@@ -24,6 +24,8 @@ Hantera inskick med `node scripts/inskick.mjs` (kräver `.admin-token.local` med
 - När ägaren säger "publicera inskick <id>": `publish <id>` skriver artikeln och bilden, `npm run build`, committa, pusha, `vercel deploy --prod`, och därefter `notify <id> <url>` så att avsändaren får länken.
 - `reject <id>` – avslå.
 
+AI-skribenten bestämmer först vinkeln (vad ändras för läsaren: plånbok, resa, husbil, rättigheter) och bygger rubriken på den mest konkreta uppgiften. Vinkel och två alternativa rubriker visas i mejlet och på granskningssidan. Reglerna står i `SYSTEM` i `api/_lib/ai.js` och urvalet i `FIND_SYSTEM` i `api/_lib/bevakning.js`.
+
 ## Bevakning, godkännande och schemaläggning (mål: ca 50 artiklar i veckan)
 - `api/bevaka.js` (Vercel Cron 05 UTC, en roterande källgrupp per dag): Claude söker nya nyheter hos förstahandskällor (`KALLOR` i `api/_lib/bevakning.js`: tillverkare, HRF, CIVD, myndigheter, återkallelser, mässor). Konkurrenter är aldrig källor. Varje ny adress hämtas med web_fetch och går som inskick av typen `redaktion` genom samma AI-granskare och 13 regler. Bild krävs inte för `redaktion` (sätt REDAKTION_KRAVER_BILD=1 för att kräva). Tak: BEVAKA_MAX_PER_DAG (standard 2) och AI_DAGSBUDGET_USD (standard 0,10 USD om dagen, räknas i Blob `kostnad/dagar.json`). Ägaren har en liten API-kredit: Sonnet skriver, Haiku gör resten (`api/_lib/claude.js`). Testa aldrig på dyra modeller.
 - Mejlet [Klar för godkännande] har knappen "Granska och godkänn" (`api/granska.js`): ägaren kan ändra rubrik, ingress och text och godkänner med en knapp. Artikeln sparas i Blob (`artiklar/<id>.json`) på nästa lediga publiceringstid.

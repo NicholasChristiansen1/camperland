@@ -42,7 +42,7 @@ export async function GET(request) {
 ${status}
 <form method="post">
 <input type="hidden" name="id" value="${esc(sub.id)}"><input type="hidden" name="t" value="${t}">
-<label for="title">Rubrik <span class="cnt" id="tc"></span></label><input id="title" name="title" value="${esc(a.title)}" maxlength="80" required>
+<label for="title">Rubrik <span class="cnt" id="tc"></span></label><input id="title" name="title" value="${esc(a.title)}" maxlength="80" required>${sub.ai.rubrikforslag?.length ? `<p class="muted" style="margin:4px 0 0">Andra förslag: ${sub.ai.rubrikforslag.map(esc).join(' · ')}</p>` : ''}
 <label for="lead">Ingress</label><textarea id="lead" name="lead" required>${esc(a.lead)}</textarea>
 <label for="body">Brödtext (markdown)</label><textarea id="body" name="body" required>${esc(a.body)}</textarea>
 <label for="section">Vinjett</label><select id="section" name="section">${SECTIONS.map((s) => `<option${s === a.section ? ' selected' : ''}>${s}</option>`).join('')}</select>
