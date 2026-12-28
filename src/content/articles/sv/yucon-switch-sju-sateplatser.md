@@ -7,7 +7,7 @@ sub: "Campervan"
 source: "Yucon"
 sourceUrl: "https://www.yucon.de/en/renault-models/yucon-switch"
 translationKey: "yucon-switch-sju-sateplatser"
-draft: true
+draft: false
 image: "/bilder/yucon-switch-sju-sateplatser.jpg"
 imageAlt: "Röd kastrull på ett campingkök i en öppen baklucka"
 imageCredit: "Erik Fabian / Unsplash"

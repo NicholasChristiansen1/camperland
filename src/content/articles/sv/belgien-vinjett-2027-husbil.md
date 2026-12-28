@@ -7,7 +7,7 @@ sub: "Belgien"
 source: "Bryssels skattemyndighet"
 sourceUrl: "https://be.brussels/en/taxes-finances/taxes/traffic-related-taxes/belgian-road-vignette"
 translationKey: "belgien-vinjett-2027-husbil"
-draft: true
+draft: false
 image: "/bilder/belgien-vinjett-2027-husbil.jpg"
 imageAlt: "Motorväg med bilar och lastbilar i kvällsljus"
 imageCredit: "Vincent Vanden Bossche / Unsplash"

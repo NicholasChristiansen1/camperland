@@ -7,7 +7,7 @@ sub: "Ställplatser"
 source: "Konkurrensverket, riksdagen, Bohusläningen"
 sourceUrl: "https://www.konkurrensverket.se/informationsmaterial/nyhetsarkiv/2026/nya-regler-for-offentlig-och-privat-konkurrens-fran-1-augusti/"
 translationKey: "stallplatser-kommun-ny-lag-2027"
-draft: true
+draft: false
 image: "/bilder/stallplatser-kommun-ny-lag-2027.jpg"
 imageAlt: "Campervan vid en småbåtshamn i vinterlandskap"
 imageCredit: "Lucas Favre / Unsplash"

@@ -7,7 +7,7 @@ sub: "Bränsle"
 source: "Skatteverket"
 sourceUrl: "https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpabransle.4.15532c7b1442f256bae5e56.html"
 translationKey: "dieselskatt-2027-husbil-semester"
-draft: true
+draft: false
 image: "/bilder/dieselskatt-2027-husbil-semester.jpg"
 imageAlt: "Två pumphandtag på en mack, svart för diesel och grönt för bensin"
 imageCredit: "Raymond Okoro / Unsplash"

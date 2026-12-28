@@ -7,7 +7,7 @@ sub: "Österrike"
 source: "ADAC, ÖAMTC"
 sourceUrl: "https://www.oeamtc.at/thema/maut-vignette/die-digitale-vignette-in-oesterreich-25765729"
 translationKey: "osterrike-vinjett-2027-husbil"
-draft: true
+draft: false
 image: "/bilder/osterrike-vinjett-2027-husbil.jpg"
 imageAlt: "Bilar på en motorväg med snöklädda berg i bakgrunden"
 imageCredit: "viktor rejent / Unsplash"

@@ -7,7 +7,7 @@ sub: "Tillverkare"
 source: "Thor Industries"
 sourceUrl: "https://www.stocktitan.net/news/THO/thor-industries-signs-letter-of-intent-to-acquire-european-rv-2ye7po5rnenr.html"
 translationKey: "carthago-malibu-thor-hymer-kop"
-draft: true
+draft: false
 image: "/bilder/carthago-malibu-thor-hymer-kop.jpg"
 imageAlt: "En vit husbil parkerad bland klippor och buskar"
 imageCredit: "Per-Åke Adolfsson / Unsplash"

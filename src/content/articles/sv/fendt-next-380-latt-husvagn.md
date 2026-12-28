@@ -7,7 +7,7 @@ sub: "Husvagn"
 source: "Fendt-Caravan"
 sourceUrl: "https://presse.fendt-caravan.com/pressreleases/die-next-erfolgsgeschichte-geht-in-die-saison-2027-3453558"
 translationKey: "fendt-next-380-latt-husvagn"
-draft: true
+draft: false
 image: "/bilder/fendt-next-380-latt-husvagn.jpg"
 imageAlt: "Sittgruppen i husvagnen Next 380 med grå dynor och gula kuddar"
 imageCredit: "Fendt-Caravan"

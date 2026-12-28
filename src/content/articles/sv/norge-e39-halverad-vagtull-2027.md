@@ -7,7 +7,7 @@ sub: "Norge"
 source: "Ferde"
 sourceUrl: "https://ferde.no/bomanlegg-og-priser/e39-kristiansand-lyngdal"
 translationKey: "norge-e39-halverad-vagtull-2027"
-draft: true
+draft: false
 image: "/bilder/norge-e39-halverad-vagtull-2027.jpg"
 imageAlt: "Landsväg med gul mittlinje vid en hängbro i Norge"
 imageCredit: "Julia Taubitz / Unsplash"

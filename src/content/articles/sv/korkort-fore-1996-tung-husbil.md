@@ -7,7 +7,7 @@ sub: "Körkort"
 source: "Transportstyrelsen, M Sverige"
 sourceUrl: "https://www.transportstyrelsen.se/sv/vagtrafik/korkort/har-korkort/fordon-du-far-kora/overgangsregler-och-havdvunna-rattigheter/"
 translationKey: "korkort-fore-1996-tung-husbil"
-draft: true
+draft: false
 image: "/bilder/korkort-fore-1996-tung-husbil.jpg"
 imageAlt: "Förarplats och sittgrupp i en äldre husbil"
 imageCredit: "Marta Rastovac / Unsplash"

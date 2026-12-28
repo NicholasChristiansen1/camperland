@@ -7,7 +7,7 @@ sub: "Husbil"
 source: "Niesmann Caravaning, PiNCAMP"
 sourceUrl: "https://www.niesmann.de/wohnmobile/marken/concorde/centurion/"
 translationKey: "concorde-centurion-8-miljoner"
-draft: true
+draft: false
 image: "/bilder/concorde-centurion-8-miljoner.jpg"
 imageAlt: "Mörkgrå Mini Cooper parkerad vid en bergsväg"
 imageCredit: "Chandler Cruttenden / Unsplash"

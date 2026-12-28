@@ -7,7 +7,7 @@ sub: "Norge"
 source: "Norska regeringen"
 sourceUrl: "https://www.regjeringen.no/no/tema/naringsliv/reiseliv/besoksbidrag/id3139795/"
 translationKey: "norge-turistskatt-2027-husbil"
-draft: true
+draft: false
 image: "/bilder/norge-turistskatt-2027-husbil.jpg"
 imageAlt: "Röda stugor på klipporna i Lofoten med snöklädda berg bakom"
 imageCredit: "John O'Nolan / Unsplash"

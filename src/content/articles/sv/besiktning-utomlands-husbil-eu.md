@@ -7,7 +7,7 @@ sub: "Besiktning"
 source: "Europaparlamentet, Transportstyrelsen"
 sourceUrl: "https://www.europarl.europa.eu/news/en/press-room/20261130IPR49185/road-safety-deal-to-revise-the-technical-inspections-rules-for-vehicles"
 translationKey: "besiktning-utomlands-husbil-eu"
-draft: true
+draft: false
 image: "/bilder/besiktning-utomlands-husbil-eu.jpg"
 imageAlt: "Tre husbilar parkerade på en klippa vid havet"
 imageCredit: "Willian Justen de Vasconcellos / Unsplash"

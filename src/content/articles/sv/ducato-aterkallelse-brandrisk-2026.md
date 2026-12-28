@@ -7,7 +7,7 @@ sub: "Återkallelser"
 source: "Kraftfahrt-Bundesamt via CamperVans Magazin"
 sourceUrl: "https://www.campervans.de/news-termine/stellantis-rueckruf-ducato-jumper-boxer-movano/"
 translationKey: "ducato-aterkallelse-brandrisk-2026"
-draft: true
+draft: false
 image: "/bilder/ducato-aterkallelse-brandrisk-2026.jpg"
 imageAlt: "Händer med skiftnyckel arbetar i ett motorrum"
 imageCredit: "Christian Buehner / Unsplash"

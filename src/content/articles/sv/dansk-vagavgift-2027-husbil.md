@@ -7,7 +7,7 @@ sub: "Danmark"
 source: "Sund & Bælt, Motorstyrelsen"
 sourceUrl: "https://via.ritzau.dk/pressemeddelelse/15367334/nu-udvides-vejafgiften-til-flere-lastbiler?lang=da"
 translationKey: "dansk-vagavgift-2027-husbil"
-draft: true
+draft: false
 image: "/bilder/dansk-vagavgift-2027-husbil.jpg"
 imageAlt: "Hög hängbro över vatten under mulen himmel"
 imageCredit: "Manuel Keller / Unsplash"

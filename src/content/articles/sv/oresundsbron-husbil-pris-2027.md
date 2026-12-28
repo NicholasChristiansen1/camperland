@@ -7,7 +7,7 @@ sub: "Danmark"
 source: "Øresundsbron, Storebælt"
 sourceUrl: "https://www.oresundsbron.com/da/priser"
 translationKey: "oresundsbron-husbil-pris-2027"
-draft: true
+draft: false
 image: "/bilder/oresundsbron-husbil-pris-2027.jpg"
 imageAlt: "Öresundsbron sedd från vattnet"
 imageCredit: "Julian Hochgesang / Unsplash"
