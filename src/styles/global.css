@@ -81,11 +81,12 @@ img { max-width: 100%; height: auto; display: block; }
 .notice { background: #fff4e0; border-left: 4px solid #e69a00; padding: 10px 14px; font-size: 14px; margin: 0 0 18px; }
 .share { display: inline-block; margin-top: 20px; background: #1877f2; color: #fff; padding: 8px 14px; border-radius: 4px; font-weight: 700; font-size: 14px; }
 .share:hover { color: #fff; opacity: .9; }
-.related { margin: 28px 0 20px; padding-top: 14px; border-top: 3px solid var(--brand); }
-.related h2 { margin: 0 0 8px; font-size: 20px; }
-.related ul { margin: 0; padding: 0; list-style: none; }
-.related li { padding: 8px 0; border-bottom: 1px solid var(--border, #e5e5e5); }
-.related a { font-weight: 700; }
+.next { margin: 28px 0 0; }
+.next .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tips { margin: 26px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; }
+.tips a { display: grid; grid-template-columns: 120px 1fr; gap: 14px; align-items: center; font-weight: 800; font-size: 17px; line-height: 1.25; }
+.tips img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 4px; }
+.tips small { display: block; color: var(--brand); font-size: 12px; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 3px; }
 .follow { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 20px; padding: 16px; background: var(--soft); border-left: 4px solid #1877f2; }
 .follow p { margin: 0; flex: 1 1 260px; }
 .follow a { background: #1877f2; color: #fff; padding: 10px 16px; border-radius: 4px; font-weight: 700; white-space: nowrap; }
@@ -179,7 +180,10 @@ textarea { min-height: 200px; }
 .card img { width: 100%; aspect-ratio: 3/2; object-fit: cover; border-radius: 4px; margin-bottom: 8px; }
 .card h3 { font-size: 17px; line-height: 1.25; font-weight: 800; margin: 4px 0 4px; }
 .card time { font-size: 12px; color: var(--muted); text-transform: capitalize; }
-@media (max-width: 900px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) {
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-tools .cards > :nth-child(3) { display: none; }
+}
 @media (max-width: 600px) {
   .slide img { aspect-ratio: 1/1; }
   .slide-text { padding: 60px 16px 34px; }

@@ -2,6 +2,7 @@
 // Bildspel överst på startsidan: de senaste artiklarna med bild, byter automatiskt
 // var sjätte sekund. Går att svepa på mobil och stega med pilarna. Stannar när
 // läsaren håller muspekaren över eller har valt minskad rörelse.
+import Bild from './Bild.astro';
 import { articlePath, type Article } from '../lib/articles';
 import { sections, type Lang, type SectionKey } from '../i18n/config';
 interface Props { lang: Lang; items: Article[] }
@@ -14,7 +15,7 @@ const next = lang === 'sv' ? 'Nästa' : 'Weiter';
     {items.map((a, i) => (
       <article class="slide" aria-roledescription="bild" aria-label={`${i + 1} / ${items.length}`}>
         <a href={articlePath(a)}>
-          <img src={a.data.image} alt={a.data.imageAlt ?? ''} loading={i === 0 ? 'eager' : 'lazy'} />
+          <Bild src={a.data.image} alt={a.data.imageAlt ?? ''} sizes="(max-width: 900px) 100vw, 780px" eager={i === 0} />
           <div class="slide-text">
             <span class="kicker">{sections[a.data.section as SectionKey].label[lang]}</span>
             <h2>{a.data.title}</h2>

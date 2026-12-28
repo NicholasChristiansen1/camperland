@@ -60,6 +60,8 @@ const articles = defineCollection({
     sourceUrl: z.string().url().optional(),
     // Översättningsnyckel: samma värde på svenska och tyska versionen av en artikel
     translationKey: z.string().optional(),
+    // Räknare eller quiz i artikeln. Visas där texten har <!--verktyg-->, annars efter texten.
+    verktyg: z.enum(['lastvikt', 'slap', 'skatt', 'quiz']).optional(),
     // Platshållare tills riktig besöksstatistik kopplas in
     views: z.number().default(0),
     pick: z.boolean().default(false),
