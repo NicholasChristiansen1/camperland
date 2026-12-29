@@ -42,14 +42,18 @@ async function findInGroup(k, { dagar, max, redanSett, meter }) {
     tools: [{ type: 'web_search_20260318', name: 'web_search', max_uses: 3, blocked_domains: KONKURRENTER }],
     messages: [{ role: 'user', content: `Dagens datum: ${today}. Leta efter nyheter publicerade de senaste ${dagar} dagarna inom området "${k.grupp}": ${k.namn} (t.ex. ${k.domaner}). Gör flera sökningar, på svenska, tyska och engelska, och titta i nyhetsrum och pressarkiv.\n\nDe här adresserna har vi redan, ta inte med dem:\n${redanSett.slice(-150).join('\n') || '(inga)'}\n\nAvsluta med enbart ett JSON-objekt i ett \`\`\`json-block: {"nyheter": [{"url": "förstahandskällans adress", "kalla": "organisationens eller företagets namn", "titel": "kort beskrivning på svenska", "publicerad": "ÅÅÅÅ-MM-DD", "varfor": "en mening: vad ändras för läsaren, gärna med siffran", "vikt": 1-3}]}. Högst ${max} nyheter. Hittar du inget, svara med en tom lista.` }],
   }, meter);
-  return (tail(text)?.nyheter ?? []).map((n) => ({ ...n, grupp: k.grupp }));
+  let parsed = null, fel = '';
+  try { parsed = tail(text); } catch (e) { fel = e.message; }
+  // Spara hela svaret (även nyheter som sorteras bort senare) så att en tom bevakning går att förklara.
+  (meter.raa ??= []).push({ grupp: k.grupp, fel, alla: parsed?.nyheter ?? null, svar: text.slice(-3000) });
+  return (parsed?.nyheter ?? []).map((n) => ({ ...n, grupp: k.grupp }));
 }
 
 // Två källgrupper per körning, roterande per dag, så att kostnaden hålls nere men alla grupper täcks varannan–var fjärde dag.
 export async function findCandidates({ dagar = 2, max = 15, redanSett = [], meter = {}, grupper = 1 } = {}) {
   const day = Math.floor(Date.now() / 864e5);
   const picks = Array.from({ length: Math.min(grupper, KALLOR.length) }, (_, i) => KALLOR[(day * grupper + i) % KALLOR.length]);
-  const res = await Promise.all(picks.map((k) => findInGroup(k, { dagar, max, redanSett, meter }).catch((e) => { console.error('bevakning', k.grupp, e.message); return []; })));
+  const res = await Promise.all(picks.map((k) => findInGroup(k, { dagar, max, redanSett, meter }).catch((e) => { console.error('bevakning', k.grupp, e.message); (meter.raa ??= []).push({ grupp: k.grupp, fel: e.message }); return []; })));
   return res.flat()
     .filter((n) => /^https?:\/\//.test(n?.url) && !KONKURRENTER.some((d) => n.url.includes(d)) && (Number(n.vikt) || 2) >= 2)
     .sort((a, b) => (Number(b.vikt) || 1) - (Number(a.vikt) || 1))

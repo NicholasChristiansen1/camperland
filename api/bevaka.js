@@ -45,7 +45,7 @@ export async function runWatch({ dagar = 2, max } = {}) {
   seen.dagar = { ...Object.fromEntries(Object.entries(seen.dagar ?? {}).slice(-14)), [today]: used + picked.length };
   await saveSeen(seen);
   // Spara vad körningen hittade, så att det går att se varför inget kom fram (Hobby-planen sparar inga gamla loggar).
-  await put('bevakning/senaste.json', JSON.stringify({ at: new Date().toISOString(), dagar, usd: meter.usd, hittade: candidates.map((c) => ({ url: c.url, titel: c.titel, publicerad: c.publicerad, vikt: c.vikt, grupp: c.grupp })), valda: picked.map((p) => p.url) }, null, 1), { access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true }).catch((e) => console.error('senaste', e.message));
+  await put('bevakning/senaste.json', JSON.stringify({ at: new Date().toISOString(), dagar, usd: meter.usd, hittade: candidates.map((c) => ({ url: c.url, titel: c.titel, publicerad: c.publicerad, vikt: c.vikt, grupp: c.grupp })), valda: picked.map((p) => p.url), raa: meter.raa ?? [] }, null, 1), { access: 'private', contentType: 'application/json', addRandomSuffix: false, allowOverwrite: true }).catch((e) => console.error('senaste', e.message));
   const H = { authorization: `Bearer ${process.env.ADMIN_TOKEN}`, 'content-type': 'application/json' };
   const started = await Promise.all(picked.map((p) => fetch(`${SITE}/api/admin`, { method: 'POST', headers: H, body: JSON.stringify({ action: 'redaktion', url: p.url, kalla: p.kalla, titel: p.titel, publicerad: p.publicerad }) }).then((r) => r.ok).catch(() => false)));
   return { usd: meter.usd, found: candidates.length, started: started.filter(Boolean).length, items: picked.map((p) => `${p.kalla}: ${p.titel}`) };
