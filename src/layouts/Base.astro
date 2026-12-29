@@ -3,7 +3,7 @@ import '../styles/global.css';
 import '../styles/bakgrund.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { site, landskap } from '../site.config';
+import { site } from '../site.config';
 import { t, type Lang, type SectionKey } from '../i18n/config';
 interface Props {
   lang: Lang; title?: string; seoTitle?: string; noindex?: boolean; description?: string; current?: SectionKey;
@@ -12,8 +12,6 @@ interface Props {
 const { lang, title, seoTitle, noindex = false, description = t(lang, 'site.description'), current, image, type = 'website', alternates = [] } = Astro.props;
 const fullTitle = seoTitle ?? (title ? `${title} | camperland` : `camperland – ${t(lang, 'site.tagline')}`);
 // build.format 'file' ger .html i sökvägen, men sajten visas utan (cleanUrls i vercel.json).
-const bg = landskap[site.landskap];
-const bgStil = `--landskap:url(/bakgrund/${bg.fil});--landskap-mobil:url(/bakgrund/${bg.mobil});--landskap-farg:${bg.farg};--landskap-hojd:${bg.hojd}`;
 const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/', Astro.site);
 ---
 <!doctype html>
@@ -54,7 +52,7 @@ const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') ||
     </script>
   </head>
   <body>
-    <div class="landskap" style={bgStil} aria-hidden="true"></div>
+    <div class="landskap" aria-hidden="true"></div>
     <Header lang={lang} current={current} />
     <main class="wrap"><slot /></main>
     <Footer lang={lang} />
