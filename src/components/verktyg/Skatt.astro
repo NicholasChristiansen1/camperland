@@ -1,0 +1,41 @@
+---
+// Ungefärlig fordonsskatt för husbil registrerad som personbil. Räknas i webbläsaren, inget sparas.
+---
+<section class="vt" data-skatt aria-label="Räkna ut skatten på husbilen">
+  <h2>Räkna ut skatten</h2>
+  <div class="vt-rad">
+    <label>Först i trafik <select data-f="period">
+      <option value="fore-2011">Före 2011</option>
+      <option value="2011-2018">2011–juni 2018</option>
+      <option value="efter-2018" selected>Från juli 2018</option>
+    </select></label>
+    <label>Bränsle <select data-f="bransle"><option value="diesel">Diesel</option><option value="bensin">Bensin</option></select></label>
+    <label>Fordonsår <span class="hint">årsmodell</span><input type="number" inputmode="numeric" min="1950" max="2027" value="2021" data-f="ar" /></label>
+    <label data-visa="co2">Koldioxid, g/km <span class="hint">blandad körning</span><input type="number" inputmode="numeric" min="0" value="250" data-f="co2" /></label>
+    <label data-visa="vikt" hidden>Totalvikt, kg <span class="hint">&nbsp;</span><input type="number" inputmode="numeric" min="0" value="3500" data-f="vikt" /></label>
+  </div>
+  <p class="vt-svar ja" role="status" data-svar></p>
+  <p class="vt-not">Gäller husbil som är registrerad som personbil. Registeravgiften på 80 kronor tillkommer. Svaret är ungefärligt.</p>
+</section>
+<script>
+  import { husbilsskatt, type SkattIn } from '../../lib/rakna';
+  const fmt = (n: number) => n.toLocaleString('sv-SE');
+  for (const root of document.querySelectorAll<HTMLElement>('[data-skatt]')) {
+    const el = (f: string) => root.querySelector<HTMLInputElement | HTMLSelectElement>(`[data-f="${f}"]`)!;
+    const svar = root.querySelector<HTMLElement>('[data-svar]')!;
+    const rita = () => {
+      const period = el('period').value as SkattIn['period'];
+      root.querySelector<HTMLElement>('[data-visa="co2"]')!.hidden = period === 'fore-2011';
+      root.querySelector<HTMLElement>('[data-visa="vikt"]')!.hidden = period !== 'fore-2011';
+      const kr = husbilsskatt({
+        period, bransle: el('bransle').value as SkattIn['bransle'], fordonsar: Number(el('ar').value) || 0,
+        co2: Number(el('co2').value) || 0, vikt: Number(el('vikt').value) || 0,
+      });
+      svar.textContent = kr === 0
+        ? 'Skattefri. Husbilen är 30 år eller äldre, om den inte används i yrkesmässig trafik.'
+        : `Ungefär ${fmt(kr)} kronor om året, eller ${fmt(Math.round(kr / 12))} kronor i månaden.`;
+    };
+    root.addEventListener('input', rita);
+    rita();
+  }
+</script>

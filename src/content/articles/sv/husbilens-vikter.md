@@ -6,6 +6,7 @@ date: "2027-01-02T09:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vikter"
 translationKey: "husbilens-vikter"
+verktyg: "lastvikt"
 image: "/bilder/husbilens-vikter.jpg"
 imageAlt: "Husbil uppställd på ett bildäck på en färja"
 imageCredit: "Julia Taubitz / Unsplash"
@@ -38,6 +39,8 @@ Vi hittar på en husbil med totalvikten 3 500 kilo och tjänstevikten 3 000 kilo
 Summan blir 420 kilo. Då återstår 80 kilo, och ingen har handlat till grillen än.
 
 Kontrollera hur din tillverkare har räknat vattnet. Ingår bara en liten mängd i tjänstevikten måste du lägga till resten. En liter vatten väger ett kilo.
+
+<!--verktyg-->
 
 ## Väg bilen på riktigt
 

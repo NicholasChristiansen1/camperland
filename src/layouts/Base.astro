@@ -36,6 +36,19 @@ const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') ||
     )}
     {/* Vercel Web Analytics: cookiefri besöksstatistik. Aktiveras under Analytics i Vercel-projektet. */}
     <script defer src="/_vercel/insights/script.js"></script>
+    {/* Hur många stannar 30 och 60 sekunder? Räknar bara tid då sidan syns. Skickas som en sidvisning av
+        /matt/30-sekunder och /matt/60-sekunder, utan cookies och utan att något sparas hos läsaren. */}
+    <script is:inline>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      (function () {
+        var s = 0, t = setInterval(function () {
+          if (document.hidden) return;
+          s++;
+          if (s === 30 || s === 60) window.va('pageview', { path: '/matt/' + s + '-sekunder' });
+          if (s === 60) clearInterval(t);
+        }, 1000);
+      })();
+    </script>
   </head>
   <body>
     <Header lang={lang} current={current} />

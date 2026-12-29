@@ -1,0 +1,41 @@
+---
+// Tio frågor med facit direkt. Inget sparas. Länken "Läs mer" visas bara när artikeln är publicerad.
+import { getArticles, articlePath, slugOf } from '../../lib/articles';
+import { fragor } from '../../lib/quiz';
+const live = new Map((await getArticles('sv')).map((a) => [slugOf(a), articlePath(a)]));
+---
+<section class="vt quiz" data-quiz aria-label="Quiz">
+  {fragor.map((q, i) => (
+    <fieldset data-ratt={q.ratt}>
+      <legend>{i + 1}. {q.fraga}</legend>
+      <div class="quiz-svar">{q.svar.map((s, k) => <button type="button" data-k={k}>{s}</button>)}</div>
+      <p class="quiz-facit" role="status" hidden>
+        <strong data-dom></strong> {q.facit}{live.has(q.slug) && <> <a href={live.get(q.slug)}>Läs mer</a></>}
+      </p>
+    </fieldset>
+  ))}
+  <p class="vt-svar" role="status" data-resultat>0 av {fragor.length} besvarade</p>
+  <p class="vt-not">Vi sparar inte dina svar.</p>
+</section>
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-quiz]')) {
+    const alla = [...root.querySelectorAll<HTMLFieldSetElement>('fieldset')];
+    const resultat = root.querySelector<HTMLElement>('[data-resultat]')!;
+    let klara = 0, ratt = 0;
+    for (const f of alla) {
+      const knappar = [...f.querySelectorAll<HTMLButtonElement>('button')];
+      const r = Number(f.dataset.ratt);
+      knappar.forEach((b, k) => b.addEventListener('click', () => {
+        knappar.forEach((x, j) => { x.disabled = true; if (j === r) x.classList.add('ja'); });
+        if (k !== r) b.classList.add('nej'); else ratt++;
+        klara++;
+        f.querySelector<HTMLElement>('[data-dom]')!.textContent = k === r ? 'Rätt!' : 'Fel.';
+        f.querySelector<HTMLElement>('.quiz-facit')!.hidden = false;
+        resultat.textContent = klara < alla.length
+          ? `${ratt} rätt av ${klara} besvarade`
+          : `${ratt} av ${alla.length} rätt. ${ratt >= 8 ? 'Godkänt!' : 'Inte godkänt än. Läs på och försök igen.'}`;
+        resultat.classList.toggle('ja', klara === alla.length && ratt >= 8);
+      }));
+    }
+  }
+</script>

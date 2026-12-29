@@ -1,0 +1,29 @@
+/* Räknare och quiz i artiklarna */
+.vt { background: var(--soft); border-top: 3px solid var(--brand); padding: 16px; margin: 24px 0; }
+.vt h2 { margin: 0 0 4px; font-size: 22px; font-weight: 900; }
+.vt-intro { margin: 0 0 8px; }
+.vt-rad { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 4px 12px; align-items: end; }
+.vt-rad label { margin: 6px 0; }
+.vt-rad label[hidden] { display: none; }
+.vt-rad .hint { display: block; font-size: 13px; }
+.vt input, .vt select { display: block; width: 100%; margin-top: 4px; padding: 10px; border: 1px solid #bbb; border-radius: 4px; font: inherit; font-size: 17px; font-weight: 400; background: #fff; }
+.vt-matare { height: 14px; background: #ddd; border-radius: 7px; overflow: hidden; margin: 14px 0 0; }
+.vt-matare span { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+.vt-matare .nara { background: #e69a00; }
+.vt-matare .nej { background: var(--brand); }
+.vt-svar { margin: 12px 0 0; padding: 12px 14px; background: #fff; border-left: 4px solid #999; font-size: 18px; font-weight: 700; line-height: 1.35; }
+.vt-svar:empty { display: none; }
+.vt-svar.ja { border-color: var(--accent); }
+.vt-svar.nara { border-color: #e69a00; }
+.vt-svar.nej { border-color: var(--brand); }
+.vt-not { margin: 10px 0 0; font-size: 14px; color: #555; }
+.quiz fieldset { background: #fff; margin: 0 0 14px; }
+.quiz legend { float: left; width: 100%; padding: 0; margin-bottom: 10px; font-size: 18px; line-height: 1.3; }
+.quiz-svar { clear: both; display: grid; gap: 8px; }
+.quiz-svar button { font: inherit; font-size: 16px; text-align: left; padding: 11px 12px; border: 1px solid #bbb; border-radius: 4px; background: #fff; color: var(--ink); cursor: pointer; }
+.quiz-svar button:hover:enabled { border-color: var(--ink); }
+.quiz-svar button.ja { border-color: var(--accent); background: #e7f5ec; font-weight: 700; }
+.quiz-svar button.nej { border-color: var(--brand); background: #fdecea; }
+.quiz-facit { margin: 10px 0 0; font-size: 16px; }
+.quiz-facit a { text-decoration: underline; }
+.quiz .vt-svar { position: sticky; bottom: 0; }

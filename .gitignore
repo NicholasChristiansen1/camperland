@@ -8,3 +8,6 @@ dist/
 .vercel
 .env*
 .admin-token.local
+
+# Skapas av scripts/bildstorlekar.mjs vid bygget
+public/bilder/sm/

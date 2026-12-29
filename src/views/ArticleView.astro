@@ -5,6 +5,14 @@ import Sidebar from '../components/Sidebar.astro';
 import Feed from '../components/Feed.astro';
 import AdSlot from '../components/AdSlot.astro';
 import Newsletter from '../components/Newsletter.astro';
+import CardGrid from '../components/CardGrid.astro';
+import Bild from '../components/Bild.astro';
+import Lastvikt from '../components/verktyg/Lastvikt.astro';
+import Slap from '../components/verktyg/Slap.astro';
+import Skatt from '../components/verktyg/Skatt.astro';
+import Quiz from '../components/verktyg/Quiz.astro';
+import { splitBody } from '../lib/brodtext';
+import '../styles/verktyg.css';
 import { site } from '../site.config';
 import { getArticles, relatedTo, articlePath, fmtDate, langOf, type Article } from '../lib/articles';
 import { getCollection } from 'astro:content';
@@ -14,9 +22,15 @@ const { article } = Astro.props;
 const lang = langOf(article);
 const { Content } = await render(article);
 const all = await getArticles(lang);
-const related = relatedTo(article, all, 4);
-const more = all.filter((a) => a.id !== article.id && !related.includes(a)).slice(0, 12);
 const d = article.data;
+// Texten delas så att räknaren hamnar vid <!--verktyg--> och ett lästips mitt i texten.
+const parts = splitBody(article.rendered?.html ?? '');
+const near = relatedTo(article, all, 5).filter((a) => !article.body?.includes(articlePath(a)));
+const tips = parts.some((p) => p.kind === 'tips') ? near[0] : undefined;
+const related = near.filter((a) => a !== tips).slice(0, 4);
+const more = all.filter((a) => a.id !== article.id && a !== tips && !related.includes(a)).slice(0, 12);
+const tools = { lastvikt: Lastvikt, slap: Slap, skatt: Skatt, quiz: Quiz };
+const Tool = d.verktyg && tools[d.verktyg];
 const url = new URL(articlePath(article), Astro.site).toString();
 const alternates = d.translationKey
   ? (await getCollection('articles', (a) => a.data.translationKey === d.translationKey && !a.data.draft && a.data.date <= new Date()))
@@ -31,7 +45,6 @@ const jsonLd = {
 // Vinjetten Reportage får luftigare layout, lästid och stora citat (se src/styles/reportage.css)
 import { readMinutes } from '../lib/reportage';
 import '../styles/reportage.css';
-const isReportage = d.section === 'reportage';
 ---
 <Base lang={lang} title={d.title} seoTitle={d.seoTitle} description={d.lead} current={d.section as SectionKey} image={d.image} type="article" alternates={alternates}>
   <AdSlot pos="top" lang={lang} />
@@ -41,23 +54,30 @@ const isReportage = d.section === 'reportage';
         <span class="kicker">{sections[d.section as SectionKey].label[lang]}{d.sub && ` · ${d.sub}`}</span>
         <h1>{d.title}</h1>
         <p class="lead">{d.lead}</p>
-        <div class="meta">{d.author} · {fmtDate(d.date, lang)}{d.updated && ` · uppdaterad ${fmtDate(d.updated, lang)}`}{isReportage && ` · ${readMinutes(article)} ${lang === 'de' ? 'Min. Lesezeit' : 'min läsning'}`}</div>
+        <div class="meta">{d.author} · {fmtDate(d.date, lang)}{d.updated && ` · uppdaterad ${fmtDate(d.updated, lang)}`}{d.verktyg !== 'quiz' && ` · ${readMinutes(article)}\u00a0${lang === 'de' ? 'Min. Lesezeit' : 'min läsning'}`}</div>
         {d.example && <p class="notice"><strong>{t(lang, 'article.example')}.</strong> Den här texten visar hur sajten ser ut och är inte en verklig nyhet. Den tas bort före lansering.</p>}
         {d.sponsored && <p class="notice"><strong>{t(lang, 'ad.label')}.</strong></p>}
         {d.image && (
           <figure>
-            <img src={d.image} alt={d.imageAlt ?? ''} />
+            <Bild src={d.image} alt={d.imageAlt ?? ''} sizes="(max-width: 900px) 100vw, 780px" eager />
             {d.imageCredit && <figcaption>Foto: {d.imageCredit}</figcaption>}
           </figure>
         )}
-        <div class="body"><Content /></div>
+        {parts.length > 0 ? parts.map((p) => (
+          p.kind === 'html' ? <div class="body" set:html={p.html} />
+            : p.kind === 'verktyg' ? Tool && <Tool />
+            : tips && (
+              <aside class="tips">
+                <a href={articlePath(tips)}>
+                  <Bild src={tips.data.image} alt="" sizes="140px" />
+                  <span><small>{t(lang, 'article.related')}</small>{tips.data.title}</span>
+                </a>
+              </aside>
+            )
+        )) : <div class="body"><Content /></div>}
+        {Tool && !parts.some((p) => p.kind === 'verktyg') && <Tool />}
         {d.source && <p class="meta" style="border:0">{t(lang, 'article.source')}: {d.sourceUrl ? <a href={d.sourceUrl} rel="nofollow noopener">{d.source}</a> : d.source}</p>}
-        {related.length > 0 && (
-          <nav class="related" aria-label={t(lang, 'article.related')}>
-            <h2>{t(lang, 'article.related')}</h2>
-            <ul>{related.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ul>
-          </nav>
-        )}
+        {related.length > 0 && <nav class="next" aria-label={t(lang, 'article.next')}><CardGrid lang={lang} items={related} title={t(lang, 'article.next')} /></nav>}
         <a class="share" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">{t(lang, 'article.share')}</a>
         {lang === 'sv' && site.facebook && (
           <aside class="follow">
