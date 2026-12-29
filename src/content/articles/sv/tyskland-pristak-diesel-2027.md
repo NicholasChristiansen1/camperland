@@ -8,7 +8,7 @@ sub: "Tyskland"
 source: "ADAC, tyska regeringen"
 sourceUrl: "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/"
 translationKey: "tyskland-pristak-diesel-2027"
-draft: true
+draft: false
 image: "/bilder/tyskland-pristak-diesel-2027.jpg"
 imageAlt: "Upplyst bensinmack i skymningen med bilar vid pumparna"
 imageCredit: "Christian Jarlling / Unsplash"

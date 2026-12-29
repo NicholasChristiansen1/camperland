@@ -8,7 +8,7 @@ sub: "Tung husbil"
 source: "Domstolsverket, Aboutcamp BtoB"
 sourceUrl: "https://www.aboutcampbtob.eu/european-parliament-votes-in-favour-of-tachograph-exemption-for-motorhomes/"
 translationKey: "fardskrivare-husbil-eu-undantag"
-draft: true
+draft: false
 image: "/bilder/fardskrivare-husbil-eu-undantag.jpg"
 imageAlt: "Stor husbil och en bil parkerade vid vattnet i solnedgång"
 imageCredit: "Leon Bublitz / Unsplash"

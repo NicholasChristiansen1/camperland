@@ -8,7 +8,7 @@ sub: "Kroatien"
 source: "ADAC, kroatiska vägtullslagen"
 sourceUrl: "https://www.adac.de/news/kroatien-maut/"
 translationKey: "kroatien-vagtull-utan-bommar-2027"
-draft: true
+draft: false
 image: "/bilder/kroatien-vagtull-utan-bommar-2027.jpg"
 imageAlt: "Väg som svänger längs en bergssida"
 imageCredit: "Max Böhme / Unsplash"

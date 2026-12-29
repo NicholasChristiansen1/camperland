@@ -8,7 +8,7 @@ sub: "Polen"
 source: "Polska vägmyndigheten GDDKiA"
 sourceUrl: "https://www.gov.pl/web/gddkia/koniec-oplat-dla-kierowcow-osobowek-i-motocykli-na-a4-katowice---krakow"
 translationKey: "polen-a4-gratis-krakow-2027"
-draft: true
+draft: false
 image: "/bilder/polen-a4-gratis-krakow-2027.jpg"
 imageAlt: "Slottet Wawel vid floden i Kraków"
 imageCredit: "Wojciech Wyszkowski / Unsplash"

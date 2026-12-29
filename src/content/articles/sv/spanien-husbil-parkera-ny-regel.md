@@ -8,7 +8,7 @@ sub: "Spanien"
 source: "Spanska staten, BOE"
 sourceUrl: "https://www.boe.es/boe/dias/2026/06/26/pdfs/BOE-A-2026-13889.pdf"
 translationKey: "spanien-husbil-parkera-ny-regel"
-draft: true
+draft: false
 image: "/bilder/spanien-husbil-parkera-ny-regel.jpg"
 imageAlt: "Husbil parkerad vid havet i solnedgång"
 imageCredit: "Stijn te Strake / Unsplash"
