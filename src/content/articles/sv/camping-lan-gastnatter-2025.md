@@ -8,7 +8,7 @@ sub: "Camping"
 source: "Svensk Camping"
 sourceUrl: "https://www.svenskcamping.com/media/k4sdw5gp/arsrapport-2026-webb.pdf"
 translationKey: "camping-lan-gastnatter-2025"
-draft: true
+draft: false
 image: "/bilder/camping-lan-gastnatter-2025.jpg"
 imageAlt: "Husvagn vid havet bakom blommande rallarros"
 imageCredit: "Vidar Nordli-Mathisen / Unsplash"

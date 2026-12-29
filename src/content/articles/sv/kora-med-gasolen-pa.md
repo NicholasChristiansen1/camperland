@@ -6,7 +6,7 @@ date: "2027-01-15T07:00:00+01:00"
 section: "teknik"
 sub: "Gasol"
 translationKey: "kora-med-gasolen-pa"
-draft: true
+draft: false
 image: "/bilder/kora-med-gasolen-pa.jpg"
 imageAlt: "Husbil bakifrån på en lång rak väg"
 imageCredit: "Rota Alternativa / Unsplash"

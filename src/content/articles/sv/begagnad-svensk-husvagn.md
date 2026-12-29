@@ -6,7 +6,7 @@ date: "2027-01-19T11:00:00+01:00"
 section: "kopguider"
 sub: "Husvagn"
 translationKey: "begagnad-svensk-husvagn"
-draft: true
+draft: false
 image: "/bilder/begagnad-svensk-husvagn.jpg"
 imageAlt: "Blåvit husvagn i snö vid en sjö"
 imageCredit: "Rune Haugseng / Unsplash"

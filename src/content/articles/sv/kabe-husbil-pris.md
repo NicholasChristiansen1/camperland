@@ -6,7 +6,7 @@ date: "2027-01-14T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "kabe-husbil-pris"
-draft: true
+draft: false
 image: "/bilder/kabe-husbil-pris.jpg"
 imageAlt: "Vit husbil bakifrån på en slingrande väg"
 imageCredit: "SR LEE / Unsplash"

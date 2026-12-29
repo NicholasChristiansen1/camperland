@@ -6,7 +6,7 @@ date: "2027-01-18T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "husvagn-eller-husbil"
-draft: true
+draft: false
 image: "/bilder/husvagn-eller-husbil.jpg"
 imageAlt: "Husbilar och husvagnar på en camping vid havet"
 imageCredit: "HLS 44 / Unsplash"

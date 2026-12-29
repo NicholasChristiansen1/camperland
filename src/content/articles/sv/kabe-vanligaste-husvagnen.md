@@ -6,7 +6,7 @@ date: "2027-01-17T11:00:00+01:00"
 section: "statistik"
 sub: "Marknad"
 translationKey: "kabe-vanligaste-husvagnen"
-draft: true
+draft: false
 image: "/bilder/kabe-vanligaste-husvagnen.jpg"
 imageAlt: "Husvagn med förtält vid en sjö i kvällsljus"
 imageCredit: "Richard Stachmann / Unsplash"

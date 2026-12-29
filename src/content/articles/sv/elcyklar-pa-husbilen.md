@@ -6,7 +6,7 @@ date: "2027-01-17T07:00:00+01:00"
 section: "lagar"
 sub: "Trafikregler"
 translationKey: "elcyklar-pa-husbilen"
-draft: true
+draft: false
 image: "/bilder/elcyklar-pa-husbilen.jpg"
 imageAlt: "Vit plåtis med en cykel på bakdörren kör på en grusväg"
 imageCredit: "Kampbros / Unsplash"

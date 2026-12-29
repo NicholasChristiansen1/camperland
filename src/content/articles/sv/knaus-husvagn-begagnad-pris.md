@@ -6,7 +6,7 @@ date: "2027-01-15T11:00:00+01:00"
 section: "kopguider"
 sub: "Husvagn"
 translationKey: "knaus-husvagn-begagnad-pris"
-draft: true
+draft: false
 image: "/bilder/knaus-husvagn-begagnad-pris.jpg"
 imageAlt: "Äldre vit husvagn parkerad under ett träd"
 imageCredit: "Roman Rashchybin / Unsplash"

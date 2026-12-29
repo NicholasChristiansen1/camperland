@@ -8,7 +8,7 @@ sub: "Besiktning"
 source: "Bilprovningen"
 sourceUrl: "https://www.mynewsdesk.com/se/bilprovningen/pressreleases/bilprovningens-besiktningsstatistik-2025-brister-hos-tre-av-tio-husvagnar-3446429"
 translationKey: "husvagn-besiktning-brister"
-draft: true
+draft: false
 image: "/bilder/husvagn-besiktning-brister.jpg"
 imageAlt: "Husvagn parkerad bredvid ett tegelhus"
 imageCredit: "Anushan Bandara / Unsplash"

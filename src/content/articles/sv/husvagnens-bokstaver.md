@@ -6,7 +6,7 @@ date: "2027-01-18T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Ordlista"
 translationKey: "husvagnens-bokstaver"
-draft: true
+draft: false
 image: "/bilder/husvagnens-bokstaver.jpg"
 imageAlt: "Närbild på en husvagn med modellnamnet på gaveln"
 imageCredit: "Maximilian Bungart / Unsplash"

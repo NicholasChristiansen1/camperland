@@ -6,7 +6,7 @@ date: "2027-01-16T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "husbil-under-400-000"
-draft: true
+draft: false
 image: "/bilder/husbil-under-400-000.jpg"
 imageAlt: "Äldre halvintegrerad husbil med öppen dörr på en gräsmatta"
 imageCredit: "lucas Favre / Unsplash"

@@ -6,7 +6,7 @@ date: "2027-01-16T11:00:00+01:00"
 section: "teknik"
 sub: "Gasol"
 translationKey: "gasolflaska-hur-lange-racker"
-draft: true
+draft: false
 image: "/bilder/gasolflaska-hur-lange-racker.jpg"
 imageAlt: "Orange gasolflaskor på ett lastbilsflak"
 imageCredit: "Eric Prouzet / Unsplash"

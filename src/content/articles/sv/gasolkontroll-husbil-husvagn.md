@@ -6,7 +6,7 @@ date: "2027-01-12T11:00:00+01:00"
 section: "teknik"
 sub: "Gasol"
 translationKey: "gasolkontroll-husbil-husvagn"
-draft: true
+draft: false
 image: "/bilder/gasolkontroll-husbil-husvagn.jpg"
 imageAlt: "Gasolflaskor på rad"
 imageCredit: "Nydn Stkv / Unsplash"

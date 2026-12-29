@@ -67,6 +67,51 @@ Vem har kört en sådan längst? Hur många mil har den gått?`,
   'https://camperland.se/massor/husbilsmassor-2027-stockholm-elmia': `Stockholm 25–28 februari eller Elmia 8–12 september? Den ena är bäst för dig som vill köpa före sommaren, den andra om du vill sova på mässan.
 
 Vilken åker du till 2027?`,
+  'https://camperland.se/teknik/gasolkontroll-husbil-husvagn': `Besiktningen är godkänd. Men gasolen har ingen tittat på. Så är det för sex av tio husbilar och husvagnar, för kontrollen är frivillig.
+
+När testades gasolen hos er senast?`,
+  'https://camperland.se/statistik/husvagn-besiktning-brister': `Dunkar husvagnen till när du bromsar? Då kan det vara felet som oftast fastnar i besiktningen. Tre av tio husvagnar har brister.
+
+Vad fick din anmärkning på senast?`,
+  'https://camperland.se/kopguider/kabe-husbil-pris': `En Kabe Classic för 1 460 000 kronor. På B-körkort får du kryssa i tillval för 81 kilo. En Kabe som är 6 500 kronor billigare tar 505.
+
+Vad väger tillvalen i din husbil?`,
+  'https://camperland.se/teknik/kora-med-gasolen-pa': `Kör ni med gasolen på? En liten del i gasolskåpet avgör om det är okej. Leta efter bokstäverna CS.
+
+Öppen eller stängd flaska på vägen, hur gör ni?`,
+  'https://camperland.se/kopguider/knaus-husvagn-begagnad-pris': `En Knaus Südwind från 2022 för 219 000. En från 2019 för 289 000. Vi jämförde 26 begagnade Knaus till salu i Sverige.
+
+Vad gav du för din, och vilket år är den?`,
+  'https://camperland.se/kopguider/husbil-under-400-000': `73 husbilar till salu. Sju kostade mindre än 400 000 kronor. Den nyaste var från 2009.
+
+Vad gav du för din första husbil, och vilket år var den?`,
+  'https://camperland.se/teknik/gasolflaska-hur-lange-racker': `Samma gasolflaska räcker i två veckor i juli och i ett dygn i januari. Kylen drar knappt någonting. Värmen drar upp till 25 gånger mer.
+
+Hur länge räcker en flaska hos er på vintern?`,
+  'https://camperland.se/lagar-och-regler/elcyklar-pa-husbilen': `Ett vanligt cykelställ för plåtis tål 19 kilo per cykel. Många elcyklar väger mer än 20.
+
+Hur får ni med er cyklarna: på bakdörren, på dragkroken eller inne i garaget?`,
+  'https://camperland.se/statistik/kabe-vanligaste-husvagnen': `Nästan var tredje ny husvagn i Sverige är en Kabe. Adria är tvåa, Hobby trea.
+
+Vilket märke har du, och skulle du köpa samma igen?`,
+  'https://camperland.se/kopguider/husvagn-eller-husbil': `En husvagn från 2021 för 279 000. En plåtis från samma år för 829 000. Men husvagnen kräver en bil som orkar dra, och högst 80 på vägen.
+
+Husvagn eller husbil, och varför?`,
+  'https://camperland.se/nyborjarskolan/husvagnens-bokstaver': `UFE, WLU, KMFE. Det ser ut som om någon somnat på tangentbordet, men det är en ritning över husvagnen. K betyder barnsängar. W betyder badrum längst bak.
+
+Vad står det på din?`,
+  'https://camperland.se/statistik/camping-lan-gastnatter-2025': `3,3 miljoner nätter på camping i Västra Götaland på ett år. Men det är Blekinge som växer snabbast, och på Gotland minskade det.
+
+Var i Sverige campar du helst?`,
+  'https://camperland.se/kopguider/hobby-husvagn-begagnad-pris': `En Hobby från 2017 för 299 900. En från 2021 för 199 900. Storleken väger tyngre än året.
+
+Vad gav du för din Hobby, och vilket år är den?`,
+  'https://camperland.se/kopguider/adria-twin-begagnad-pris': `En sju år gammal Adria Twin för 849 000. En ny för 1,1 miljoner. Är det värt att köpa begagnat?
+
+Har du en Twin: vad skulle du vilja ha vetat före köpet?`,
+  'https://camperland.se/kopguider/begagnad-svensk-husvagn': `240 000 kronor. Cabby från 2013, Polar från 2012 eller Kabe från 2013?
+
+Vilken hade du valt, och varför?`,
 };
 const MAX_AGE_H = 48; // äldre artiklar delas inte (t.ex. hela arkivet första gången)
 

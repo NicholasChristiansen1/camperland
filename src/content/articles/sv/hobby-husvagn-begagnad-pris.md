@@ -6,7 +6,7 @@ date: "2027-01-19T07:00:00+01:00"
 section: "kopguider"
 sub: "Husvagn"
 translationKey: "hobby-husvagn-begagnad-pris"
-draft: true
+draft: false
 image: "/bilder/hobby-husvagn-begagnad-pris.jpg"
 imageAlt: "Två vita husvagnar på en gräsplan"
 imageCredit: "Loes Klinker / Unsplash"
