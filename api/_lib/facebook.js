@@ -22,6 +22,9 @@ const MANUELLT_DELADE = [
   'https://camperland.se/resor/norge-e39-halverad-vagtull-2027',
   'https://camperland.se/resor/norge-turistskatt-2027-husbil',
   'https://camperland.se/lagar-och-regler/hastighet-tung-husbil-europa',
+  // Publiceras men delas inte: högst tre delningar den 3 januari.
+  'https://camperland.se/nyborjarskolan/barn-i-husbilen',
+  'https://camperland.se/nyborjarskolan/bo-i-husbil-aret-runt',
 ];
 
 // Färdiga texter som används i stället för AI-texten (godkända av ägaren).
@@ -43,6 +46,21 @@ Hela guiden, med tips för gräs och is:
 https://camperland.se/nyborjarskolan/nivellera-husbilen
 
 Hur gör du: kilar varje gång, eller sover du hellre lite snett? 😄`,
+  'https://camperland.se/nyheter/vw-id-california-cruise-pris': `Volkswagens första California på el går att beställa i Sverige. 628 200 kronor. Säng, bord och stolar ingår, men inget kök.
+
+Skulle du klara semestern utan spis i bilen?`,
+  'https://camperland.se/lagar-och-regler/hur-manga-far-aka-i-husbilen': `Sex sovplatser betyder inte sex som får åka med. En passagerare för mycket kostar 500 kronor. Ett barn utan bälte kostar föraren 2 500.
+
+Hur många bälten har er husbil, och hur många sängar?`,
+  'https://camperland.se/kopguider/platis-med-langbaddar': `Långbäddar i plåtis låter perfekt. Men den ena sängen är nästan alltid kortare, ofta bara 1,80.
+
+Vem fick den korta hos er?`,
+  'https://camperland.se/kopguider/gammal-husbil-peugeot-j5': `Noll kronor i fordonsskatt och besiktning vartannat år. Gamla Peugeot J5, Citroën C25 och första Ducato har sina poänger. Men lys på de här fem ställena innan du köper.
+
+Vem har kört en sådan längst? Hur många mil har den gått?`,
+  'https://camperland.se/massor/husbilsmassor-2027-stockholm-elmia': `Stockholm 25–28 februari eller Elmia 8–12 september? Den ena är bäst för dig som vill köpa före sommaren, den andra om du vill sova på mässan.
+
+Vilken åker du till 2027?`,
 };
 const MAX_AGE_H = 48; // äldre artiklar delas inte (t.ex. hela arkivet första gången)
 
