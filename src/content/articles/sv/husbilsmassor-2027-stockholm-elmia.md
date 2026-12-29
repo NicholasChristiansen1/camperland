@@ -2,7 +2,7 @@
 title: "Husbilsmässor 2027 – Stockholm först, sen Elmia"
 seoTitle: "Elmia Husvagn Husbil 2027 och Stockholm: datum och pris"
 lead: "Stockholm öppnar den 25 februari och Elmia den 8 september. Den ena är bäst om du vill köpa före sommaren, den andra om du vill sova på mässan."
-date: "2027-01-14T11:00:00+01:00"
+date: "2027-01-14T09:00:00+01:00"
 section: "massor"
 sub: "Mässor 2027"
 translationKey: "husbilsmassor-2027"

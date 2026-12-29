@@ -2,7 +2,7 @@
 title: "Byt till LED – så sparar du batteriet"
 seoTitle: "LED-lampor i husbilen: så byter du och sparar batteri"
 lead: "Fem gamla lampor kan ta en tredjedel av batteriet på en kväll. Bytet tar några minuter och kräver sällan mer än fingrarna."
-date: "2027-01-13T09:00:00+01:00"
+date: "2027-01-13T11:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "El"
 translationKey: "byta-till-led"

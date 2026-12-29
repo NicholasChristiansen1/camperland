@@ -2,7 +2,7 @@
 title: "Brandsläckare i husbilen – räcker två kilo?"
 seoTitle: "Brandsläckare till husbil: storlek, typ och placering"
 lead: "Brandskyddsföreningen säger två kilo. Branschen säger tre till fyra. Vi reder ut vad som passar din bil, och vad som händer med släckaren när det fryser."
-date: "2027-01-16T15:00:00+01:00"
+date: "2027-01-16T19:00:00+01:00"
 section: "prylar"
 sub: "Säkerhet"
 translationKey: "brandslackare-husbil"

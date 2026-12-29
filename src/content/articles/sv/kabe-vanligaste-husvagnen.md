@@ -2,7 +2,7 @@
 title: "Nästan var tredje ny husvagn – är en Kabe"
 seoTitle: "Vanligaste husvagnarna i Sverige: Kabe, Adria och Hobby"
 lead: "Fem märken står för nästan nio av tio nya husvagnar. Samtidigt köper svenskarna färre, medan husbilarna rusar."
-date: "2027-01-17T11:00:00+01:00"
+date: "2027-01-17T09:00:00+01:00"
 section: "statistik"
 sub: "Marknad"
 translationKey: "kabe-vanligaste-husvagnen"

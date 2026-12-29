@@ -2,7 +2,7 @@
 title: "Gasolen testas inte – sex av tio missar det"
 seoTitle: "Täthetskontroll av gasol i husbil och husvagn: så ofta"
 lead: "Besiktningen är godkänd, men ingen har tittat på gasolen. Kontrollen är frivillig numera och du måste be om den."
-date: "2027-01-12T11:00:00+01:00"
+date: "2027-01-12T09:00:00+01:00"
 section: "teknik"
 sub: "Gasol"
 translationKey: "gasolkontroll-husbil-husvagn"

@@ -2,7 +2,7 @@
 title: "Kroatien slopar bommarna – missen kostar 1 347 kr"
 seoTitle: "Vägtull i Kroatien 2027: nya regler för husbil"
 lead: "Från mars ska du inte längre stanna och betala på kroatiska motorvägar. Glömmer du att registrera dig väntar en avgift på 120 euro."
-date: "2027-01-10T11:00:00+01:00"
+date: "2027-01-10T09:00:00+01:00"
 section: "resor"
 sub: "Kroatien"
 source: "ADAC, kroatiska vägtullslagen"

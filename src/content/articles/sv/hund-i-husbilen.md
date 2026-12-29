@@ -2,7 +2,7 @@
 title: "Hunden med på husbilssemestern – checklistan"
 seoTitle: "Hund i husbil: regler, värme och checklista"
 lead: "25 grader i bilen är lagens gräns, och den nås snabbare än du tror. Här är reglerna som gör resan trygg för hunden."
-date: "2027-01-05T09:00:00+01:00"
+date: "2027-01-05T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"
 translationKey: "hund-i-husbilen"

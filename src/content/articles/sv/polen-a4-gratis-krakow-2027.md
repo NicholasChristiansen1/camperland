@@ -2,7 +2,7 @@
 title: "Gratis till Kraków – polsk vägtull slopas i mars"
 seoTitle: "Vägtull i Polen 2027: A4 till Kraków blir gratis"
 lead: "Motorvägen mellan Katowice och Kraków blir gratis den 16 mars. Men en tung husbil, eller ett tungt ekipage med husvagn, ska fortfarande betala."
-date: "2027-01-11T11:00:00+01:00"
+date: "2027-01-11T07:00:00+01:00"
 section: "resor"
 sub: "Polen"
 source: "Polska vägmyndigheten GDDKiA"

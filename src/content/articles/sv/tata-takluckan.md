@@ -2,7 +2,7 @@
 title: "Läcker takluckan? – så hittar och tätar du"
 seoTitle: "Takluckan läcker i husbilen: så hittar och tätar du"
 lead: "En droppe i taket kan ha kommit in en meter bort. Leta metodiskt innan du tar fram tätningsmassan."
-date: "2027-01-16T09:00:00+01:00"
+date: "2027-01-16T07:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "tata-takluckan"
