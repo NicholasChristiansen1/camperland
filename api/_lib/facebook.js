@@ -22,6 +22,10 @@ const MANUELLT_DELADE = [
   'https://camperland.se/resor/norge-e39-halverad-vagtull-2027',
   'https://camperland.se/resor/norge-turistskatt-2027-husbil',
   'https://camperland.se/lagar-och-regler/hastighet-tung-husbil-europa',
+  // 2 januari: Adria-återkallelsen, vikterna och 10 ampere delas i stället.
+  'https://camperland.se/nyheter/carthago-malibu-thor-hymer-kop',
+  'https://camperland.se/nyheter/fendt-next-380-latt-husvagn',
+  'https://camperland.se/lagar-och-regler/overlast-husbil-boter',
 ];
 
 // Färdiga texter som används i stället för AI-texten (godkända av ägaren).

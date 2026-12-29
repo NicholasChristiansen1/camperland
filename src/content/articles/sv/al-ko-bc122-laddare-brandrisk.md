@@ -2,13 +2,13 @@
 title: "Brandrisk i laddaren – fast sladden är urdragen"
 seoTitle: "AL-KO BC122 återkallas: brandrisk i husbilens laddare"
 lead: "AL-KO återkallar batteriladdaren BC122, som sitter fast monterad i husbilar. Det räcker inte att dra ur elkabeln. En säkring måste också bort."
-date: "2026-12-31T13:00:00+01:00"
+date: "2026-12-30T09:00:00+01:00"
 section: "nyheter"
 sub: "Återkallelser"
 source: "AL-KO Vehicle Technology"
 sourceUrl: "https://www.alko-tech.com/en/bc122-recall"
 translationKey: "al-ko-bc122-laddare-brandrisk"
-draft: true
+draft: false
 image: "/bilder/al-ko-bc122-laddare-brandrisk.jpg"
 imageAlt: "Röd laddklämma på ett grönt 12-voltsbatteri"
 imageCredit: "Newpowa / Unsplash"

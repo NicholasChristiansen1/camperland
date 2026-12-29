@@ -2,13 +2,13 @@
 title: "Adria Twin återkallas – takrutan kan lossna"
 seoTitle: "Adria Twin och Supertwin återkallas för takfönstret"
 lead: "Ett stenskott kan räcka för att takfönstret över förarhytten ska ge vika. 1 355 plåtisar från 2022 till 2026 ska in på verkstad."
-date: "2027-01-02T13:00:00+01:00"
+date: "2027-01-02T09:00:00+01:00"
 section: "nyheter"
 sub: "Återkallelser"
 source: "EU Safety Gate, SR/02212/26, och Kraftfahrt-Bundesamt, 16880R, via promobil"
 sourceUrl: "https://www.promobil.de/tipps/sicherheitsglas-allein-reicht-nicht-adria-rueckruf-wegen-panoramafenstern/"
 translationKey: "adria-twin-aterkallelse-takfonster"
-draft: true
+draft: false
 image: "/bilder/adria-twin-aterkallelse-takfonster.jpg"
 imageAlt: "Närbild på en glasruta full av sprickor"
 imageCredit: "Pierre Bamin / Unsplash"
