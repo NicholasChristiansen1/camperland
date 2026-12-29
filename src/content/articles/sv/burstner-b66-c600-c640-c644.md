@@ -2,11 +2,11 @@
 title: "Bürstner B66 – vilken av de tre passar dig?"
 seoTitle: "Bürstner B66: C600, C640 eller C644? Pris, mått, lastvikt"
 lead: "C600, C640 och C644 ser nästan likadana ut på parkeringen. Men det skiljer 60 000 kronor, 179 kilo lastvikt och en hel U-soffa."
-date: "2026-12-30T19:00:00+01:00"
+date: "2026-12-29T21:30:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "burstner-b66-c600-c640-c644"
-draft: true
+draft: false
 image: "/bilder/burstner-b66-c600-c640-c644.jpg"
 imageAlt: "Ljus skåpbil på en grusväg mellan ängar"
 imageCredit: "Ion Tolstoy / Unsplash"
