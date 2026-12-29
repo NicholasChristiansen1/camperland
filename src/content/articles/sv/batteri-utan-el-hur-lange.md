@@ -2,7 +2,7 @@
 title: "Utan el på ställplats – så länge räcker batteriet"
 seoTitle: "Hur länge räcker batteriet i husbilen utan el?"
 lead: "En kväll, en helg eller en hel vecka? Tre räkneexempel visar vad som tömmer batteriet först. Det är sällan lamporna."
-date: "2026-12-30T17:00:00+01:00"
+date: "2027-01-03T17:00:00+01:00"
 section: "teknik"
 sub: "El"
 translationKey: "batteri-utan-el-hur-lange"
