@@ -8,8 +8,8 @@ sub: "Gasol"
 translationKey: "kora-med-gasolen-pa"
 draft: true
 image: "/bilder/kora-med-gasolen-pa.jpg"
-imageAlt: "Husbil på en väg genom skogen"
-imageCredit: "Bart van der Lugt / Unsplash"
+imageAlt: "Husbil bakifrån på en lång rak väg"
+imageCredit: "Rota Alternativa / Unsplash"
 ---
 
 Fråga på campingen och du får två svar: "det gör vi alltid" och "det är livsfarligt". Båda kan ha rätt, för svaret sitter på väggen i gasolskåpet.
