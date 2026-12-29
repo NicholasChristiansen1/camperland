@@ -8,7 +8,6 @@ sub: "El"
 source: "ADAC och Promobil. Priser omräknade med ECB:s kurs den 28 december 2026, 11,23 kronor per euro"
 sourceUrl: "https://www.adac.de/reise-freizeit/ratgeber/tests/photovoltaik-camper/"
 translationKey: "barbar-solpanel-eller-pa-taket"
-draft: true
 image: "/bilder/barbar-solpanel-eller-pa-taket.jpg"
 imageAlt: "Husbil på en äng med en hopfällbar solpanel utlagd i gräset"
 imageCredit: "Zendure Power Station / Unsplash"

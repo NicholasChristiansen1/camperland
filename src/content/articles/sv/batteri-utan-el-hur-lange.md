@@ -6,7 +6,6 @@ date: "2026-12-30T17:00:00+01:00"
 section: "teknik"
 sub: "El"
 translationKey: "batteri-utan-el-hur-lange"
-draft: true
 image: "/bilder/batteri-utan-el-hur-lange.jpg"
 imageAlt: "Campervan med tänd utelampa under träd på natten"
 imageCredit: "Fabio Sasso / Unsplash"

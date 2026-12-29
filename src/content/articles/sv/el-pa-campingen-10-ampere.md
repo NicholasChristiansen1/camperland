@@ -6,7 +6,6 @@ date: "2027-01-02T17:00:00+01:00"
 section: "teknik"
 sub: "El"
 translationKey: "el-pa-campingen-10-ampere"
-draft: true
 image: "/bilder/el-pa-campingen-10-ampere.jpg"
 imageAlt: "Husvagnar och husbilar tätt uppställda på en campingplats i Oslo"
 imageCredit: "Julia Taubitz / Unsplash"
