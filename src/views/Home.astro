@@ -14,6 +14,7 @@ const all = await getArticles(lang);
 const withImage = all.filter((a) => a.data.image);
 const slides = withImage.slice(0, 5);
 const cards = withImage.slice(5, 11);
+const tools = all.filter((a) => a.data.verktyg).slice(0, 3);
 const shown = new Set([...slides, ...cards]);
 const rest = all.filter((a) => !shown.has(a));
 const moreTitle = lang === 'sv' ? 'Mer att läsa' : 'Mehr zum Lesen';
@@ -23,6 +24,7 @@ const moreTitle = lang === 'sv' ? 'Mer att läsa' : 'Mehr zum Lesen';
   <div class="grid">
     <div>
       {slides.length > 0 && <Slideshow lang={lang} items={slides} />}
+      {tools.length > 0 && <div class="home-tools"><CardGrid lang={lang} items={tools} title={t(lang, 'home.tools')} /></div>}
       {cards.length > 0 && <CardGrid lang={lang} items={cards} title={moreTitle} />}
       <Feed lang={lang} items={rest} title={t(lang, 'home.latest')} />
     </div>

@@ -75,4 +75,32 @@ Skriv P eller A, och gärna varför. Kör du något helt annat vill vi höra om 
 
 Foto: Paolo Bici / Unsplash`,
   },
+  {
+    id: '2027-01-04-2300-watt', at: '2027-01-04T19:00:00+01:00', image: '/facebook/08-2300-watt.jpg',
+    text: `Värmen på, kaffet på. Och så blev det svart.
+
+Med 10 ampere i stolpen har du ungefär 2 300 watt att dela på. En vanlig vattenkokare kan ta 2 000 av dem alldeles själv.
+
+Vad är det som brukar släcka hos er? Vi gissar på vattenkokaren eller hårtorken.
+
+Foto: Julia Taubitz / Unsplash`,
+  },
+  {
+    id: '2027-01-05-natter-utan-el', at: '2027-01-05T19:00:00+01:00', image: '/facebook/09-natter-utan-el.jpg',
+    text: `Ingen stolpe, inget uttag. Bara ni och batteriet.
+
+Hur många nätter i rad har ni klarat utan el? Berätta gärna vad ni har för batteri, och vad som tog slut först: strömmen, vattnet eller tålamodet.
+
+Foto: Fabio Sasso / Unsplash`,
+  },
+  {
+    id: '2027-01-06-tak-eller-gras', at: '2027-01-06T19:00:00+01:00', image: '/facebook/10-tak-eller-gras.jpg',
+    text: `Solpanel på taket: sköter sig själv, men bilen måste stå i solen.
+
+Solpanel i gräset: bilen får skuggan och panelen får solen, men någon måste bära ut den.
+
+Vilken har du valt, och hade du valt samma igen?
+
+Foto: Zendure Power Station / Unsplash`,
+  },
 ];

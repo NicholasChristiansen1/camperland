@@ -1,0 +1,46 @@
+---
+// Körkort för husvagn, och det föreslagna viktkravet för 100 km/tim. Räknas i webbläsaren, inget sparas.
+---
+<section class="vt" data-slap aria-label="Kontrollera körkort för husvagn">
+  <h2>Får du dra den?</h2>
+  <p class="vt-intro">Byt ut siffrorna mot dina egna. De står i registreringsbevisen.</p>
+  <div class="vt-rad">
+    <label>Bilens totalvikt, kg <input type="number" inputmode="numeric" min="0" value="2300" data-f="bil" /></label>
+    <label>Bilens tjänstevikt, kg <input type="number" inputmode="numeric" min="0" value="1800" data-f="tjanst" /></label>
+    <label>Husvagnens totalvikt, kg <input type="number" inputmode="numeric" min="0" value="1500" data-f="vagn" /></label>
+  </div>
+  <p class="vt-svar ja" role="status" data-korkort></p>
+  <p class="vt-svar" role="status" data-hundra></p>
+  <p class="vt-not">Kontrollera också vad bilen får dra: rad O.1 och F.3 i registreringsbeviset. Förslaget om 100 km/tim är inte beslutat och har fler krav än vikten.</p>
+</section>
+<script>
+  import { slapKorkort, hundraVikt } from '../../lib/rakna';
+  const fmt = (n: number) => n.toLocaleString('sv-SE');
+  const text = {
+    B: 'Vanligt B-körkort räcker.',
+    B96: 'Du behöver utökat B, B96.',
+    BE: 'Du behöver BE.',
+    'for-tung-vagn': 'Husvagnen är för tung för BE. Gränsen är 3 500 kilo i totalvikt.',
+    'for-tung-bil': 'Bilen väger mer än 3 500 kilo i totalvikt. Då räcker varken B, B96 eller BE.',
+  } as const;
+  for (const root of document.querySelectorAll<HTMLElement>('[data-slap]')) {
+    const v = (f: string) => Number(root.querySelector<HTMLInputElement>(`[data-f="${f}"]`)!.value) || 0;
+    const k = root.querySelector<HTMLElement>('[data-korkort]')!;
+    const h = root.querySelector<HTMLElement>('[data-hundra]')!;
+    const rita = () => {
+      const [bil, tjanst, vagn] = [v('bil'), v('tjanst'), v('vagn')];
+      if (!bil || !vagn) { k.className = 'vt-svar'; k.textContent = 'Fyll i båda totalvikterna.'; h.textContent = ''; return; }
+      const svar = slapKorkort(bil, vagn);
+      k.className = `vt-svar ${svar.startsWith('for-tung') ? 'nej' : 'ja'}`;
+      k.textContent = `${text[svar]} Tillsammans: ${fmt(bil + vagn)} kilo i totalvikt.`;
+      const max = hundraVikt(tjanst);
+      const ok = vagn <= max && bil <= 3500;
+      h.className = `vt-svar ${ok ? 'ja' : 'nej'}`;
+      h.textContent = !tjanst ? '' : ok
+        ? `100 km/tim: vikten klarar förslaget. Husvagnen får ha högst ${fmt(max)} kilo i totalvikt.`
+        : `100 km/tim: klarar inte förslaget. ${bil > 3500 ? 'Bilen får ha högst 3 500 kilo i totalvikt.' : `Husvagnen får ha högst ${fmt(max)} kilo i totalvikt.`}`;
+    };
+    root.addEventListener('input', rita);
+    rita();
+  }
+</script>

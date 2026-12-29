@@ -6,14 +6,17 @@ import { articlePath, mostRead, type Article } from '../lib/articles';
 import { t, type Lang } from '../i18n/config';
 interface Props { lang: Lang; all: Article[] }
 const { lang, all } = Astro.props;
-const popular = mostRead(all, 5);
+// Listan visas först när det finns riktig besöksstatistik. Annars är den bara de nyaste artiklarna.
+const popular = mostRead(all.filter((a) => a.data.views > 0), 5);
 const picks = all.filter((a) => a.data.pick).slice(0, 5);
 const tests = all.filter((a) => a.data.section === 'tester').slice(0, 5);
 const guides = all.filter((a) => a.data.section === 'kopguider' || a.data.section === 'nyborjarskolan').slice(0, 5);
 ---
 <aside class="side">
-  <h2>{t(lang, 'home.popular')}</h2>
-  <ol>{popular.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ol>
+  {popular.length > 0 && (<>
+    <h2>{t(lang, 'home.popular')}</h2>
+    <ol>{popular.map((a) => <li><a href={articlePath(a)}>{a.data.title}</a></li>)}</ol>
+  </>)}
   {lang === 'sv' && site.newsletter && <Newsletter source="sidokolumn" compact />}
   <AdSlot pos="sidebar" lang={lang} />
   {picks.length > 0 && (<>

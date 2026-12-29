@@ -6,6 +6,7 @@ date: "2027-01-02T15:00:00+01:00"
 section: "lagar"
 sub: "Vikter"
 translationKey: "overlast-husbil-boter"
+verktyg: "lastvikt"
 image: "/bilder/overlast-husbil-boter.jpg"
 imageAlt: "Man packar vid ett bord bredvid ett fordon på en camping"
 imageCredit: "snap wander / Unsplash"
@@ -50,6 +51,8 @@ En för tung bil behöver längre sträcka för att stanna och sliter hårdare p
 Trafikverket har [vågar längs vägarna](https://www.trafikverket.se/resa-och-trafik/vag/fordonsvagar/) som är öppna för allmänheten, till exempel vid E4 i Gävle, E14 i Brunflo och E6/E20 i Göteborg. De kan vara avstängda, och is under plattan kan ge fel siffra.
 
 Väg bilen så som ni reser: full tank, vatten, gasol, packning och alla ombord. Annars mäter du en annan bil än den du kör.
+
+<!--verktyg-->
 
 ## Ligger du över? Ta bort i den här ordningen
 

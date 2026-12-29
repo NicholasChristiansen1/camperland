@@ -1,0 +1,43 @@
+---
+// Räknar ut hur mycket som får lastas. Allt räknas i webbläsaren, inget skickas eller sparas.
+---
+<section class="vt" data-lastvikt aria-label="Räkna ut lastvikten">
+  <h2>Så mycket får du lasta</h2>
+  <p class="vt-intro">Byt ut siffrorna mot dina egna. Totalvikt och tjänstevikt står i registreringsbeviset.</p>
+  <div class="vt-rad">
+    <label>Totalvikt, kg <input type="number" inputmode="numeric" min="0" value="3500" data-f="total" /></label>
+    <label>Tjänstevikt, kg <input type="number" inputmode="numeric" min="0" value="3000" data-f="tjanst" /></label>
+  </div>
+  <div class="vt-rad">
+    <label>Passagerare, kg <span class="hint">inte föraren</span><input type="number" inputmode="numeric" min="0" value="140" data-f="last" /></label>
+    <label>Cyklar och ställ, kg <span class="hint">&nbsp;</span><input type="number" inputmode="numeric" min="0" value="65" data-f="last" /></label>
+    <label>Extra vatten, liter <span class="hint">utöver tjänstevikten</span><input type="number" inputmode="numeric" min="0" value="50" data-f="last" /></label>
+    <label>Tillbehör, kg <span class="hint">markis, batteri med mera</span><input type="number" inputmode="numeric" min="0" value="55" data-f="last" /></label>
+    <label>Packning, kg <span class="hint">kläder, mat och prylar</span><input type="number" inputmode="numeric" min="0" value="160" data-f="last" /></label>
+  </div>
+  <div class="vt-matare" aria-hidden="true"><span data-stapel></span></div>
+  <p class="vt-svar" role="status" data-svar></p>
+  <p class="vt-not">Föraren ingår i tjänstevikten. Räknaren tar inte hänsyn till axelvikterna. Säker blir du bara på en våg.</p>
+</section>
+<script>
+  import { lastvikt } from '../../lib/rakna';
+  const fmt = (n: number) => n.toLocaleString('sv-SE');
+  for (const root of document.querySelectorAll<HTMLElement>('[data-lastvikt]')) {
+    const get = (f: string) => [...root.querySelectorAll<HTMLInputElement>(`[data-f="${f}"]`)].map((i) => Number(i.value) || 0);
+    const svar = root.querySelector<HTMLElement>('[data-svar]')!;
+    const stapel = root.querySelector<HTMLElement>('[data-stapel]')!;
+    const rita = () => {
+      const r = lastvikt(get('total')[0], get('tjanst')[0], get('last'));
+      svar.className = 'vt-svar';
+      if (!r) { svar.textContent = 'Totalvikten måste vara högre än tjänstevikten.'; stapel.style.width = '0'; return; }
+      stapel.style.width = `${Math.min(100, (r.lastat / r.far) * 100)}%`;
+      const niva = r.kvar < 0 ? 'nej' : r.kvar < r.far * 0.15 ? 'nara' : 'ja';
+      svar.classList.add(niva); stapel.className = niva;
+      svar.textContent = r.kvar < 0
+        ? `Du ligger ${fmt(-r.kvar)} kilo över. Något måste stanna hemma.`
+        : `Du har ${fmt(r.kvar)} kilo kvar av ${fmt(r.far)}.${niva === 'nara' ? ' Det är lite. Väg bilen innan ni åker.' : ''}`;
+    };
+    root.addEventListener('input', rita);
+    rita();
+  }
+</script>
