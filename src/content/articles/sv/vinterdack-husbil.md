@@ -2,7 +2,7 @@
 title: "Vinterdäck på husbilen – 3 mm räcker inte alltid"
 seoTitle: "Vinterdäck på husbil: regler och mönsterdjup"
 lead: "Väger husbilen mer än 3 500 kilo kräver Sverige djupare mönster än på en vanlig bil. Så läser du däcken innan du kör norrut eller mot Alperna."
-date: "2026-12-30T09:00:00+01:00"
+date: "2027-01-01T11:00:00+01:00"
 section: "lagar"
 sub: "Vinter"
 translationKey: "vinterdack-husbil"

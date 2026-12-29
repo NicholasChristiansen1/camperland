@@ -25,6 +25,12 @@ const MANUELLT_DELADE = [
   // Publiceras men delas inte: högst tre delningar den 3 januari.
   'https://camperland.se/nyborjarskolan/barn-i-husbilen',
   'https://camperland.se/nyborjarskolan/bo-i-husbil-aret-runt',
+  // 1 januari: kommunens ställplatser delas i stället.
+  'https://camperland.se/lagar-och-regler/vinterdack-husbil',
+  // 2 januari: Adria-återkallelsen, vikterna och 10 ampere delas i stället.
+  'https://camperland.se/nyheter/carthago-malibu-thor-hymer-kop',
+  'https://camperland.se/nyheter/fendt-next-380-latt-husvagn',
+  'https://camperland.se/lagar-och-regler/overlast-husbil-boter',
 ];
 
 // Färdiga texter som används i stället för AI-texten (godkända av ägaren).

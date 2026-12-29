@@ -2,7 +2,7 @@
 title: "Tjänstevikt, totalvikt, lastvikt – så räknar du"
 seoTitle: "Husbilens vikter: tjänstevikt, totalvikt och maxlast"
 lead: "500 kilo låter som gott om plats. Räkna in familjen, cyklarna och vattnet, så är det nästan borta. Så här gör du sista räkningen på en våg."
-date: "2027-01-02T09:00:00+01:00"
+date: "2027-01-02T13:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vikter"
 translationKey: "husbilens-vikter"
