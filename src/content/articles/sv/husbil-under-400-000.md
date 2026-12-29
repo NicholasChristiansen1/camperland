@@ -49,7 +49,7 @@ De här annonserna kommer nästan bara från handlare. Där betalar du mer, men 
 Det är vår tumregel, inte en officiell siffra. En husbil som är omkring 20 år kan behöva mycket det första året:
 
 - **Däck.** Fråga efter tillverkningsåret, inte mönstret.
-- **Kamrem.** Fråga när den byttes och be om kvittot. Räkna med ett byte om svaret är "det gjorde nog förra ägaren".
+- **Kamrem.** Fråga när den byttes och be om kvittot. Räkna med ett byte om svaret är "det gjorde nog förra ägaren". Vissa motorer har kedja i stället, och då slipper du.
 - **Bodelsbatteri.** Prova lamporna med sladden urdragen.
 - **Gasol.** Boka en [täthetskontroll](/teknik/gasolkontroll-husbil-husvagn).
 - **Tätningar** runt takluckor och fönster.
