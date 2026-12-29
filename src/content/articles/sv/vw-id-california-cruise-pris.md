@@ -8,7 +8,7 @@ sub: "Nya modeller"
 source: "Volkswagen Transportbilar"
 sourceUrl: "https://via.tt.se/pressmeddelande/4699432/saljstart-for-helt-eldrivna-volkswagen-id-california-cruise-i-sverige"
 translationKey: "vw-id-california-cruise-pris"
-draft: true
+draft: false
 image: "/bilder/vw-id-california-cruise-pris.jpg"
 imageAlt: "Grön Volkswagen ID. Buzz parkerad vid en äng"
 imageCredit: "Autotrader UK / Unsplash"

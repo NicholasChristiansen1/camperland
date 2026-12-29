@@ -6,7 +6,7 @@ date: "2027-01-13T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "gammal-husbil-peugeot-j5"
-draft: true
+draft: false
 image: "/bilder/gammal-husbil-peugeot-j5.jpg"
 imageAlt: "Äldre husbil med alkov på Fiat Ducato framför vass"
 imageCredit: "Kateryna Zhylinska / Unsplash"

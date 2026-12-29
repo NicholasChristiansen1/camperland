@@ -6,7 +6,7 @@ date: "2027-01-14T11:00:00+01:00"
 section: "massor"
 sub: "Mässor 2027"
 translationKey: "husbilsmassor-2027"
-draft: true
+draft: false
 image: "/bilder/husbilsmassor-2027-stockholm-elmia.jpg"
 imageAlt: "En klassisk Volkswagenbuss mellan två husbilar"
 imageCredit: "Anatol Rurac / Unsplash"

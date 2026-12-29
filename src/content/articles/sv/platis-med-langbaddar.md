@@ -6,7 +6,7 @@ date: "2027-01-12T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "platis-med-langbaddar"
-draft: true
+draft: false
 image: "/bilder/platis-med-langbaddar.jpg"
 imageAlt: "Säng i en skåpbil med öppna bakdörrar mot en äng"
 imageCredit: "Ion Tolstoy / Unsplash"

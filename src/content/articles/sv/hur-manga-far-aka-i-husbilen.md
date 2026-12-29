@@ -6,7 +6,7 @@ date: "2026-12-31T07:00:00+01:00"
 section: "lagar"
 sub: "Trafikregler"
 translationKey: "hur-manga-far-aka-i-husbilen"
-draft: true
+draft: false
 image: "/bilder/hur-manga-far-aka-i-husbilen.jpg"
 imageAlt: "Ett vänskapsgäng framför en husbil med alkov på en parkering"
 imageCredit: "Alexandr Choi / Unsplash"
