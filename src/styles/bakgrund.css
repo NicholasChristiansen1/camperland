@@ -8,4 +8,4 @@ main.wrap { background: #fff; max-width: calc(var(--max) + 24px); margin-top: 28
   main.wrap { margin-top: 130px; padding: 1px 16px 24px; border-radius: 16px 16px 0 0; box-shadow: 0 -4px 20px rgba(0, 20, 40, .25); }
   .site-footer { margin-top: 0; }
 }
-.landskap-foto { margin: 18px 0 0; font-size: 12px; color: #999; }
+.landskap-foto { margin: 18px auto 0; font-size: 12px; color: #999; }

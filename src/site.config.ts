@@ -1,7 +1,7 @@
 // Inställningar för hela sajten. Ändra här, inte i komponenterna.
 export const site = {
   // Bakgrunden bakom hela sajten: 'sommar', 'kvall' eller 'tecknad' (se landskap längst ner).
-  landskap: 'sommar' as 'sommar' | 'kvall' | 'tecknad',
+  landskap: 'tecknad' as 'sommar' | 'kvall' | 'tecknad',
   name: 'camperland',
   domain: 'camperland.se',
   // Ansvarig utgivare (kräver utgivningsbevis). Tom = visas inte; då visas "Drivs av" i stället.
