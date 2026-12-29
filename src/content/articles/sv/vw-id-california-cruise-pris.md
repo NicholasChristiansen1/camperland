@@ -56,4 +56,4 @@ Du som behöver en familjebil till vardags och sover i den några helger om åre
 
 Vill du hellre ha diesel? Det mindre syskonet Caddy California Maxi kan också beställas, från 550 500 kronor. Den har ett litet utdragbart kök. Ännu billigare är [flera campingbilar på Renault Trafic](/kopguider/renault-trafic-campervan), men de säljs i andra länder.
 
-*Priserna är Volkswagens rekommenderade priser i Sverige, med moms, i december 2026.*
+*Priserna är Volkswagens rekommenderade priser i Sverige, med moms, i december 2026. Bilden visar en vanlig ID. Buzz.*
