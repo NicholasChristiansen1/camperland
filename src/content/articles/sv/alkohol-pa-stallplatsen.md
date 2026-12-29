@@ -2,7 +2,7 @@
 title: "Vin på ställplatsen – vem flyttar bilen i natt?"
 seoTitle: "Alkohol i husbilen: får du dricka på ställplatsen?"
 lead: "Ni har skålat och krupit till kojs. Då knackar det på dörren: bilen måste flyttas. Vem av er får köra?"
-date: "2026-12-31T15:00:00+01:00"
+date: "2026-12-31T09:00:00+01:00"
 section: "lagar"
 sub: "Trafikregler"
 translationKey: "alkohol-pa-stallplatsen"

@@ -2,7 +2,7 @@
 title: "310 kr per natt – därför anmäldes kommunen"
 seoTitle: "Kommunala ställplatser: ny lag 2027 skärper kraven"
 lead: "Kommunens ställplats är ofta billigast på orten. En campingägare anser att det är olagligt, och vid nyår skärps kraven på kommunerna."
-date: "2026-12-31T11:00:00+01:00"
+date: "2026-12-31T07:00:00+01:00"
 section: "nyheter"
 sub: "Ställplatser"
 source: "Konkurrensverket, riksdagen, Bohusläningen"
