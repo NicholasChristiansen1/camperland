@@ -10,7 +10,6 @@ verktyg: "skatt"
 image: "/bilder/husbilsskatt-2027.jpg"
 imageAlt: "Husbil med campingstolar uppställd på en gräsplan"
 imageCredit: "lucas Favre / Unsplash"
-draft: true
 ---
 
 Skatteavin är sällan rolig läsning. Den är inte särskilt begriplig heller. Men det är bara tre saker som avgör summan: årtalet, bränslet och antingen vikten eller utsläppet.

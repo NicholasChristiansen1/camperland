@@ -9,7 +9,6 @@ translationKey: "gratis-farja-husbil"
 image: "/bilder/gratis-farja-husbil.jpg"
 imageAlt: "Den gula linfärjan Karna i Vaxholm på väg över vattnet med bilar ombord"
 imageCredit: "Rasmus Andersen / Unsplash"
-draft: true
 ---
 
 Alla pratar om vad färjan till kontinenten kostar. Få pratar om de gula färjorna som redan ingår i vägen. Trafikverket har [41 färjeleder](https://www.trafikverket.se/resa-och-trafik/farjetrafik/). Här är sex gratis turer som är värda en omväg.

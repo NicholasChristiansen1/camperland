@@ -10,7 +10,6 @@ verktyg: "quiz"
 image: "/bilder/husbilsquiz.jpg"
 imageAlt: "Husvagn med tänd belysning och öppen dörr i kvällsljus"
 imageCredit: "Stephan Widua / Unsplash"
-draft: true
 ---
 
 Det finns två sorters husbilsägare: de som tror att de kan allt om vikter, och de som har stått på en våg. Vilken är du?

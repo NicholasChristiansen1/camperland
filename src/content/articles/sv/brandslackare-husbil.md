@@ -9,7 +9,6 @@ translationKey: "brandslackare-husbil"
 image: "/bilder/brandslackare-husbil.jpg"
 imageAlt: "Röd brandsläckare på en betongvägg"
 imageCredit: "Jakub Żerdzicki / Unsplash"
-draft: true
 ---
 
 I en husbil sover du två meter från spisen, med gasol under golvet och en dörr att ta dig ut genom. Då ska släckaren vara rätt, och den ska sitta rätt.

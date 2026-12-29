@@ -9,7 +9,6 @@ translationKey: "vildmarksvagen-husbil"
 image: "/bilder/vildmarksvagen-husbil.jpg"
 imageAlt: "Väg som slingrar sig fram genom ett fjällandskap"
 imageCredit: "Niklas Sagrén / Unsplash"
-draft: true
 ---
 
 Snöhögar i juni, renar på vägen och ett vattenfall som dånar ner i en smal ravin. Vildmarksvägen är en av de finaste vägar du kan köra med husbil i Sverige. Den är också en av dem där flest saker kan gå fel om du inte har läst på.

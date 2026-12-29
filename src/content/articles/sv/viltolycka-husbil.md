@@ -9,7 +9,6 @@ translationKey: "viltolycka-husbil"
 image: "/bilder/viltolycka-husbil.jpg"
 imageAlt: "Skogsväg med varningsskyltar för älg på båda sidor"
 imageCredit: "Luke Merrill / Unsplash"
-draft: true
 ---
 
 Det smäller till i skymningen. Du stannar, hittar en buckla men inget djur. Ska du verkligen ringa polisen för det här?

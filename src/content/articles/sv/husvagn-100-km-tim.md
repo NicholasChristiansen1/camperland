@@ -10,7 +10,6 @@ verktyg: "slap"
 image: "/bilder/husvagn-100-km-tim.jpg"
 imageAlt: "Personbil med husvagn på en grusplan vid en skogskant"
 imageCredit: "André Dehne / Unsplash"
-draft: true
 ---
 
 Du ligger i 80 på motorvägen med lastbilarna i backspegeln. I Tyskland, Danmark och Norge får många husvagnar köra 100. I Sverige är det fortfarande 80 som gäller, och ingen vet säkert om det blir ändrat i mars.

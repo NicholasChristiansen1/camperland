@@ -10,7 +10,6 @@ verktyg: "slap"
 image: "/bilder/korkort-for-husvagn.jpg"
 imageAlt: "Husvagn parkerad längs en gata"
 imageCredit: "Markus Spiske / Unsplash"
-draft: true
 ---
 
 Husvagnen är köpt, kroken sitter där den ska och barnen har redan bråkat om sängarna. Då frågar svågern: "Får du ens dra den där?"

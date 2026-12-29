@@ -9,7 +9,6 @@ translationKey: "vinterbonad-husbil"
 image: "/bilder/vinterbonad-husbil.jpg"
 imageAlt: "Husvagn uppställd i snö vid en skogskant"
 imageCredit: "Kirill Sh / Unsplash"
-draft: true
 ---
 
 Alla husbilar blir varma i maj. Frågan är vad som händer i Funäsdalen i februari, när vattnet ska rinna klockan sju på morgonen.
