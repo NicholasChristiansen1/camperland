@@ -27,3 +27,17 @@
 .quiz-facit { margin: 10px 0 0; font-size: 16px; }
 .quiz-facit a { text-decoration: underline; }
 .quiz .vt-svar { position: sticky; bottom: 0; }
+.va-val { margin: 10px 0; padding: 10px 12px; border: 1px solid #bbb; border-radius: 4px; background: #fff; display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 2px 12px; }
+.va-val legend { padding: 0 4px; font-weight: 700; }
+.vt .va-val label { display: flex; align-items: center; gap: 8px; margin: 0; min-height: 40px; cursor: pointer; }
+.vt .va-val input { width: 20px; height: 20px; margin: 0; flex: none; }
+.va-lista { list-style: none; margin: 8px 0 0; padding: 0; background: #fff; }
+.va-lista li { display: flex; justify-content: space-between; gap: 14px; margin: 0; padding: 10px 14px; border-bottom: 1px solid #ddd; font-size: 16px; line-height: 1.35; }
+.va-lista a { text-decoration: underline; }
+.va-lista small { display: block; margin-top: 2px; font-size: 13px; color: #555; }
+.va-lista strong { white-space: nowrap; }
+.va-tips { margin: 10px 0 0; font-size: 15px; line-height: 1.4; }
+.va-gammal { color: var(--brand); font-weight: 700; }
+.va-bred { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.va-test { margin: 6px 0 10px; padding: 10px 14px; background: #fff; border-left: 4px solid #e69a00; font-size: 15px; line-height: 1.4; }
+.va-test a { text-decoration: underline; }

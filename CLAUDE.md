@@ -16,7 +16,7 @@
 - Reportage (egna intervjuer, vinjetten `reportage`): följ `REPORTAGE.md`. Transkriberingar läggs aldrig i repot.
 - AI publicerar aldrig på egen hand: lägg nya artiklar som `draft: true` eller i en PR tills ägaren har godkänt, om ägaren inte uttryckligen sagt "publicera".
 - Vinjetter, menyn och språktexter ändras i `src/i18n/config.ts`. Fasta inställningar i `src/site.config.ts`.
-- Räknare och quiz: sätt `verktyg: "lastvikt" | "slap" | "skatt" | "quiz"` i artikeln och `<!--verktyg-->` på egen rad där den ska synas (`src/components/verktyg/`, reglerna i `src/lib/rakna.ts`, frågorna i `src/lib/quiz.ts`; kör `node scripts/testa-rakna.mjs` efter ändringar). Startsidan visar de tre nyaste.
+- Räknare och quiz: sätt `verktyg: "lastvikt" | "slap" | "skatt" | "vagavgift" | "quiz"` i artikeln och `<!--verktyg-->` på egen rad där den ska synas (`src/components/verktyg/`, reglerna i `src/lib/rakna.ts`, vägavgifternas priser i `src/lib/vagavgifter.ts` som ses över varje nyår, frågorna i `src/lib/quiz.ts`; kör `node scripts/testa-rakna.mjs` efter ändringar). Startsidan visar de tre nyaste.
 - Tid på sidan: `Base.astro` skickar sidvisningar av `/matt/30-sekunder` och `/matt/60-sekunder` till Vercel Analytics efter så lång synlig tid. Andelen = unika besökare på `/matt/60-sekunder` delat med alla. Räkna bort dem ur totala sidvisningar.
 - Mindre bildstorlekar görs vid bygget (`scripts/bildstorlekar.mjs`), visa artikelbilder med `src/components/Bild.astro`.
 - Kör `npm run build` innan push; bygget får inte ha fel.

@@ -1,0 +1,103 @@
+---
+// Räknar ihop broar, vinjetter och vägavgifter. Priserna ligger i src/lib/vagavgifter.ts. Inget sparas.
+import { KONTROLLERAD, PRISAR } from '../../lib/vagavgifter';
+import { site } from '../../site.config';
+const fel = `mailto:${site.emails.redaktion}?subject=${encodeURIComponent('Vägavgiftsräknaren visar fel')}&body=${encodeURIComponent('Min resa och husbil:\n\nRäknaren visar:\n\nRätt pris är (gärna med länk):\n')}`;
+---
+<section class="vt va" data-vagavgift aria-label="Räkna ut vägavgifterna">
+  <h2>Räkna ut vägavgifterna</h2>
+  <p class="va-test"><strong>Testversion.</strong> Priserna kontrollerades {KONTROLLERAD}, men något kan vara fel. Kontrollera alltid hos den officiella källan före resan, för fel vinjett kan ge böter. Ser du ett fel? <a href={fel}>Mejla {site.emails.redaktion}</a>.</p>
+  <div class="vt-rad">
+    <label>Du kör <select data-f="ekipage"><option value="husbil">Husbil</option><option value="husvagn">Bil med husvagn</option></select></label>
+    <label data-visa="husbil">Totalvikt <select data-f="vikt"><option value="latt">Högst 3,5 ton</option><option value="tung">Över 3,5 ton</option></select></label>
+    <label data-visa="husbil">Längd med cykelhållare <select data-f="langd"><option value="kort">Högst 6 meter</option><option value="lang" selected>6–10 meter</option></select></label>
+    <label>Resa <select data-f="resa"><option value="2">Tur och retur</option><option value="1">Enkel</option></select></label>
+  </div>
+  <fieldset class="va-val">
+    <legend>Du kör genom</legend>
+    <label><input type="checkbox" data-f="oresund" checked /> Öresundsbron</label>
+    <label><input type="checkbox" data-f="storabalt" checked /> Stora Bält</label>
+    <label><input type="checkbox" data-f="tyskland" checked /> Tyskland</label>
+    <label><input type="checkbox" data-f="osterrike" checked /> Österrike</label>
+    <label><input type="checkbox" data-f="schweiz" /> Schweiz</label>
+    <label><input type="checkbox" data-f="norge" /> Norge</label>
+  </fieldset>
+  <div class="vt-rad va-bred">
+    <label data-visa="bro">Avtal på broarna <select data-f="avtal"><option value="nej">Nej, betalar på plats</option><option value="ja">Ja</option></select></label>
+    <label data-visa="at">Väg i Österrike <select data-f="vag">
+      <option value="brenner">Brenner, mot Italien</option>
+      <option value="tauern">Tauern, mot Villach</option>
+      <option value="karawanken">Tauern och Karawanken, mot Slovenien</option>
+      <option value="annan">Annan väg</option>
+    </select></label>
+    <label data-visa="at-latt">I Österrike <select data-f="at-stannar"><option value="genom">Bara igenom, en dag</option><option value="stannar">Stannar där</option></select></label>
+    <label data-visa="at-dagar">Dagar i Österrike <span class="hint">första till sista dagen</span><input type="number" inputmode="numeric" min="1" max="365" value="7" data-f="at-dagar" /></label>
+    <label data-visa="at-km">Motorväg i Österrike, km <span class="hint">totalt, en väg</span><input type="number" inputmode="numeric" min="0" max="2000" value="100" data-f="km" /></label>
+    <label data-visa="at-tung">Avgasklass <select data-f="avgas"><option value="VI">Euro 6</option><option value="V">Euro 5</option><option value="IV">Euro 4</option><option value="III">Euro 3 eller äldre</option></select></label>
+    <label data-visa="at-tung">Axlar på husbilen <select data-f="axlar"><option value="2">2</option><option value="3">3</option></select></label>
+    <label data-visa="ch-tung">I Schweiz <select data-f="ch-stannar"><option value="genom">Bara igenom, en dag</option><option value="stannar">Stannar där</option></select></label>
+    <label data-visa="ch-dagar">Dagar i Schweiz <span class="hint">även stillastående dagar</span><input type="number" inputmode="numeric" min="1" max="365" value="7" data-f="ch-dagar" /></label>
+  </div>
+  <p class="vt-svar ja" role="status" data-svar></p>
+  <ul class="va-lista" data-lista></ul>
+  <p class="va-tips" data-spara hidden></p>
+  <p class="va-tips" data-f1 hidden><strong>Kontrollera fält F.1 i registreringsbeviset.</strong> Österrike räknar på den tekniska totalvikten. Står det mer än 3 500 kan du behöva GO-Box, även om husbilen är nedviktad.</p>
+  <p class="vt-not">Priser för {PRISAR}, kontrollerade {KONTROLLERAD}. Utländska belopp är omräknade med Riksbankens kurs den 29 december 2026. Bränsle, färjor och miljözoner ingår inte. Länken på varje rad går till källan.</p>
+  <p class="vt-not va-gammal" data-gammal={PRISAR} hidden>Priserna är från {PRISAR} och kan ha ändrats.</p>
+</section>
+<script>
+  import { vagavgifter, summa, type Resa, type Vag, type Avgas, type Post } from '../../lib/vagavgifter';
+  const fmt = (n: number) => Math.round(n).toLocaleString('sv-SE');
+  for (const root of document.querySelectorAll<HTMLElement>('[data-vagavgift]')) {
+    const el = (f: string) => root.querySelector<HTMLInputElement | HTMLSelectElement>(`[data-f="${f}"]`)!;
+    const pa = (f: string) => (el(f) as HTMLInputElement).checked;
+    const tal = (f: string, min: number) => Math.min(2000, Math.max(min, Math.round(Number(el(f).value)) || min));
+    const visa = (namn: string, ja: boolean) => root.querySelectorAll<HTMLElement>(`[data-visa="${namn}"]`).forEach((e) => { e.hidden = !ja; });
+    const q = (s: string) => root.querySelector<HTMLElement>(s)!;
+    const rad = (p: Post) => {
+      const li = document.createElement('li');
+      const text = document.createElement('span'), land = document.createElement('b'), a = document.createElement('a'), kr = document.createElement('strong');
+      land.textContent = `${p.land}: `;
+      a.href = p.kalla; a.rel = 'nofollow noopener'; a.target = '_blank'; a.textContent = p.vad;
+      text.append(land, a);
+      const liten = [p.original, p.tips].filter(Boolean).join('. ');
+      if (liten) { const s = document.createElement('small'); s.textContent = liten; text.append(s); }
+      kr.textContent = `${fmt(p.kr)} kr`;
+      li.append(text, kr);
+      return li;
+    };
+    const rita = () => {
+      const husbil = el('ekipage').value === 'husbil', tung = husbil && el('vikt').value === 'tung';
+      const at = pa('osterrike'), ch = pa('schweiz'), bro = pa('oresund') || pa('storabalt');
+      const atStannar = el('at-stannar').value === 'stannar', chStannar = el('ch-stannar').value === 'stannar';
+      visa('husbil', husbil); visa('bro', bro); visa('at', at); visa('at-latt', at && !tung); visa('at-dagar', at && !tung && atStannar);
+      visa('at-tung', at && tung); visa('at-km', at && tung && el('vag').value === 'annan'); visa('ch-tung', ch && tung); visa('ch-dagar', ch && tung && chStannar);
+      const r: Resa = {
+        ekipage: husbil ? 'husbil' : 'husvagn', tung, lang: el('langd').value === 'lang', turOchRetur: el('resa').value === '2', broavtal: el('avtal').value === 'ja',
+        oresund: pa('oresund'), storabalt: pa('storabalt'), tyskland: pa('tyskland'), norge: pa('norge'),
+        osterrike: at ? { vag: el('vag').value as Vag, vistelse: atStannar ? tal('at-dagar', 1) : 'genom', axlar: el('axlar').value === '3' ? 3 : 2, avgas: el('avgas').value as Avgas, km: tal('km', 0) } : undefined,
+        schweiz: ch ? { vistelse: chStannar ? tal('ch-dagar', 1) : 'genom' } : undefined,
+      };
+      const poster = vagavgifter(r), kr = summa(poster);
+      q('[data-svar]').textContent = !poster.length
+        ? (r.norge ? 'Norge har många vägtullar och priset beror på vägen, så vi räknar inte ut det här.' : 'Välj minst ett land eller en bro.')
+        : `${kr ? `Cirka ${fmt(Math.round(kr / 10) * 10)} kronor` : 'Inga avgifter'}${r.norge ? ', plus vägtullar i Norge' : ''}.`;
+      const rader = poster.map(rad);
+      if (r.norge) {
+        const n = rad({ land: 'Norge', vad: 'Vägtullar, beror på vägen', kr: 0, kalla: 'https://www.autopass.no/en/user/rates-and-discounts/',
+          tips: tung ? 'Över 3 500 kg behöver du avtal och bombricka för att betala samma pris som en personbil.' : 'Med avtal och bombricka får du 20 procents rabatt på de flesta vägar.' });
+        n.querySelector('strong')!.textContent = 'ingår ej';
+        rader.push(n);
+      }
+      q('[data-lista]').replaceChildren(...rader);
+      const med = summa(vagavgifter({ ...r, broavtal: true })), utan = summa(vagavgifter({ ...r, broavtal: false }));
+      const spara = q('[data-spara]');
+      spara.hidden = r.broavtal || !bro || utan - med < 50;
+      spara.textContent = `Med avtal på broarna sparar du ungefär ${fmt(Math.round((utan - med) / 10) * 10)} kronor på resan${r.oresund ? ', årsavgiften inräknad' : ''}.`;
+      q('[data-f1]').hidden = !(at && husbil && !tung);
+    };
+    q('[data-gammal]').hidden = new Date().getFullYear() <= Number(q('[data-gammal]').dataset.gammal);
+    root.addEventListener('input', rita);
+    rita();
+  }
+</script>

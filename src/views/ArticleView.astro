@@ -10,6 +10,7 @@ import Bild from '../components/Bild.astro';
 import Lastvikt from '../components/verktyg/Lastvikt.astro';
 import Slap from '../components/verktyg/Slap.astro';
 import Skatt from '../components/verktyg/Skatt.astro';
+import Vagavgift from '../components/verktyg/Vagavgift.astro';
 import Quiz from '../components/verktyg/Quiz.astro';
 import { splitBody } from '../lib/brodtext';
 import '../styles/verktyg.css';
@@ -30,7 +31,7 @@ const near = relatedTo(article, all, 5).filter((a) => !article.body?.includes(ar
 const tips = parts.some((p) => p.kind === 'tips') ? near[0] : undefined;
 const related = near.filter((a) => a !== tips).slice(0, 4);
 const more = all.filter((a) => a.id !== article.id && a !== tips && !related.includes(a)).slice(0, 12);
-const tools = { lastvikt: Lastvikt, slap: Slap, skatt: Skatt, quiz: Quiz };
+const tools = { lastvikt: Lastvikt, slap: Slap, skatt: Skatt, vagavgift: Vagavgift, quiz: Quiz };
 const Tool = d.verktyg && tools[d.verktyg];
 const url = new URL(articlePath(article), Astro.site).toString();
 const alternates = d.translationKey
