@@ -54,6 +54,8 @@ export async function runWatch({ dagar = 2, max } = {}) {
 export async function GET(request) {
   const secret = process.env.CRON_SECRET;
   if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) return json(401, { error: 'unauthorized' });
+  // Avstängd 2026-12-30: nyhetsbevakningen görs i projektet utan API-kostnad. Slå på igen med BEVAKNING_PA=1 i Vercel.
+  if (process.env.BEVAKNING_PA !== '1') return json(200, { skipped: 'bevakningen är avstängd (sätt BEVAKNING_PA=1)' });
   // En källgrupp per dag och sju grupper: varje grupp söks var sjunde dag, så sökningen måste täcka hela veckan
   // (plus en dag marginal). Med bara 2 dagar missades nyheter från fem av sju dagar.
   return json(200, await runWatch({ dagar: KALLOR.length + 1 }));
