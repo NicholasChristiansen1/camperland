@@ -34,13 +34,14 @@ Kör du bara en del av sträckan betalar du bara för de stationer du passerar. 
 
 Med ett AutoPASS-avtal sjunker summan till cirka 73 kronor (68,80 norska). För en enda resa är skillnaden liten. Ska du köra runt i Norge i flera veckor är det mer att spara, eftersom rabatten på 20 procent gäller på många vägar.
 
-## Tung husbil betalar oftast som en personbil
+## Över 3,5 ton? Då behövs bombrickan
 
-Det är lätt att tro att allt över 3,5 ton räknas som lastbil i de norska vägtullarna. Så är det inte. Bilar i klass M1 hör till den billiga gruppen oavsett vikt, och [de flesta husbilar är M1](https://www.vegfinans.no/takster-og-fritak), skriver vägtullsbolaget Vegfinans.
+Väger husbilen mer än 3,5 ton kan den ändå få samma pris som en personbil. Men då krävs två saker, enligt [AutoPASS](https://www.autopass.no/en/user/rates-and-discounts/):
 
-Men det finns ett villkor. Väger husbilen mer än 3,5 ton krävs [avtal och bombricka](https://www.autopass.no/en/user/rates-and-discounts/) för att du ska få det billiga priset, enligt AutoPASS.
+- Husbilen är registrerad i klass M1, personbil. Det är de flesta husbilar. Titta i fält J i registreringsbeviset.
+- Du har ett avtal och en bombricka i rutan. Är husbilen svenskregistrerad ska du också kontakta företaget som du har avtalet med, så att den hamnar i rätt grupp.
 
-Är husbilen registrerad som lastbil och väger mer än 3,5 ton hamnar du i den dyra gruppen. Då kostar de fem stationerna 260 norska kronor efter halveringen.
+Utan bricka räknas den som ett tungt fordon. Då kostar de fem stationerna cirka 275 kronor (260 norska) i stället för 73. Detsamma gäller en husbil över 3,5 ton som är registrerad som lastbil, även med bricka. Beställ brickan i god tid, för den kommer med posten.
 
 Husvagnen kostar inget extra. Avgiften gäller bilen, [inte släpet](https://bomkalk.no/bompenger-bobil-og-tilhenger/).
 
