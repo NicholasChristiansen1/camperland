@@ -2,7 +2,7 @@
 title: "Tre av tio husvagnar får anmärkning – därför"
 seoTitle: "Besiktning av husvagn: vanliga fel och hur ofta"
 lead: "I Södermanland har fyra av tio husvagnar brister vid besiktningen. Ett dunkande från draget kan avslöja det vanligaste felet långt innan."
-date: "2027-01-13T11:00:00+01:00"
+date: "2027-01-13T09:00:00+01:00"
 section: "statistik"
 sub: "Besiktning"
 source: "Bilprovningen"

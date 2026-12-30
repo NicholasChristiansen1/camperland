@@ -2,7 +2,7 @@
 title: "En flaska gasol – två veckor eller ett dygn"
 seoTitle: "Hur länge räcker en gasolflaska på 11 kg i husbilen?"
 lead: "Kylen drar några hekto om dygnet. Värmen kan tömma samma flaska före frukost dagen därpå. Så räknar du ut hur länge din räcker."
-date: "2027-01-16T11:00:00+01:00"
+date: "2027-01-16T15:00:00+01:00"
 section: "teknik"
 sub: "Gasol"
 translationKey: "gasolflaska-hur-lange-racker"

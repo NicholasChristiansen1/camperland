@@ -2,7 +2,7 @@
 title: "Adria Twin – sju år gammal kostar den 849 000"
 seoTitle: "Adria Twin: pris ny och begagnad, mått och lastvikt"
 lead: "En ny Adria Twin kostar från 1,1 miljoner kronor. En från 2020 stod för 849 000. Här är priserna, måtten och återkallelsen att fråga om."
-date: "2027-01-19T09:00:00+01:00"
+date: "2027-01-19T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "adria-twin-begagnad-pris"
