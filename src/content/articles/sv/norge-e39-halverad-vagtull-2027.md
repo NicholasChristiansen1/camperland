@@ -14,7 +14,7 @@ imageAlt: "Landsväg med gul mittlinje vid en hängbro i Norge"
 imageCredit: "Julia Taubitz / Unsplash"
 ---
 
-Rullar du av färjan i Kristiansand för att köra västerut möter du fem vägtullar på rad. I dag kostar de tillsammans cirka 185 kronor (175 norska) för en vanlig husbil utan avtal. Från den 1 januari kostar de cirka 91 kronor (86 norska).
+Rullar du av färjan i Kristiansand för att köra västerut möter du fem vägtullar på rad. I dag kostar de tillsammans cirka 185 kronor (175 norska) för en husbil på högst 3,5 ton utan avtal. Från den 1 januari kostar de cirka 91 kronor (86 norska).
 
 Det visar de nya priserna från vägtullsbolaget [Ferde](https://ferde.no/bomanlegg-og-priser/e39-kristiansand-lyngdal).
 
