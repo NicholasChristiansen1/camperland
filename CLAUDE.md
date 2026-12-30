@@ -26,7 +26,7 @@ Kvalitetsregler (`api/_lib/kvalitet.js`, ägaren bestämmer reglerna): 13 regler
 
 ### Nyheter och guider bedöms olika (ägarens beslut 2026-12-30)
 - **Nyheter** (tidsbundna: något har hänt, ändras eller har ett datum): nyhetsstjärnan ovan, minst 9 av 15.
-- **Guider** (råd som håller över tid): nytta och sökintresse i stället för nyhetsstjärnan. Fyra frågor à 1–3 poäng, max 12. Riktmärke 8, inget stopp: under 8 förbättras guiden eller byter vinkel innan den publiceras.
+- **Guider** (råd som håller över tid): nytta och sökintresse i stället för nyhetsstjärnan. Fyra frågor à 1–3 poäng, max 12. Riktmärke 8 (redaktionens förslag, inte ägarens beslut), inget stopp: under 8 förbättras guiden eller byter vinkel innan den publiceras.
   - *Behov*: 1 = få läsare eller sällan, 2 = en tydlig grupp, 3 = nästan alla med husbil eller husvagn.
   - *Vinst*: 1 = bekvämlighet, 2 = sparar pengar eller besvär, 3 = skyddar mot stora kostnader, böter eller fara.
   - *Konkret hjälp*: 1 = allmänna råd, 2 = tydliga råd med exempel, 3 = steg, siffror eller checklista att använda direkt.
