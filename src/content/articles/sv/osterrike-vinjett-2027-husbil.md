@@ -2,7 +2,7 @@
 title: "Vinjetten du köpt – gäller först om 18 dagar"
 seoTitle: "Vinjett i Österrike 2027: så köper du rätt för husbil"
 lead: "Österrike har slopat klistermärket på rutan. Köper du fel digital vinjett på väg till skidorten kör du utan giltig vägavgift."
-kortsvar: "En husbil på högst 3,5 ton behöver en digital vinjett i Österrike. Den kostar 9,80 euro för en dag, 13 euro för tio dagar och 108,90 euro för ett år. Års- och tvåmånadersvinjetter som köps på nätet gäller först efter 18 dagar. Tyngre husbilar behöver en GO-Box."
+kortsvar: "En husbil på högst 3,5 ton behöver en digital vinjett i Österrike. Den kostar cirka 110 kronor för en dag, 146 för tio dagar och 1 222 för ett år (9,80, 13 och 108,90 euro). Års- och tvåmånadersvinjetter som köps på nätet gäller först efter 18 dagar. Tyngre husbilar behöver en GO-Box."
 date: "2026-12-30T07:00:00+01:00"
 section: "resor"
 sub: "Österrike"
