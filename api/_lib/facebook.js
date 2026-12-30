@@ -31,6 +31,42 @@ const MANUELLT_DELADE = [
   'https://camperland.se/nyheter/carthago-malibu-thor-hymer-kop',
   'https://camperland.se/nyheter/fendt-next-380-latt-husvagn',
   'https://camperland.se/lagar-och-regler/overlast-husbil-boter',
+  // 4 januari: högst tre delningar.
+  'https://camperland.se/resor/husbil-i-norge',
+  // 5 januari: högst tre delningar.
+  'https://camperland.se/nyborjarskolan/hund-i-husbilen',
+  'https://camperland.se/resor/tyskland-pristak-diesel-2027',
+  'https://camperland.se/kopguider/kopa-husbil-i-tyskland',
+  // 6 januari: högst tre delningar.
+  'https://camperland.se/resor/gasol-utomlands',
+  'https://camperland.se/lagar-och-regler/miljozoner-husbil-europa',
+  // 7 januari: högst tre delningar.
+  'https://camperland.se/resor/farja-med-husbil',
+  // 8 januari: högst tre delningar.
+  'https://camperland.se/kopguider/salja-husbilen-tryggt',
+  // 9 januari: högst tre delningar.
+  'https://camperland.se/kopguider/forsakra-husbilen',
+  // 10 januari: högst tre delningar.
+  'https://camperland.se/teknik/internet-i-husbilen',
+  // 11 januari: högst tre delningar.
+  'https://camperland.se/nyborjarskolan/laga-mat-i-husbilen',
+  // 12 januari: högst tre delningar.
+  'https://camperland.se/nyborjarskolan/backa-med-husvagn',
+  // 13 januari: högst tre delningar.
+  'https://camperland.se/gor-det-sjalv/byta-till-led',
+  // 14 januari: högst tre delningar.
+  'https://camperland.se/resor/hitta-stallplats',
+  // 15 januari: högst tre delningar.
+  'https://camperland.se/nyborjarskolan/kontroll-fore-avfard',
+  // 16 januari: högst tre delningar.
+  'https://camperland.se/gor-det-sjalv/tata-takluckan',
+  // 17 januari: högst tre delningar.
+  'https://camperland.se/lagar-och-regler/husbil-parkerad-pa-gatan',
+  // 18 januari: högst tre delningar.
+  'https://camperland.se/teknik/gasol-eller-dieselvarme',
+  'https://camperland.se/nyborjarskolan/husvagnens-bokstaver',
+  // 19 januari: högst tre delningar.
+  'https://camperland.se/kopguider/hobby-husvagn-begagnad-pris',
 ];
 
 // Färdiga texter som används i stället för AI-texten (godkända av ägaren).

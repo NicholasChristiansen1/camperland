@@ -2,7 +2,7 @@
 title: "Två skotrar i husbilen – då gäller lastbilsregler"
 seoTitle: "Färdskrivare i husbil över 7,5 ton: det här gäller"
 lead: "En förare var på väg till en skotertävling och hamnade i EU-domstolen. Nu vill EU-parlamentet att stora privata husbilar ska slippa färdskrivare."
-date: "2027-01-09T11:00:00+01:00"
+date: "2027-01-09T09:00:00+01:00"
 section: "lagar"
 sub: "Tung husbil"
 source: "Domstolsverket, Aboutcamp BtoB"

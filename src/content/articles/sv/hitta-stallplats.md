@@ -2,7 +2,7 @@
 title: "Hitta ställplats – så letar du som en van"
 seoTitle: "Hitta ställplats för husbil i Sverige och Europa"
 lead: "Klockan är åtta, platsen är full och alla ombord är hungriga. Så slipper du den kvällen, hemma och utomlands."
-date: "2027-01-14T09:00:00+01:00"
+date: "2027-01-14T11:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"
 translationKey: "hitta-stallplats"

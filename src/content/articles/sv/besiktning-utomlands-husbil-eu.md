@@ -2,7 +2,7 @@
 title: "Besiktning i Spanien – EU öppnar, Sverige väntar"
 seoTitle: "Besiktiga svensk husbil utomlands: vad EU vill ändra"
 lead: "Övervintrar du i Spanien måste husbilen ändå hem till svensk besiktning. EU är överens om att ändra på det, men det dröjer."
-date: "2027-01-08T11:00:00+01:00"
+date: "2027-01-08T07:00:00+01:00"
 section: "lagar"
 sub: "Besiktning"
 source: "Europaparlamentet, Transportstyrelsen"

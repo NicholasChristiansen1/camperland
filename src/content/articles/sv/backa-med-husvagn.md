@@ -2,7 +2,7 @@
 title: "Backa med husvagn – tricket som gör det lätt"
 seoTitle: "Backa med husvagn: så gör du, steg för steg"
 lead: "Flytta handen till rattens nederkant. Då går vagnen åt samma håll som handen, och hjärnan slipper tänka baklänges."
-date: "2027-01-12T09:00:00+01:00"
+date: "2027-01-12T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"
 translationKey: "backa-med-husvagn"
