@@ -38,6 +38,8 @@ Med ett AutoPASS-avtal sjunker summan till cirka 73 kronor (68,80 norska). För 
 
 Det är lätt att tro att allt över 3,5 ton räknas som lastbil i de norska vägtullarna. Så är det inte. Bilar i klass M1 hör till den billiga gruppen oavsett vikt, och [de flesta husbilar är M1](https://www.vegfinans.no/takster-og-fritak), skriver vägtullsbolaget Vegfinans.
 
+Men det finns ett villkor. Väger husbilen mer än 3,5 ton krävs [avtal och bombricka](https://www.autopass.no/en/user/rates-and-discounts/) för att du ska få det billiga priset, enligt AutoPASS.
+
 Är husbilen registrerad som lastbil och väger mer än 3,5 ton hamnar du i den dyra gruppen. Då kostar de fem stationerna 260 norska kronor efter halveringen.
 
 Husvagnen kostar inget extra. Avgiften gäller bilen, [inte släpet](https://bomkalk.no/bompenger-bobil-og-tilhenger/).
