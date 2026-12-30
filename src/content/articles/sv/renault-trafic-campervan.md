@@ -2,6 +2,7 @@
 title: "Renault Trafic som campervan – det här kostar den"
 seoTitle: "Renault Trafic campervan: pris, mått och varianter"
 lead: "Fem meter lång, två meter hög och sängplats för upp till fyra. Prislappen går från cirka 515 000 till 799 000 kronor, beroende på vem som har byggt den."
+kortsvar: "En ny Renault Trafic som campervan kostar från cirka 515 000 kronor i Tyskland till 799 000 kronor i Sverige, beroende på vem som har byggt den. Renaults egen SpaceNomad är 5,08 meter lång och 2,00 meter hög, har fyra sovplatser och får i snitt lasta 503 kilo."
 date: "2026-12-28T21:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -20,11 +21,15 @@ Den lockar dig som vill ha en enda bil till både jobbet och semestern. Men skil
 
 Priserna är från olika länder och skatten skiljer. Använd dem för att jämföra, inte som offert.
 
-- **Yucon Switch:** cirka 515 000 kronor (45 900 euro) [i Tyskland](https://www.yucon.de/en/renault-models/yucon-switch). Två sovplatser och upp till sju säten.
-- **Renault Trafic Escapade:** cirka 516 000 kronor (46 000 euro) [i Frankrike](https://www.renault.fr/camping-cars/trafic.html). Säng för två, litet kök och upp till sju säten.
-- **Antilope Van Flex:** cirka 594 000 kronor (52 900 euro) [i Tyskland](https://www.promobil.de/neuheiten/campervan-neuheiten-2026-kompakte-campingbusse-1/). Finns med en eller två sängar.
-- **Renault Trafic SpaceNomad:** cirka 668 000 kronor (59 500 euro) [i Frankrike](https://www.bodemerauto.com/blog/guide-dachat/renault-trafic-2026-spacenomad-et-nouveau-e-tech-electrique) i september, utan tillval. Lyfttak, fyra sovplatser och fem säten.
-- **Adria Active Pro:** [799 000 kronor i Sverige](https://ewfritid.se/sok-fordon/adria-active-pro-19171047/) för en ny bil av årsmodell 2024, enligt en annons i december 2026. Lyfttak och fem säten.
+| Modell | Pris | Säng och säten |
+| --- | --- | --- |
+| [Yucon Switch](https://www.yucon.de/en/renault-models/yucon-switch) | cirka 515 000 kr i Tyskland (45 900 euro) | 2 sovplatser, upp till 7 säten |
+| [Renault Trafic Escapade](https://www.renault.fr/camping-cars/trafic.html) | cirka 516 000 kr i Frankrike (46 000 euro) | Säng för 2, upp till 7 säten |
+| [Antilope Van Flex](https://www.promobil.de/neuheiten/campervan-neuheiten-2026-kompakte-campingbusse-1/) | cirka 594 000 kr i Tyskland (52 900 euro) | 1 eller 2 sängar |
+| [Renault Trafic SpaceNomad](https://www.bodemerauto.com/blog/guide-dachat/renault-trafic-2026-spacenomad-et-nouveau-e-tech-electrique) | cirka 668 000 kr i Frankrike (59 500 euro) | 4 sovplatser, 5 säten |
+| [Adria Active Pro](https://ewfritid.se/sok-fordon/adria-active-pro-19171047/) | 799 000 kr i Sverige | 5 säten |
+
+Escapade har ett litet kök. SpaceNomad och Adria Active Pro har lyfttak. Priset på SpaceNomad är från september och utan tillval. Adrian är en ny bil av årsmodell 2024, enligt en annons i december 2026.
 
 ## Går de att köpa i Sverige?
 

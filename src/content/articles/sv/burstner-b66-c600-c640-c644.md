@@ -2,6 +2,7 @@
 title: "Bürstner B66 – vilken av de tre passar dig?"
 seoTitle: "Bürstner B66: C600, C640 eller C644? Pris, mått, lastvikt"
 lead: "C600, C640 och C644 ser nästan likadana ut på parkeringen. Men det skiljer 60 000 kronor, 179 kilo lastvikt och en hel U-soffa."
+kortsvar: "C600 är kortast (5,99 meter), billigast (799 900 kronor) och får lasta mest (610 kilo). C640 har två långbäddar och kostar 809 900 kronor. C644 har U-soffa, taksäng och större kylskåp men får bara lasta 431 kilo. Den kostar 859 900 kronor."
 date: "2026-12-29T21:30:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -20,39 +21,23 @@ Alla tre är byggda på Fiat Ducato med 140 hästkrafter och automatlåda. Alla 
 
 Siffrorna kommer ur [Bürstners svenska datablad](https://www.buerstner.com/buerstner/01-relaunch-2025/technische-daten/2026-09-28-se/buerstner-technische-daten-2027-b66-c-se.pdf) för årsmodell 2027. En C600 av årsmodell 2026 är nästan identisk på pappret: [samma grundpris och fem kilo lättare](https://www.buerstner.com/buerstner/01-relaunch-2025/website/5-pdp-b66/se/technische-daten/se_buerstner_wv_2026_b66.pdf).
 
-**C600: den korta med säng på tvären**
+| | C600 | C640 | C644 |
+| --- | --- | --- | --- |
+| Passar för | Kort bil, säng på tvären | Långbäddar, mer golv | U-soffa, säng i taket |
+| Grundpris, kronor | 799 900 | 809 900 | 859 900 |
+| Längd | 5,99 m | 6,36 m | 6,36 m |
+| Säng | 1,97 × 1,57 m, smalare åt ena hållet | En på 2,05 m, en på 1,85 m | Taksäng på 2,04 m, soffa som går att bädda |
+| Kylskåp | 84 liter | 84 liter | 138 liter |
+| Gasol, plats för | Två flaskor på 11 kg | Två flaskor på 5 kg | En flaska på 2,5 kg |
+| Får lasta | 610 kg | 512 kg | 431 kg |
 
-- Grundpris: 799 900 kronor
-- Längd: 5,99 meter
-- Säng: 1,97 × 1,57 meter, smalare åt ena hållet
-- Kylskåp: 84 liter
-- Gasol: plats för två flaskor på 11 kilo
-
-**C640: långbäddar och mer golv**
-
-- Grundpris: 809 900 kronor
-- Längd: 6,36 meter
-- Sängar: en på 2,05 meter och en på 1,85
-- Kylskåp: 84 liter
-- Gasol: plats för två flaskor på 5 kilo
-
-**C644: U-soffa bak och säng i taket**
-
-- Grundpris: 859 900 kronor
-- Längd: 6,36 meter
-- Sängar: en [elektrisk taksäng](https://bilweb.se/vastra-gotalands-lan/burstner-b66-c644-u-soffa-taksang-hemma-for-visning-2027-husbil-halvintegrerad-379235) på 2,04 meter och en soffa som går att bädda
-- Kylskåp: 138 liter
-- Gasol: plats för en flaska på 2,5 kilo
+Taksängen i C644 är [elektrisk](https://bilweb.se/vastra-gotalands-lan/burstner-b66-c644-u-soffa-taksang-hemma-for-visning-2027-husbil-halvintegrerad-379235).
 
 Alla är 2,05 meter breda och 2,65 höga. Med sovtak blir höjden 2,75 meter.
 
 ## Så mycket får du lasta
 
-Ta totalvikten minus vikten i körklart skick, så får du det som är kvar till allt annat:
-
-- **C600:** 610 kilo
-- **C640:** 512 kilo
-- **C644:** 431 kilo
+Lastvikten i tabellen är totalvikten minus vikten i körklart skick. Det är vad som är kvar till allt annat.
 
 Föraren är redan inräknad, liksom diesel och en gasolflaska. Men av vattnet ingår bara 20 liter. Fyller du tanken tillkommer drygt 70 kilo.
 

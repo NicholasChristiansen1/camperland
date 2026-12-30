@@ -2,6 +2,7 @@
 title: "Husbil över bron: 1 410 kr – eller 550 kr"
 seoTitle: "Öresundsbron med husbil 2027: priser och rabatter"
 lead: "Från nyår blir det dyrare att ta husbilen över Öresundsbron. Men priset beror mest på hur du betalar, och skillnaden är 860 kronor per resa."
+kortsvar: "Från den 1 januari 2027 kostar det 550 kronor per enkel resa att köra en husbil på 6–10 meter över Öresundsbron med avtalet ØresundGO. I betalstationen kostar det 1 410 kronor. För en husbil på högst 6 meter är priserna 275 och 705 kronor."
 date: "2026-12-29T07:00:00+01:00"
 section: "resor"
 sub: "Danmark"
@@ -18,11 +19,13 @@ Kör du fram till betalstationen med en sju meter lång husbil efter nyår kosta
 
 ## Så mycket kostar det från 1 januari
 
-Priserna gäller enkel resa. Först priset med avtalet ØresundGO, sedan priset i betalstationen:
+Priserna gäller enkel resa:
 
-- **Husbil upp till 6 meter:** 275 eller 705 kronor
-- **Husbil 6–10 meter:** 550 eller 1 410 kronor
-- **Bil med husvagn, högst 15 meter totalt:** 550 eller 1 410 kronor
+| Fordon | Med ØresundGO | I betalstationen |
+| --- | --- | --- |
+| Husbil upp till 6 meter | 275 kronor | 705 kronor |
+| Husbil 6–10 meter | 550 kronor | 1 410 kronor |
+| Bil med husvagn, högst 15 meter totalt | 550 kronor | 1 410 kronor |
 
 För bil med husvagn gäller priset om bilen själv är högst 6 meter. Är husbilen över 10 meter, eller över 6 meter med släp, hamnar du i en dyrare klass. Alla klasser finns i [brons prislista](https://www.oresundsbron.com/da/priser).
 
