@@ -2,6 +2,7 @@
 title: "Plåtis eller husbil – så väljer du rätt storlek"
 seoTitle: "Campervan eller husbil? Skillnader i mått, vikt och plats"
 lead: "Nästan en och en halv meter skiljer dem åt på vägen. Men det är inte alltid den stora som får lasta mest."
+kortsvar: "Välj campervan om ni oftast är två, kör i städer och flyttar er nästan varje dag. Välj husbil om ni är fler, står längre på samma plats eller vill ha mer utrymme inne. I vår jämförelse av två Carado är campervanen 1,42 meter kortare och får lasta 155 kilo mer."
 date: "2026-12-19T09:45:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -17,23 +18,15 @@ En campervan, eller plåtis, är en ombyggd skåpbil. En traditionell husbil har
 
 Vi har jämfört två modeller från tyska Carado, båda med totalvikten 3 500 kilo.
 
-**[Plåtisen CV600](https://carado.com/de/en/motorhomes/camper-van/cv600)**
-
-- Längd: 5,99 meter
-- Bredd: 2,05 meter
-- Höjd: 2,58 meter
-- Sovplatser: 2 till 3
-- Färskvatten: 100 liter
-- Tjänstevikt: 2 756 kilo
-
-**[Husbilen T447](https://carado.com/se/sv/husbilar/halvintegrerade/t447)**
-
-- Längd: 7,41 meter
-- Bredd: 2,32 meter
-- Höjd: 2,90 meter
-- Sovplatser: 2 till 5
-- Färskvatten: 122 liter
-- Tjänstevikt: 2 911 kilo
+| | [Plåtisen CV600](https://carado.com/de/en/motorhomes/camper-van/cv600) | [Husbilen T447](https://carado.com/se/sv/husbilar/halvintegrerade/t447) |
+| --- | --- | --- |
+| Längd | 5,99 meter | 7,41 meter |
+| Bredd | 2,05 meter | 2,32 meter |
+| Höjd | 2,58 meter | 2,90 meter |
+| Sovplatser | 2 till 3 | 2 till 5 |
+| Färskvatten | 100 liter | 122 liter |
+| Tjänstevikt | 2 756 kilo | 2 911 kilo |
+| Kvar att lasta | 744 kilo | 589 kilo |
 
 ## Campervan eller husbil: vem får lasta mest?
 

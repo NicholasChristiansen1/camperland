@@ -6,6 +6,7 @@ import CardGrid from '../components/CardGrid.astro';
 import Sidebar from '../components/Sidebar.astro';
 import AdSlot from '../components/AdSlot.astro';
 import { getArticles, articlePath } from '../lib/articles';
+import { organisation, webbplats } from '../lib/avsandare';
 import { sections, t, type Lang, type SectionKey } from '../i18n/config';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -30,4 +31,5 @@ const moreTitle = lang === 'sv' ? 'Mer att läsa' : 'Mehr zum Lesen';
     </div>
     <Sidebar lang={lang} all={all} />
   </div>
+  <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': [webbplats, organisation] })} />
 </Base>

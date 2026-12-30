@@ -3,8 +3,9 @@
 // GET ?code=&state=  → Facebook skickar tillbaka hit; sidtoken sparas.
 // GET ?dela=/vinjett/slug → som koppla, men delar den artikeln direkt efter inloggningen.
 // GET ?status=1      → visar om sidan är kopplad.
-// GET (Vercel Cron)  → delar nya artiklar på sidan.
+// GET (Vercel Cron)  → meddelar sökmotorerna (IndexNow) och delar nya artiklar på sidan.
 import { json, html, esc, sendMail, TO, SITE } from './_lib/common.js';
+import { pingIndexNow } from './_lib/indexnow.js';
 import { connect, followers, shareNew, shareOne, loadConnection, makeState, readState, SCOPES, REDIRECT, PAGE_ID } from './_lib/facebook.js';
 
 export async function GET(request) {
@@ -48,8 +49,10 @@ export async function GET(request) {
 
   const secret = process.env.CRON_SECRET;
   if (!secret || request.headers.get('authorization') !== `Bearer ${secret}`) return json(401, { error: 'unauthorized' });
+  // Ett fel hos IndexNow får aldrig stoppa delningen på Facebook.
+  const indexnow = await pingIndexNow().catch((e) => { console.error('indexnow', e); return { error: e.message }; });
   try {
-    return json(200, await shareNew());
+    return json(200, { ...(await shareNew()), indexnow });
   } catch (e) {
     console.error(e);
     // 190 = ogiltig token (t.ex. bytt lösenord). Be ägaren koppla om.

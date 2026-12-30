@@ -6,6 +6,8 @@
 - Artiklar är markdown i `src/content/articles/<språk>/`. Fälten finns i `src/content.config.ts`, mall i README.md.
 - Rubrikstil: kort och laddad som carup.se/nu.se, 20–50 tecken. Lockbete, tankstreck eller kolon, sedan detaljen. Gärna pris eller siffra.
 - Google-titel (`seoTitle`, ägarens beslut 2026-12-28): varje artikel ska ha en, högst 60 tecken. Den säger rakt vad artikeln handlar om med ord folk söker på (husbil, husvagn, modellnamn, land). Rubriken (`title`) är fortfarande lockbetet på sajten och Facebook.
+- AI-sök (ägarens beslut 2026-12-30): guider och regel-/prisartiklar får fältet `kortsvar`, 1–3 raka meningar med svaret och siffrorna (högst 420 tecken, bara uppgifter som står i artikeln). Det visas som "Kort svar" under ingressen. Den målande öppningen i brödtexten får vara kvar. Jämförelser av pris, mått eller vikt skrivs som markdown-tabell, högst fyra kolumner så att den ryms i mobilen. Skriv "camperland.se", inte bara "camperland" (handlare i andra länder heter Camperland).
+- `api/_lib/indexnow.js` meddelar Bing om nya artiklar (samma cron som Facebook). Ändrade artiklar skickas igen bara om `updated` sätts. Loggen ligger i Blob `indexnow/skickade.json`; nyckelfilen i `public/` måste ligga kvar. Avsändaruppgifterna för sökmotorer ligger i `src/lib/avsandare.ts`, utan person- eller bolagsnamn.
 - Sökämnen som styr nyhetsbevakningen ligger i `api/_lib/sokamnen.js`. Vinjettsidornas ingress och Google-titel ligger i `src/i18n/config.ts`. Tomma vinjetter döljs automatiskt tills de har en artikel.
 - Skriv alltid nytt innehåll. Skriv aldrig om konkurrenters texter (t.ex. alltomhusbilen.se).
 - Påstå inga fakta om verkliga företag, produkter eller regler utan källa. Ange `source`/`sourceUrl` när texten bygger på ett pressmeddelande.

@@ -10,7 +10,7 @@ interface Props {
   image?: string; type?: 'website' | 'article'; alternates?: { lang: Lang; href: string }[];
 }
 const { lang, title, seoTitle, noindex = false, description = t(lang, 'site.description'), current, image, type = 'website', alternates = [] } = Astro.props;
-const fullTitle = seoTitle ?? (title ? `${title} | camperland` : `camperland – ${t(lang, 'site.tagline')}`);
+const fullTitle = seoTitle ?? (title ? `${title} | camperland.se` : `camperland.se – ${t(lang, 'site.tagline')}`);
 // build.format 'file' ger .html i sökvägen, men sajten visas utan (cleanUrls i vercel.json).
 const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') || '/', Astro.site);
 ---
@@ -24,7 +24,7 @@ const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') ||
     <meta name="robots" content={noindex ? 'noindex, follow' : 'max-image-preview:large'} />
     <link rel="canonical" href={canonical} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={new URL(a.href, Astro.site)} />)}
-    <meta property="og:site_name" content="camperland" />
+    <meta property="og:site_name" content="camperland.se" />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={title ?? fullTitle} />
     <meta property="og:description" content={description} />

@@ -2,6 +2,7 @@
 title: "Allemansrätten gäller inte – här får husbilen stå"
 seoTitle: "Fricamping med husbil i Sverige: här får du stå"
 lead: "Tältet får stå i skogen över natten, men inte husbilen. Så hittar du en laglig plats utan att gissa."
+kortsvar: "Nej, allemansrätten gäller inte för husbil. Du får inte köra eller parkera i terrängen, inte ens en natt. Du kan stå precis intill en väg en kort tid, på rastplatser och skyltade P-platser i högst 24 timmar som grundregel, på ställplats eller camping, eller hos en markägare som sagt ja."
 date: "2026-12-21T11:40:00+01:00"
 section: "lagar"
 sub: "Fricamping"

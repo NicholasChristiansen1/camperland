@@ -2,6 +2,7 @@
 title: "4,25 ton på B-körkort – Sverige har inte bestämt"
 seoTitle: "Husbil på 4,25 ton med B-körkort: vad gäller i Sverige?"
 lead: "EU öppnar för tyngre husbilar på B-körkort. Men svenska husbilsägare får vänta, och ett svenskt förslag dröjer till sommaren 2027."
+kortsvar: "Nej, du får inte köra en husbil på 4 250 kilo med vanligt B-körkort i Sverige än. Gränsen är 3 500 kilo i totalvikt. EU:s nya regler för husbilar ska börja användas den 26 november 2029, och då krävs utbildning, körprov eller båda."
 date: "2026-12-19T08:30:00+01:00"
 section: "lagar"
 sub: "Körkort"
@@ -39,9 +40,11 @@ Du kanske har sett att 4 250 kilo gäller redan från den 26 november 2027. Det 
 
 ## Det här gäller i dag
 
-- **Vanligt B-körkort:** husbil med en totalvikt på högst 3 500 kilo.
-- **B-körkort från före den 1 juli 1996:** tyngre husbil är tillåten, om behörigheten [inte har varit återkallad](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/regler-for-olika-fordonsslag/personbil-lastbil-och-buss/personbil/) sedan dess.
-- **C1 eller C:** krävs för övriga som vill köra tyngre husbil.
+| Körkort | Husbil du får köra |
+| --- | --- |
+| Vanligt B | Totalvikt högst 3 500 kilo |
+| B från före den 1 juli 1996 | Även tyngre husbil, om behörigheten [inte har varit återkallad](https://www.transportstyrelsen.se/sv/vagtrafik/fordon/fordonsregler/regler-for-olika-fordonsslag/personbil-lastbil-och-buss/personbil/) sedan dess |
+| C1 eller C | Krävs för övriga som vill köra tyngre husbil |
 
 Det är totalvikten i registreringsbeviset som avgör. En husbil som är registrerad för 4 250 kilo får du alltså inte köra på vanligt B, även om den råkar väga 3 400 den dagen.
 
