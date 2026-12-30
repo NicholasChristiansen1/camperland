@@ -2,12 +2,12 @@
 title: "5 300 eller 3 100 kr – vägen ner till Brenner"
 seoTitle: "Vägavgifter i Europa med husbil 2027: räkna ut priset"
 lead: "Samma husbil, samma väg och över 2 000 kronor i skillnad. Kryssa i länderna du ska igenom och se vad vägarna kostar din husbil eller husvagn."
-date: "2027-01-11T11:00:00+01:00"
+date: "2026-12-30T10:00:00+01:00"
 section: "resor"
 sub: "Europa"
 translationKey: "vagavgifter-europa-husbil"
 verktyg: "vagavgift"
-draft: true
+draft: false
 image: "/bilder/vagavgifter-europa-husbil.jpg"
 imageAlt: "Mörk campervan vid en slingrande bergsväg"
 imageCredit: "Daniel J. Schwarz / Unsplash"
@@ -49,10 +49,10 @@ En husbil över 3,5 ton betalar [per dag](https://www.adac.de/fahrzeugwelt/maut-
 
 ## Norge: många små avgifter
 
-Här beror priset på vägen, och därför räknar vi inte ihop det. Två exempel för 2027, utan avtal:
+Här beror priset på vägen, och därför räknar vi inte ihop det. Två exempel för 2027, utan avtal och för husbil på högst 3,5 ton:
 
 - **Oslo:** cirka 46 kronor (44 norska) för en dieselbil per passage, [mer i rusningstrafik](https://www.fjellinjen.no/aktuelt/takstendring-i-bomstasjonene-fra-1-januar-2027)
-- **Kristiansand till Lyngdal:** [cirka 91 kronor](/resor/norge-e39-halverad-vagtull-2027) till och med den 30 juni
+- **Kristiansand till Lyngdal:** [cirka 91 kronor](https://ferde.no/bomanlegg-og-priser/e39-kristiansand-lyngdal) till och med den 30 juni
 
 Väger husbilen över 3,5 ton behöver du [avtal och bombricka](https://www.autopass.no/en/user/rates-and-discounts/) för att betala samma pris som en personbil.
 
@@ -62,4 +62,4 @@ Väger husbilen över 3,5 ton behöver du [avtal och bombricka](https://www.auto
 2. Teckna broavtalen några dagar i förväg.
 3. Köp vinjetten från vägbolaget eller tullen i landet, inte från första bästa sajt.
 
-*Priserna är kontrollerade den 30 december 2026 och gäller 2027. Omräknat med Riksbankens kurs den 29 december: 11,24 kronor per euro, 1,50 per dansk krona, 12,16 per franc och 1,06 per norsk krona. Räknaren ger ett ungefärligt svar.*
+*Priserna är kontrollerade den 30 december 2026 och gäller 2027. Omräknat med Riksbankens kurs den 29 december: 11,24 kronor per euro, 1,50 per dansk krona, 12,16 per franc och 1,06 per norsk krona. Räknaren är en testversion och ger ett ungefärligt svar. Hittar du ett fel? Mejla redaktion@camperland.se, så rättar vi det.*

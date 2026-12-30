@@ -39,3 +39,5 @@
 .va-tips { margin: 10px 0 0; font-size: 15px; line-height: 1.4; }
 .va-gammal { color: var(--brand); font-weight: 700; }
 .va-bred { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.va-test { margin: 6px 0 10px; padding: 10px 14px; background: #fff; border-left: 4px solid #e69a00; font-size: 15px; line-height: 1.4; }
+.va-test a { text-decoration: underline; }

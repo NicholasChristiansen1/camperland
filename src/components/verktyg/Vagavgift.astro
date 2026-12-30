@@ -1,9 +1,12 @@
 ---
 // Räknar ihop broar, vinjetter och vägavgifter. Priserna ligger i src/lib/vagavgifter.ts. Inget sparas.
 import { KONTROLLERAD, PRISAR } from '../../lib/vagavgifter';
+import { site } from '../../site.config';
+const fel = `mailto:${site.emails.redaktion}?subject=${encodeURIComponent('Vägavgiftsräknaren visar fel')}&body=${encodeURIComponent('Min resa och husbil:\n\nRäknaren visar:\n\nRätt pris är (gärna med länk):\n')}`;
 ---
 <section class="vt va" data-vagavgift aria-label="Räkna ut vägavgifterna">
   <h2>Räkna ut vägavgifterna</h2>
+  <p class="va-test"><strong>Testversion.</strong> Priserna kontrollerades {KONTROLLERAD}, men något kan vara fel. Kontrollera alltid hos den officiella källan före resan, för fel vinjett kan ge böter. Ser du ett fel? <a href={fel}>Mejla {site.emails.redaktion}</a>.</p>
   <div class="vt-rad">
     <label>Du kör <select data-f="ekipage"><option value="husbil">Husbil</option><option value="husvagn">Bil med husvagn</option></select></label>
     <label data-visa="husbil">Totalvikt <select data-f="vikt"><option value="latt">Högst 3,5 ton</option><option value="tung">Över 3,5 ton</option></select></label>
@@ -39,7 +42,7 @@ import { KONTROLLERAD, PRISAR } from '../../lib/vagavgifter';
   <ul class="va-lista" data-lista></ul>
   <p class="va-tips" data-spara hidden></p>
   <p class="va-tips" data-f1 hidden><strong>Kontrollera fält F.1 i registreringsbeviset.</strong> Österrike räknar på den tekniska totalvikten. Står det mer än 3 500 kan du behöva GO-Box, även om husbilen är nedviktad.</p>
-  <p class="vt-not">Priser för {PRISAR}, kontrollerade {KONTROLLERAD}. Utländska belopp är omräknade med Riksbankens kurs den 29 december 2026. Bränsle, färjor och miljözoner ingår inte. Kontrollera priset i länken innan du köper.</p>
+  <p class="vt-not">Priser för {PRISAR}, kontrollerade {KONTROLLERAD}. Utländska belopp är omräknade med Riksbankens kurs den 29 december 2026. Bränsle, färjor och miljözoner ingår inte. Länken på varje rad går till källan.</p>
   <p class="vt-not va-gammal" data-gammal={PRISAR} hidden>Priserna är från {PRISAR} och kan ha ändrats.</p>
 </section>
 <script>
