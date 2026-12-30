@@ -4,6 +4,7 @@ seoTitle: "Campingkort: Camping Key, ACSI eller First Camp?"
 lead: "Camping Key ger försäkring och rabatter, ACSI billiga nätter i Europa och First Camp fast pris i Norden. Här ser du när varje kort har betalat sig."
 date: "2027-01-25T07:00:00+01:00"
 section: "nyborjarskolan"
+sub: "Camping"
 translationKey: "campingkort-vilket-behover-du"
 draft: true
 image: "/bilder/campingkort-vilket-behover-du.jpg"

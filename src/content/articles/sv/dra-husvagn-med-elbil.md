@@ -4,6 +4,7 @@ seoTitle: "Dra husvagn med elbil: räckvidd, dragvikt och laddning"
 lead: "I ett tyskt test sjönk räckvidden från 40 till 22 mil med en husvagn på 1 600 kilo. Det går bra ändå, om du planerar stoppen och håller 80."
 date: "2027-01-23T07:00:00+01:00"
 section: "nyborjarskolan"
+sub: "Husvagn"
 translationKey: "dra-husvagn-med-elbil"
 draft: true
 image: "/bilder/dra-husvagn-med-elbil.jpg"

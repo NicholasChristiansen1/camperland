@@ -4,6 +4,7 @@ seoTitle: "Mover till husvagn: pris, vikt och vad du ska välja"
 lead: "En motor på hjulen parkerar vagnen åt dig med fjärrkontroll. Men den väger 28 till 64 kilo, och de kilona försvinner från det du får lasta."
 date: "2027-01-27T07:00:00+01:00"
 section: "prylar"
+sub: "Husvagn"
 translationKey: "mover-till-husvagn"
 draft: true
 image: "/bilder/mover-till-husvagn.jpg"

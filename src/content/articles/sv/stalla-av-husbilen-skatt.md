@@ -4,6 +4,7 @@ seoTitle: "Ställa av husbil: skatt, försäkring och 15-dygnsregeln"
 lead: "Fem månader i vila kan spara nästan 3 000 kronor i skatt. Men ställer du på den för tidigt ryker pengarna, och på gatan ska den inte stå."
 date: "2027-01-29T07:00:00+01:00"
 section: "lagar"
+sub: "Skatt"
 translationKey: "stalla-av-husbilen-skatt"
 draft: true
 image: "/bilder/stalla-av-husbilen-skatt.jpg"

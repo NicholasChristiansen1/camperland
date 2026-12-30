@@ -4,6 +4,7 @@ seoTitle: "AC till husvagn och husbil: tak eller split, pris och el"
 lead: "En takmonterad kostar runt 29 000 kronor före montering, en liten split 8 000. Skillnaden märks i vikten, elen och hur du sover."
 date: "2027-01-31T07:00:00+01:00"
 section: "prylar"
+sub: "Teknik och utrustning"
 translationKey: "ac-till-husvagn"
 draft: true
 image: "/bilder/ac-till-husvagn.jpg"
