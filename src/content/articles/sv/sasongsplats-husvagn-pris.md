@@ -21,7 +21,7 @@ Vi har läst prislistorna. Det som ingår skiljer sig också.
 **Sommar**
 
 - **Isaberg, Småland:** [11 000 kronor](https://www.isaberg.com/en/accommodation/camping-site/pricelist-camping/) för 16 april till 29 augusti 2027. Med vatten och avlopp 11 500. Elen kommer till.
-- **Byske havsbad, Västerbotten:** [21 450 kronor](https://skelleftea.se/byske-havsbad/byske-havsbad/sidor/in-english---byske-havsbad/prices) för en plats med el, 26 450 för en stor med el och vatten. Sidan anger inte vilket år priset gäller.
+- **Byske havsbad, Västerbotten:** [21 450 kronor](https://skelleftea.se/byske-havsbad/byske-havsbad/sidor/in-english---byske-havsbad/prices) för en plats med el, 26 450 för en stor med el och vatten. Priserna är från 2025.
 
 **Vinter**
 
@@ -38,7 +38,7 @@ Isaberg tar 3 kronor per kilowattimme. Hos [First Camp](https://en.firstcamp.se/
 
 ## Efter 24 till 34 nätter har du tjänat in den
 
-Dela säsongspriset med vad en natt kostar. På Kristianopel i Blekinge kostar en natt med el [450 kronor i högsäsong 2027](https://kristianopelresort.se/en/prices), och 320 i maj.
+Dela säsongspriset med vad en natt kostar. På Kristianopel i Blekinge kostar en natt med el [450 kronor i högsäsong 2027](https://kristianopelresort.se/en/prices), och 320 till och med den 9 maj.
 
 En säsong för 11 000 kronor motsvarar då:
 

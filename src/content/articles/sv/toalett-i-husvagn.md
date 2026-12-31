@@ -53,7 +53,7 @@ Medlet gör två saker: det dämpar lukten och löser upp innehållet. Så här 
 
 - **Blått koncentrat:** 60 milliliter räcker upp till fem dagar
 - **Blått i portionspåsar:** en påse åt gången, upp till fem dagar
-- **Grönt koncentrat:** 50 milliliter, upp till fyra dagar
+- **Grönt koncentrat:** 75 milliliter, upp till fyra dagar
 
 **Blått** är för campingar med riktig latrintömning. **Grönt** är sorten för [platser med septiktank](https://www.thetford.com/en/inspiration/cassette-toilet-maintenance/), alltså enskilt avlopp. Är du osäker på vad campingen har, fråga i receptionen eller välj grönt.
 

@@ -55,7 +55,7 @@ Elbilar är tunga. Med vanligt B-kort får bil och vagn över 750 kilo tillsamma
 
 ## Ladda utan att koppla loss
 
-Det här är den svagaste punkten. I ADAC:s test fick vagnen kopplas av vid **varje** laddning. Teknisk Ukeblad hittade stationer där det gick att stå kvar, men långt ifrån överallt.
+Det här är den svagaste punkten. I ADAC:s test fick vagnen ofta kopplas av för att ladda. Första dagen hände det vid **båda** stoppen. Teknisk Ukeblad hittade stationer där det gick att stå kvar, men långt ifrån överallt.
 
 1. **Leta efter genomfart.** Sök laddare där du kan köra rakt igenom, som på en vanlig mack. Titta på satellitbilden före resan.
 2. **Kolla var luckan sitter.** Sitter laddluckan bak på bilen är det svårare att nå fram med vagnen på.

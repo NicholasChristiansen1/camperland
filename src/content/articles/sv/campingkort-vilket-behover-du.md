@@ -30,11 +30,11 @@ Det här är kortet många menar med "campingkortet". Det kostar [229 kronor om 
 - rabatt på nära 2 000 campingplatser i Sverige och Europa
 - [olycksfalls- och ansvarsförsäkring](https://camping.se/en/cke) för familjen under campingvistelsen
 - snabbare incheckning med en kod i mobilen
-- rabatt på bland annat färjor, till exempel 10 procent hos Stena Line
+- rabatt på bland annat färjor, till exempel 10 procent hos Stena Line på utvalda rutter
 
 **Se upp med:** kortet förnyas automatiskt varje år när du köper det på nätet. Försäkringen träder in efter de försäkringar du redan har.
 
-**Betalar sig när:** en enda färjeresa för 2 300 kronor med 10 procents rabatt räcker.
+**Betalar sig när:** en enda färjeresa för 2 300 kronor räcker, på en rutt med 10 procents rabatt.
 
 ## CampingCard ACSI: cirka 270 kronor
 

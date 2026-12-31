@@ -33,7 +33,7 @@ Vinet till middagen kan alltså märkas morgonen efter. Vårt råd är noll för
 
 - tätort 50, landsväg 80, motortrafikled 80, motorväg 90
 
-Är du under 24 år är gränserna lägre även i personbil. Siffrorna kommer från [österrikiska ÖAMTC](https://www.oeamtc.at/laenderinfo/kroatien/kroatien-welche-verkehrsregeln-sollte-man-unbedingt-kennen-77650904).
+För förare under 24 år finns lägre gränser. De gäller normalt bara kroatiska medborgare, men ÖAMTC råder unga österrikare att följa dem ändå. Siffrorna kommer från [österrikiska ÖAMTC](https://www.oeamtc.at/laenderinfo/kroatien/kroatien-welche-verkehrsregeln-sollte-man-unbedingt-kennen-77650904).
 
 ## Fel nattplats: upp till 4 500 kronor
 

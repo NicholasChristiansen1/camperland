@@ -21,7 +21,7 @@ Det finns två vägar: en AC på taket som alltid är med, eller en split som du
 - **[Dometic FreshJet FJX4 1700](https://www.dometic.com/sv-se/produkt/dometic-freshjet-fjx4-1700-81), tak:** 28 649 kronor utan montering. 1 700 watt kyla, 29 kilo.
 - **[Truma Aventa Compact](https://www.truma.com/products/air-conditioning-systems/aventa/aventa-compact/), tak:** cirka 39 000 kronor monterad hos en [dansk återförsäljare](https://camping-specialisten.dk/media/3976/ekstraudstyr-til-campingvogn.pdf) (25 995 danska, 2025). 1 700 watt kyla, cirka 27,5 kilo.
 - **[Liten split från Jula](https://www.jula.se/catalog/bygg-och-farg/varme-och-ventilation/kalluft/luftkonditionering/portabel-luftkonditionering-033938/):** 7 999 kronor. 1 460 watt kyla, 19,5 kilo i två delar.
-- **[Midea Porta Split](https://www.elgiganten.se/product/hem-hushall-tradgard/inomhusklimat-uppvarmning/avkylning/portabel-ac-och-luftkonditionering/midea-porta-split-barbar-varmepump-101105-vit/900218):** 11 990 kronor. 3 500 watt kyla, men 42 kilo och gjord för hemmet.
+- **[Midea Porta Split](https://www.elgiganten.se/product/hem-hushall-tradgard/inomhusklimat-uppvarmning/avkylning/portabel-ac-och-luftkonditionering/midea-porta-split-barbar-varmepump-101105-vit/900218):** 12 999 kronor. 3 500 watt kyla, men 42 kilo och gjord för hemmet.
 
 Vi har inte testat dem själva. Uppgifterna kommer från tillverkare och butiker.
 

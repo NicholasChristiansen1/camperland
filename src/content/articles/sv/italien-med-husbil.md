@@ -58,7 +58,7 @@ Att tömma spillvatten på gatan kostar **87 till 344 euro**, cirka 980 till 3 8
 
 - landsväg 70, motortrafikled 70, motorväg 80
 
-Kör du 20 för fort kostar det [från 170 euro](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/uebersicht/mit-dem-auto/), cirka 1 900 kronor. På natten är det en tredjedel dyrare.
+Kör du 20 för fort kostar det [från 175 euro](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/uebersicht/mit-dem-auto/), cirka 1 960 kronor. På natten är det en tredjedel dyrare.
 
 ## 6. Läs linjerna på parkeringen
 
@@ -71,7 +71,7 @@ Kör du 20 för fort kostar det [från 170 euro](https://www.adac.de/reise-freiz
 
 - **Halvljus eller varselljus** ska vara på även dagtid utanför städer och på motorväg.
 - **Reflexväst** ska på när du kliver ut på vägen utanför tätort. Ha en per person, inne i kupén.
-- **Alkohol:** gränsen är 0,5 promille, men noll för den som har haft körkort i mindre än tre år. I Sverige är gränsen 0,2. Vårt råd är noll överallt.
+- **Alkohol:** gränsen är 0,5 promille. Den är [noll](https://aci.gov.it/codice-della-strada/art-186-bis/) om fordonet väger över 3,5 ton, om du är under 21 år eller har haft B-körkort i mindre än tre år. I Sverige är gränsen 0,2. Vårt råd är noll överallt.
 
 ## Fick du en bot?
 
