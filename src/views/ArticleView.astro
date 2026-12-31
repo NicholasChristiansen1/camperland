@@ -10,10 +10,12 @@ import Bild from '../components/Bild.astro';
 import Lastvikt from '../components/verktyg/Lastvikt.astro';
 import Slap from '../components/verktyg/Slap.astro';
 import Skatt from '../components/verktyg/Skatt.astro';
+import Vagavgift from '../components/verktyg/Vagavgift.astro';
 import Quiz from '../components/verktyg/Quiz.astro';
 import { splitBody } from '../lib/brodtext';
 import '../styles/verktyg.css';
 import { site } from '../site.config';
+import { organisation } from '../lib/avsandare';
 import { getArticles, relatedTo, articlePath, fmtDate, langOf, type Article } from '../lib/articles';
 import { getCollection } from 'astro:content';
 import { sections, t, type SectionKey } from '../i18n/config';
@@ -29,7 +31,7 @@ const near = relatedTo(article, all, 5).filter((a) => !article.body?.includes(ar
 const tips = parts.some((p) => p.kind === 'tips') ? near[0] : undefined;
 const related = near.filter((a) => a !== tips).slice(0, 4);
 const more = all.filter((a) => a.id !== article.id && a !== tips && !related.includes(a)).slice(0, 12);
-const tools = { lastvikt: Lastvikt, slap: Slap, skatt: Skatt, quiz: Quiz };
+const tools = { lastvikt: Lastvikt, slap: Slap, skatt: Skatt, vagavgift: Vagavgift, quiz: Quiz };
 const Tool = d.verktyg && tools[d.verktyg];
 const url = new URL(articlePath(article), Astro.site).toString();
 const alternates = d.translationKey
@@ -39,7 +41,8 @@ const alternates = d.translationKey
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'NewsArticle', headline: d.title, description: d.lead,
   datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
-  author: { '@type': 'Organization', name: d.author }, publisher: { '@type': 'Organization', name: 'camperland' },
+  author: { '@type': 'Organization', name: d.author, url: new URL('/om-oss', Astro.site).toString() }, publisher: organisation,
+  ...(d.kortsvar ? { abstract: d.kortsvar } : {}),
   ...(d.image ? { image: [new URL(d.image, Astro.site).toString()] } : {}), mainEntityOfPage: url, inLanguage: lang,
 };
 // Vinjetten Reportage får luftigare layout, lästid och stora citat (se src/styles/reportage.css)
@@ -55,6 +58,7 @@ import '../styles/reportage.css';
         <h1>{d.title}</h1>
         <p class="lead">{d.lead}</p>
         <div class="meta">{d.author} · {fmtDate(d.date, lang)}{d.updated && ` · uppdaterad ${fmtDate(d.updated, lang)}`}{d.verktyg !== 'quiz' && ` · ${readMinutes(article)}\u00a0${lang === 'de' ? 'Min. Lesezeit' : 'min läsning'}`}</div>
+        {d.kortsvar && <p class="kortsvar"><strong>{lang === 'de' ? 'Kurz gesagt' : 'Kort svar'}:</strong> {d.kortsvar}</p>}
         {d.example && <p class="notice"><strong>{t(lang, 'article.example')}.</strong> Den här texten visar hur sajten ser ut och är inte en verklig nyhet. Den tas bort före lansering.</p>}
         {d.sponsored && <p class="notice"><strong>{t(lang, 'ad.label')}.</strong></p>}
         {d.image && (

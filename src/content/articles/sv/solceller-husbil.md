@@ -2,6 +2,7 @@
 title: "Solceller på taket – så mycket ström ger de"
 seoTitle: "Solceller på husbil: så mycket ström ger de"
 lead: "I juni kan en enda panel nästan driva kylen. I december räcker den knappt till mobilen. Så räknar du ut vad solen ger på just ditt tak."
+kortsvar: "En solpanel på 100 watt som ligger platt på taket ger i teorin knappt 600 wattimmar per dygn i juni och drygt 20 i december, räknat för Stockholm. I verkligheten blir det mindre. Har du kompressorkyl är 200 watt en rimlig start för sommaren."
 date: "2026-12-25T09:00:00+01:00"
 section: "teknik"
 sub: "El"

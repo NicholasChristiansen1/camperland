@@ -47,6 +47,8 @@ const articles = defineCollection({
     // Rubriken på sajten och Facebook är fortfarande title. Saknas fältet används title.
     seoTitle: z.string().max(65).optional(),
     lead: z.string(),
+    // Rutan "Kort svar" under ingressen: 1–3 raka meningar med svaret och siffrorna, för läsare och AI-sök.
+    kortsvar: z.string().max(420).optional(),
     date: z.coerce.date(),
     updated: z.coerce.date().optional(),
     section: z.enum(sectionKeys as [string, ...string[]]),
@@ -61,7 +63,7 @@ const articles = defineCollection({
     // Översättningsnyckel: samma värde på svenska och tyska versionen av en artikel
     translationKey: z.string().optional(),
     // Räknare eller quiz i artikeln. Visas där texten har <!--verktyg-->, annars efter texten.
-    verktyg: z.enum(['lastvikt', 'slap', 'skatt', 'quiz']).optional(),
+    verktyg: z.enum(['lastvikt', 'slap', 'skatt', 'vagavgift', 'quiz']).optional(),
     // Platshållare tills riktig besöksstatistik kopplas in
     views: z.number().default(0),
     pick: z.boolean().default(false),

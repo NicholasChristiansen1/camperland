@@ -2,6 +2,7 @@
 title: "Litium eller bly? – så väljer du fritidsbatteri"
 seoTitle: "Litium eller bly? Välj rätt fritidsbatteri till husbilen"
 lead: "Hundra amperetimmar är inte alltid hundra amperetimmar. Så mycket ström får du ut på riktigt, och så vet du om det dyrare batteriet är värt pengarna för dig."
+kortsvar: "Ett litiumbatteri på 100 Ah ger cirka 1 kilowattimme att använda, ett AGM-batteri på 100 Ah cirka 0,6. Välj litium om du ofta står utan el eller behöver spara vikt. Välj bly om du mest står på camping med el och vill ha lägsta inköpspris."
 date: "2026-12-27T09:00:00+01:00"
 section: "teknik"
 sub: "El"
@@ -19,8 +20,10 @@ Ett blybatteri, som AGM eller gel, mår dåligt av att tömmas. Tillverkaren Vic
 
 Så här blir det för ett batteri på 100 Ah:
 
-- **AGM:** cirka 0,6 kilowattimmar att använda.
-- **Litium:** cirka 1 kilowattimme att använda.
+| Batteri på 100 Ah | Så stor del kan du använda | Det blir |
+| --- | --- | --- |
+| AGM | cirka 50 procent | cirka 0,6 kilowattimmar |
+| Litium (LiFePO4) | cirka 80 procent | cirka 1 kilowattimme |
 
 Behöver du en kilowattimme per dygn krävs alltså ungefär 170 Ah bly, men bara 100 Ah litium. Jämför priset på de två, inte på två batterier med samma siffra.
 

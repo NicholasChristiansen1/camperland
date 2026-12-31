@@ -2,6 +2,7 @@
 title: "Glöm skatten – husvagnen skattefri sedan februari"
 seoTitle: "Skatt på husvagn 2026: så gäller den slopade fordonsskatten"
 lead: "En vanlig husvagn kostar inte längre en krona i fordonsskatt. Men står det mer än 3 000 kilo i registreringsbeviset får du fortsätta betala."
+kortsvar: "Sedan den 1 februari 2026 är husvagnar med en totalvikt på högst 3 000 kilo befriade från fordonsskatt i Sverige. Ägaren sparar ungefär 350 till 500 kronor om året. Är totalvikten högre än 3 000 kilo gäller skatten fortfarande."
 date: "2026-12-28T09:00:00+01:00"
 section: "lagar"
 sub: "Skatt"
