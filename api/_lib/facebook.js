@@ -151,6 +151,121 @@ Har du en Twin: vad skulle du vilja ha vetat före köpet?`,
   'https://camperland.se/kopguider/begagnad-svensk-husvagn': `240 000 kronor. Cabby från 2013, Polar från 2012 eller Kabe från 2013?
 
 Vilken hade du valt, och varför?`,
+  'https://camperland.se/lagar-och-regler/husvagn-pa-tomten-bygglov': `Grannens husvagn mot staketet sedan 2019. Får den stå där?
+
+Högst två på tomten, minst 4,5 meter från gränsen och ingen får bo i den. Annars kan det krävas bygglov.
+
+Var står din när ni inte är ute och åker?`,
+  'https://camperland.se/kopguider/begagnad-sunlight-pris': `Sunlight T 68 från 2016: 579 000 kronor. Från 2025: 879 000.
+
+Hur gammal var din husbil när du köpte den, och hade du gjort samma val i dag?`,
+  'https://camperland.se/resor/gotland-med-husbil': `Gotland med husbil: raukar, rökt fisk och en väg som nästan alltid slutar vid vattnet. Men många badplatser har campingförbud, och ställplatserna är få.
+
+Vilken är din bästa plats på ön?`,
+  'https://camperland.se/kopguider/ny-husbil-under-en-miljon': `Går det att köpa en ny husbil för under en miljon? Vi hittade tretton. Den billigaste plåtisen med dusch kostar 779 100 kronor.
+
+Vad är det mesta du skulle lägga på en husbil?`,
+  'https://camperland.se/kopguider/vw-california-eller-platis': `860 000 kronor. En VW California som går in i p-huset, eller en plåtis med dusch och fasta sängar?
+
+Vilken hade du valt?`,
+  'https://camperland.se/nyborjarskolan/dra-husvagn-med-elbil': `Tyska ADAC drog en husvagn på 1 600 kilo över Alperna med elbil. Räckvidden gick från 40 mil till 22.
+
+Värst var inte strömmen. Vagnen fick ofta kopplas av för att ladda.
+
+Var i Sverige kan man ladda med husvagnen på?`,
+  'https://camperland.se/nyborjarskolan/campingkort-vilket-behover-du': `229, 270 eller 299 kronor. Tre campingkort, och de gör helt olika saker.
+
+Ett är bäst på sommaren, ett på våren och ett om du alltid bor hos samma kedja.
+
+Vilket har du, och har det betalat sig?`,
+  'https://camperland.se/prylar/mover-till-husvagn': `En mover parkerar husvagnen med fjärrkontroll. Grannarna blir imponerade.
+
+Men den väger 28 till 64 kilo, och det dras från det du får lasta. Och i en brant uppfart orkar den mindre än du tror.
+
+Har du mover? Skulle du köpa den igen?`,
+  'https://camperland.se/lagar-och-regler/stalla-av-husbilen-skatt': `Ställ av husbilen i vinter och slipp skatten. Men ställer du på den inom 15 dygn får du betala ändå.
+
+Och har du skatt under 4 800 kronor gäller en helt annan regel.
+
+När ställer du på din: första varma helgen eller 1 april?`,
+  'https://camperland.se/prylar/ac-till-husvagn': `35 grader ute. Hur kallt kan det bli i husvagnen med AC?
+
+Cirka 25, enligt tillverkaren Truma. Tio graders skillnad är ungefär vad du kan räkna med.
+
+Hur klarar ni värmen: AC, fläkt eller blöt handduk?`,
+  'https://camperland.se/lagar-och-regler/korkort-for-husbil': `3 500 kilo. Där går gränsen för husbil på vanligt B-kort.
+
+Tog du körkort före den 1 juli 1996? Då gäller något helt annat. Och B96 hjälper inte, det är för släp.
+
+Har körkortet stoppat ett husbilsköp för dig?`,
+  'https://camperland.se/lagar-och-regler/husvagnsforsakring-vad-galler': `Regnar det in genom skarven på husvagnen? Räkna inte med att försäkringen betalar.
+
+Vi läste två bolags sammanfattningar och hittade fem luckor: fukt, förtält, lås, långa vintrar och prylarna i skåpen.
+
+Har försäkringen någon gång sagt nej till dig?`,
+  'https://camperland.se/prylar/fortalt-till-husvagn': `Ett snöre och fem minuter. Mer behövs inte för att slippa köpa fel förtält.
+
+Mät från marken, upp genom skenan och ner på andra sidan. Det är A-måttet.
+
+Luft eller stång, vad har ni?`,
+  'https://camperland.se/resor/oland-med-husbil': `Från 100 kronor natten på asfalt till 340 platser vid hamnen i Böda. Öland går att göra på många sätt.
+
+Men kör du ut på alvaret, ens några meter, är det förbjudet.
+
+Norra eller södra änden, var är din bästa plats?`,
+  'https://camperland.se/resor/italien-med-husbil': `Cyklar bak på husbilen och på väg till Italien? Då behövs en varningsskylt.
+
+Många tror att kravet är borta. Det är det inte, enligt tyska ADAC. Boten är minst 87 euro, cirka 980 kronor.
+
+Var i Italien skulle du ställa dig i morgon?`,
+  'https://camperland.se/resor/husbil-i-frankrike-regler': `Tre dekaler för döda vinkeln. En för miljözonerna. Och så fartdekaler, kanske.
+
+Husbilar över 3,5 ton har en del att klistra före Frankrike. Dessutom är experterna inte ens överens om hur fort du får köra.
+
+Har du dekalerna på din husbil?`,
+  'https://camperland.se/resor/kroatien-med-husbil': `0,0 promille. Det gäller i Kroatien om husbilen väger över 3,5 ton.
+
+Och har du en buckla på karossen behöver du intyg från polisen för att få åka hem.
+
+Istrien, öarna eller Dalmatien: vart skulle du köra först?`,
+  'https://camperland.se/resor/vinter-i-spanien-husbil': `En hel månad vid Costa Blanca för cirka 4 400 kronor, el tillkommer.
+
+Men håll koll på datumen: efter tre månader och efter 182 dagar kan det bli krångligt.
+
+Har du bott i Spanien en hel vinter? Vad önskar du att någon hade sagt innan?`,
+  'https://camperland.se/gor-det-sjalv/vattenpump-husvagn-felsok': `Inget vatten i kranen? Lyssna innan du ringer verkstaden.
+
+Tyst pump: ofta strömmen. Pump som hackar: ofta tryckvakten. Vatten i köket men inte på toan: troligen en liten brytare i kranen.
+
+Vad var felet när ditt vatten tog slut?`,
+  'https://camperland.se/teknik/varme-i-husvagn': `Den ena värmaren fungerar utan ström. Den andra ger jämnare värme, men vätskan ska ofta bytas vartannat år.
+
+Truma eller Alde: vad har du i din vagn, och hur kallt har den klarat?`,
+  'https://camperland.se/gor-det-sjalv/dack-till-husvagn': `Var sjätte husvagnsägare hade haft minst ett däckhaveri på tio år. Drygt hälften var explosioner.
+
+Mönstret avslöjar inget. Det gör de fyra siffrorna efter DOT.
+
+Gå ut och läs: vilket år står det på dina?`,
+  'https://camperland.se/nyborjarskolan/toalett-i-husvagn': `Vanligt toapapper i husvagnen: ja eller nej?
+
+Tillverkaren säger nej. Men de säljer också specialpapperet. Det finns ett enkelt test med en burk och lite vatten.
+
+Vad använder ni?`,
+  'https://camperland.se/nyborjarskolan/husbilens-langd': `5,99 meter eller 6,01? Två centimeter kan fördubbla priset på Öresundsbron.
+
+Och har du cykelstället på räknas det ofta med.
+
+Hur lång är din husbil, och har du någon gång önskat att den var kortare?`,
+  'https://camperland.se/nyborjarskolan/sasongsplats-husvagn-pris': `11 000 kronor för en hel sommar på samma plats. Men elen kommer till, och kön kan vara lång.
+
+Med 450 kronor natten har du tjänat in det efter 24 nätter.
+
+Var har du din säsongsplats, och hur länge fick du vänta?`,
+  'https://camperland.se/resor/husbil-i-tyskland-regler': `En röd lastbil bredvid en svart bil på skylten. Då får du inte köra om, om husbilen väger över 3,5 ton.
+
+Visste du det?
+
+Vart i Tyskland åker du helst: Mosel, Alperna eller Östersjökusten?`,
 };
 const MAX_AGE_H = 48; // äldre artiklar delas inte (t.ex. hela arkivet första gången)
 
