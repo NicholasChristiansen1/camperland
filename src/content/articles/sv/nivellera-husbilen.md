@@ -1,7 +1,7 @@
 ---
-title: "Står husbilen snett? – så nivellerar du rätt"
+title: "Sned husbil kan ge varm kyl – två kilar löser det"
 seoTitle: "Nivellera husbilen: så ställer du den plant med kilar"
-lead: "Lutar bilen märks det i sängen, i duschen och i värsta fall i kylen. Med två kilar och ett vattenpass löser du det på några minuter."
+lead: "Lutningen märks också i sängen och i duschen. Med ett vattenpass och några minuter står bilen plant."
 date: "2026-12-25T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Ställplats"

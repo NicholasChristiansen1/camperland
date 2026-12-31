@@ -1,7 +1,7 @@
 ---
-title: "Gasol eller diesel? – välj rätt värmare"
+title: "Dieselvärmaren kan ta 40 amperetimmar på en vinternatt"
 seoTitle: "Gasolvärme eller dieselvärmare i husbilen? Så väljer du"
-lead: "Den ena tömmer flaskan, den andra tär på batteriet. Så skiljer sig gasolvärme och dieselvärme när natten blir kall."
+lead: "Gasolvärmaren nöjer sig med omkring 14, men tömmer flaskan i stället. Så väljer du värme till husbilen när natten blir kall."
 date: "2027-01-18T13:00:00+01:00"
 section: "teknik"
 sub: "Värme"

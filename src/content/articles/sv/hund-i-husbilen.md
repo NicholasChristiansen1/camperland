@@ -1,7 +1,7 @@
 ---
-title: "Hunden med på husbilssemestern – checklistan"
+title: "25 grader i bilen: då får hunden inte lämnas ensam"
 seoTitle: "Hund i husbil: regler, värme och checklista"
-lead: "25 grader i bilen är lagens gräns, och den nås snabbare än du tror. Här är reglerna som gör resan trygg för hunden."
+lead: "Gränsen nås en vanlig svensk sommardag, även i husbilen. Här är reglerna för rast, bälte och papper som gör resan trygg för hunden."
 date: "2027-01-05T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Resa med husbil"

@@ -1,7 +1,7 @@
 ---
-title: "Slingrar husvagnen? – kolla kultrycket först"
+title: "Tung last längst bak kan få husvagnen att slingra"
 seoTitle: "Kultryck på husvagn: så mäter du och lastar rätt"
-lead: "Några tunga saker på fel ställe kan räcka för att husvagnen ska börja vandra på vägen. Så mäter du kultrycket, lastar rätt och tar dig ur en slingring."
+lead: "Det börjar med ett litet ryck i ratten. Så mäter du kultrycket, lastar rätt och tar dig ur en slingring."
 date: "2026-12-28T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"

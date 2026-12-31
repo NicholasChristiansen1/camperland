@@ -1,7 +1,7 @@
 ---
-title: "Elcyklar på husbilen – stället tål 19 kilo styck"
+title: "Två elcyklar kan bli för tunga för husbilens cykelställ"
 seoTitle: "Cykelställ på husbil: maxvikt, elcykel, skylt och regler"
-lead: "Två elcyklar väger ofta mer än stället på bakdörren får bära. Skymmer de skylten behöver du en till. Den kostar 62 kronor."
+lead: "Ett ställ för bakdörrarna som vi tittade på tål 19 kilo per cykel, och många elcyklar väger över 20. Skymmer de skylten behöver du dessutom en till."
 date: "2027-01-17T19:00:00+01:00"
 section: "lagar"
 sub: "Trafikregler"

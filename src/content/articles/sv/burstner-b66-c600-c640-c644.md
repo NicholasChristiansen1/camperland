@@ -1,7 +1,7 @@
 ---
-title: "Bürstner B66 – vilken av de tre passar dig?"
+title: "Bürstner B66: 60 000 kronor och 179 kilo skiljer syskonen"
 seoTitle: "Bürstner B66: C600, C640 eller C644? Pris, mått, lastvikt"
-lead: "C600, C640 och C644 ser nästan likadana ut på parkeringen. Men det skiljer 60 000 kronor, 179 kilo lastvikt och en hel U-soffa."
+lead: "C600, C640 och C644 ser nästan likadana ut på parkeringen. Skillnaden sitter i längden, sängen och en hel U-soffa."
 kortsvar: "C600 är kortast (5,99 meter), billigast (799 900 kronor) och får lasta mest (610 kilo). C640 har två långbäddar och kostar 809 900 kronor. C644 har U-soffa, taksäng och större kylskåp men får bara lasta 431 kilo. Den kostar 859 900 kronor."
 date: "2026-12-29T21:30:00+01:00"
 section: "kopguider"

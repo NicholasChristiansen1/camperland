@@ -1,7 +1,7 @@
 ---
-title: "Solpanel på taket eller i gräset? – välj rätt"
+title: "Solpanel i gräset kan ge 30 procent mer än på taket"
 seoTitle: "Bärbar solpanel eller fast på taket till husbilen?"
-lead: "Den fasta sköter sig själv. Den bärbara kan flyttas dit solen är, men någon måste göra det. Så väljer du efter hur du reser."
+lead: "I bästa fall, och bara om någon flyttar den efter solen flera gånger om dagen. Så väljer du mellan bärbar och fast panel efter hur du reser."
 date: "2027-01-12T17:00:00+01:00"
 section: "teknik"
 sub: "El"

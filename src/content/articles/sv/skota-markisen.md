@@ -1,7 +1,7 @@
 ---
-title: "Markisen – så håller den i många år"
+title: "En vattenpöl kan förstöra husbilens markis"
 seoTitle: "Markis på husbilen: skötsel, vind och regn"
-lead: "Den tål sol, men inte mycket annat. En enda vindby eller en vattenpöl i duken räcker för att förstöra den."
+lead: "Den tål sol, men inte mycket annat. Så tar du hand om den i regn, i blåst och före varje avfärd."
 date: "2027-03-15T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"

@@ -1,7 +1,7 @@
 ---
-title: "Köpa husbil i Tyskland? – så undviker du fällorna"
+title: "Nästan ny husbil från Tyskland kan ge en momschock hemma"
 seoTitle: "Köpa husbil i Tyskland: moms, papper och fällor"
-lead: "Utbudet är enormt. Men en nästan ny husbil kan ge dig en momsräkning på hundratusentals kronor när du kommer hem."
+lead: "Utbudet är enormt. Men är bilen för ung eller har gått för kort kan räkningen från Skatteverket landa på hundratusentals kronor."
 date: "2027-01-05T19:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
