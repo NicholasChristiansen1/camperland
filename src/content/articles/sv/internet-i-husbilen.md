@@ -1,7 +1,7 @@
 ---
-title: "Två timmar film per kväll kan äta 40 gigabyte i veckan"
+title: "Internet i husbilen – router, antenn eller mobil?"
 seoTitle: "Internet i husbilen: router, antenn eller mobil?"
-lead: "Då räcker inte vilket abonnemang som helst. Så väljer du mellan mobil, router och antenn i husbilen utan att betala för mycket."
+lead: "Två timmar film varje kväll kan äta över 40 gigabyte på en vecka. Så väljer du uppkoppling utan att betala för mycket."
 date: "2027-01-10T11:00:00+01:00"
 section: "teknik"
 sub: "El och uppkoppling"
@@ -47,7 +47,7 @@ Kabeln kräver ofta ett hål i taket. Täta det noga, eller låt en verkstad gö
 
 I EU får du surfa som hemma, även i Norge, Island och Liechtenstein. Sedan årsskiftet 2026 ingår också [Moldavien och Ukraina](https://www.consilium.europa.eu/en/policies/consumer-protection-call-text-and-surf/). Schweiz och Storbritannien omfattas inte av reglerna. Kontrollera priset där innan du kör över gränsen.
 
-Fri surf hemma betyder inte alltid fri surf utomlands. Operatören får sätta en gräns, och den räknas ut efter [vad du betalar](https://europa.eu/youreurope/citizens/consumers/telecoms-internet/mobile-roaming-costs/index_sv.htm). Kostar abonnemanget 300 kronor utan moms har du rätt till ungefär 50 gigabyte i månaden, enligt vår uträkning med 2026 års belopp, [1,10 euro per gigabyte](https://www.ancom.ro/en/about-us/media-en/press-releases/good-news-for-mobile-users58-lower-roaming-tariffs-and-roam-like-at-home-in-the-republic-of-moldova-and-ukraine-from-1-january-2026/). Sedan årsskiftet är beloppet 1 euro, och då blir det något mer. Är du borta mer än hemma under fyra månader kan operatören dessutom höra av sig.
+Fri surf hemma betyder inte alltid fri surf utomlands. Operatören får sätta en gräns, och den räknas ut efter [vad du betalar](https://europa.eu/youreurope/citizens/consumers/telecoms-internet/mobile-roaming-costs/index_sv.htm). Kostar abonnemanget 300 kronor utan moms har du rätt till ungefär 50 gigabyte i månaden, enligt vår uträkning med 2026 års belopp, [1,10 euro per gigabyte](https://www.ancom.ro/en/about-us/media-en/press-releases/good-news-for-mobile-users58-lower-roaming-tariffs-and-roam-like-at-home-in-the-republic-of-moldova-and-ukraine-from-1-january-2026/). Från 2027 sänks beloppet till 1 euro, och då blir det något mer. Är du borta mer än hemma under fyra månader kan operatören dessutom höra av sig.
 
 ## Satellit där mobilen är tyst
 

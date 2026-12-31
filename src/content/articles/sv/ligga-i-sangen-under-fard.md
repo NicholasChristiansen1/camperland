@@ -1,7 +1,7 @@
 ---
-title: "Sängen i husbilen är förbjuden så länge hjulen rullar"
+title: "Ligga i sängen under färd? – därför är det farligt"
 seoTitle: "Får man ligga i sängen i husbilen under färd?"
-lead: "Den är bäddad och resan är lång. Men alla ska sitta på en plats med bälte om det finns en, och krocktesterna visar varför."
+lead: "Sängen är bäddad och resan är lång. Men lagen säger nej, och krocktesterna visar varför du ska lyssna."
 date: "2027-01-09T19:00:00+01:00"
 section: "lagar"
 sub: "Trafikregler"

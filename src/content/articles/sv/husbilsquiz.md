@@ -1,7 +1,7 @@
 ---
-title: "Åtta rätt av tio krävs för att klara husbilsprovet"
+title: "Klarar du husbilsprovet? – tio frågor"
 seoTitle: "Husbilsquiz: tio frågor om vikter, gasol och regler"
-lead: "Vikter, gasol, vilt och vinter. Du får tre svar att välja på och facit direkt."
+lead: "Vikter, gasol, vilt och vinter. Tio frågor, tre svar på varje och facit direkt. Åtta rätt är godkänt."
 date: "2027-01-19T15:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Quiz"

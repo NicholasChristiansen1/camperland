@@ -1,7 +1,7 @@
 ---
-title: "Körkortet räknar husvagnen som fullastad – även när den är tom"
+title: "Får du dra husvagnen? – kolla körkortet här"
 seoTitle: "Körkort för husvagn: B, B96 eller BE? Så räknar du"
-lead: "Det är totalvikten i två registreringsbevis som avgör om vanligt B räcker. Fyll i siffrorna och få svar direkt."
+lead: "Det är inte husvagnens storlek som avgör, utan två siffror i två registreringsbevis. Fyll i dem och få svar direkt."
 date: "2027-01-13T15:00:00+01:00"
 section: "lagar"
 sub: "Körkort"

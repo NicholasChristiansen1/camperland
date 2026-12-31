@@ -1,7 +1,7 @@
 ---
-title: "Blekinge växer snabbast – men flest campar i Västra Götaland"
+title: "Här campar flest – och här ökar det snabbast"
 seoTitle: "Camping i Sverige: länen med flest gästnätter, hela listan"
-lead: "I väst sov gästerna 3,3 miljoner nätter på camping under 2025. På Gotland gick det åt andra hållet. Här är hela listan, län för län."
+lead: "Västra Götaland är störst med 3,3 miljoner nätter. Men det är Blekinge som växer snabbast, och på Gotland gick det åt andra hållet."
 date: "2027-01-18T09:00:00+01:00"
 section: "statistik"
 sub: "Camping"

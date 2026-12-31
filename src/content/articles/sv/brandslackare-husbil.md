@@ -1,5 +1,5 @@
 ---
-title: "Två kilo eller fyra: experterna är oense om husbilens brandsläckare"
+title: "Brandsläckare i husbilen – räcker två kilo?"
 seoTitle: "Brandsläckare till husbil: storlek, typ och placering"
 lead: "Brandskyddsföreningen säger två kilo. Branschen säger tre till fyra. Vi reder ut vad som passar din bil, och vad som händer med släckaren när det fryser."
 date: "2027-01-16T19:00:00+01:00"
@@ -44,7 +44,7 @@ Sover någon längst bak? Då kan en andra, mindre släckare där vara värd sin
 
 Brinner det i stekpannan är en brandfilt enklare. Lägg den över pannan, stäng av gasen och låt den ligga. Ta aldrig vatten på brinnande fett.
 
-Dåvarande MSB, i dag Myndigheten för civilt försvar, säger att både [släckare och filt](https://www.energigas.se/media/2275/brandsaeker-camping-msb26602.pdf) ska finnas, tillsammans med brandvarnare och gasolvarnare.
+MSB säger att både [släckare och filt](https://www.energigas.se/media/2275/brandsaeker-camping-msb26602.pdf) ska finnas, tillsammans med brandvarnare och gasolvarnare.
 
 ## Fyra meter till grannen
 

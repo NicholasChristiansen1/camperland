@@ -1,7 +1,7 @@
 ---
-title: "Husbil från 80-talet: fem ställen där rosten gör den dyr"
+title: "Gammal husbil? – kolla rosten här först"
 seoTitle: "Peugeot J5 husbil och andra från 80-talet: köpguide"
-lead: "Peugeot J5, Citroën C25 och första Ducato är nästan samma bil. De är skattebefriade och enkla att skruva i, men ta med ficklampan före plånboken."
+lead: "Peugeot J5, Citroën C25 och första Ducato är nästan samma bil. De är skattebefriade och enkla att skruva i. Men på fem ställen kan rosten göra köpet dyrt."
 date: "2027-01-13T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"

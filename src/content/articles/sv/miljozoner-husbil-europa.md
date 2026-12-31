@@ -1,7 +1,7 @@
 ---
-title: "Utan grön dekal kan husbilen kosta dig 1 100 kronor"
+title: "Miljözoner – här kan husbilen stoppas i Europa"
 seoTitle: "Miljözoner för husbil: Tyskland, Belgien och Danmark"
-lead: "Så är det i tyska miljözoner. I Belgien ska bilen anmälas, och i Danmark är det åldern som avgör. Fem minuters koll hemma kan spara tusenlappar."
+lead: "Dekal i Tyskland, anmälan i Belgien och en ålder som avgör i Danmark. Fem minuters koll hemma kan spara tusenlappar."
 date: "2027-01-06T19:00:00+01:00"
 section: "lagar"
 sub: "Regler i Europa"

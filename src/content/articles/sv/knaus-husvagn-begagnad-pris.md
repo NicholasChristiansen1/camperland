@@ -1,7 +1,7 @@
 ---
-title: "Begagnad Knaus: äldre husvagn kan kosta 70 000 kronor mer"
+title: "Begagnad Knaus – från 155 000 till 489 900"
 seoTitle: "Begagnad Knaus husvagn: pris på Sport och Südwind"
-lead: "Vi jämförde 26 begagnade Sport och Südwind till salu i Sverige. En från 2019 var dyrare än en från 2022. Planlösning, utrustning och skick betyder mer än året."
+lead: "Vi gick igenom 26 begagnade Knaus Sport och Südwind till salu i Sverige. En från 2022 kostade 219 000, en tre år äldre 289 000."
 date: "2027-01-15T09:00:00+01:00"
 section: "kopguider"
 sub: "Husvagn"

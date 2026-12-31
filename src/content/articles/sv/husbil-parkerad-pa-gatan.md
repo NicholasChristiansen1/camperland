@@ -1,7 +1,7 @@
 ---
-title: "Husbil på gatan: efter ett dygn ska den flyttas"
+title: "Husbil på gatan – så länge får den stå"
 seoTitle: "Parkera husbil på gatan: så länge får den stå"
-lead: "Helgen räknas inte, men kommunen kan ha egna regler. Och en avställd husbil kan sätta dig i en knepig sits, för den får du som regel inte köra."
+lead: "Ett dygn i taget, sedan ska den flyttas. Men helgen räknas inte, och en avställd husbil kan sätta dig i en knepig sits."
 date: "2027-01-17T11:00:00+01:00"
 section: "lagar"
 sub: "Parkering"

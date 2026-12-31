@@ -1,7 +1,7 @@
 ---
-title: "Vattenskada i husbilen: taket kan vara 20 000 kronor"
+title: "Försäkra husbilen – 8 frågor att ställa"
 seoTitle: "Husbilsförsäkring: 8 frågor att ställa innan du väljer"
-lead: "Hos ett annat bolag är det obegränsat. Två försäkringar kan se likadana ut på papperet, så ställ de här åtta frågorna innan skadan är ett faktum."
+lead: "Taket för en vattenskada kan vara 20 000 kronor hos ett bolag och obegränsat hos ett annat. Ställ frågorna innan skadan är ett faktum."
 date: "2027-01-09T11:00:00+01:00"
 section: "kopguider"
 sub: "Försäkring"

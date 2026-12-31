@@ -1,7 +1,7 @@
 ---
-title: "Gasolen på under färd: utan krocksensor ska flaskan vara stängd"
+title: "Köra med gasolen på – den här delen avgör"
 seoTitle: "Köra med gasolen på i husbil: krocksensor och regler"
-lead: "Med rätt utrustning är husbilen varm och kylen kall när ni kommer fram. Titta i gasolskåpet, där börjar svaret."
+lead: "Kall husbil och varm kyl när ni kommer fram? Med rätt regulator får gasolen vara öppen på vägen. Utan den ska flaskan vara stängd."
 date: "2027-01-15T07:00:00+01:00"
 section: "teknik"
 sub: "Gasol"

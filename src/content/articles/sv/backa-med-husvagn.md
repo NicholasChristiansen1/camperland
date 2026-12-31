@@ -1,7 +1,7 @@
 ---
-title: "Håll längst ner på ratten, så blir husvagnen lättare att backa"
+title: "Backa med husvagn – tricket som gör det lätt"
 seoTitle: "Backa med husvagn: så gör du, steg för steg"
-lead: "Då går vagnen åt samma håll som handen, och hjärnan slipper tänka baklänges. En tom parkering och en eftermiddag räcker långt."
+lead: "Flytta handen till rattens nederkant. Då går vagnen åt samma håll som handen, och hjärnan slipper tänka baklänges."
 date: "2027-01-12T11:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"

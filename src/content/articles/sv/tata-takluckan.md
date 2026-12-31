@@ -1,7 +1,7 @@
 ---
-title: "Droppar det i husbilen kan läckan sitta en meter bort"
+title: "Läcker takluckan? – så hittar och tätar du"
 seoTitle: "Takluckan läcker i husbilen: så hittar och tätar du"
-lead: "Ta först reda på om det är en läcka eller bara kondens. Leta sedan metodiskt innan du tar fram tätningsmassan."
+lead: "En droppe i taket kan ha kommit in en meter bort. Leta metodiskt innan du tar fram tätningsmassan."
 date: "2027-01-16T07:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"

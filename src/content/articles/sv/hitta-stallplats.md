@@ -1,7 +1,7 @@
 ---
-title: "Full ställplats klockan åtta: välj två reserver redan på morgonen"
+title: "Hitta ställplats – så letar du som en van"
 seoTitle: "Hitta ställplats för husbil i Sverige och Europa"
-lead: "Den vane letar inte efter den bästa platsen, utan har tre som duger. Så hittar du dem, hemma och utomlands."
+lead: "Klockan är åtta, platsen är full och alla ombord är hungriga. Så slipper du den kvällen, hemma och utomlands."
 date: "2027-01-14T11:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"

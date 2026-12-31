@@ -1,7 +1,7 @@
 ---
-title: "Tre av tio lätta husbilar har brister: bromsarna fäller flest"
+title: "Tre av tio lätta husbilar har brister – har din?"
 seoTitle: "Besiktning av husbil: hur ofta och vad som kontrolleras"
-lead: "En backe och en kompis räcker för att hitta flera av felen innan besiktningsmannen gör det."
+lead: "Bromsarna fäller flest. En backe och en kompis räcker för att hitta flera av felen innan besiktningsmannen gör det."
 date: "2027-01-05T15:00:00+01:00"
 section: "lagar"
 sub: "Besiktning"

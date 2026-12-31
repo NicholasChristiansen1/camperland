@@ -1,5 +1,5 @@
 ---
-title: "Innan husbilen rullar: 12 punkter på fem minuter"
+title: "Innan du kör iväg – 12 punkter på 5 minuter"
 seoTitle: "Checklista för husbil före avfärd: 12 punkter"
 lead: "En elkabel på släp och en taklucka på vid gavel. Gör samma runda varje gång, så slipper du bli morgonens underhållning på campingen."
 date: "2027-01-15T11:00:00+01:00"

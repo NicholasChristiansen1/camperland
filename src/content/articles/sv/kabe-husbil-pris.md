@@ -1,7 +1,7 @@
 ---
-title: "Kabe för 1,46 miljoner: bara 81 kilo kvar till tillval"
+title: "Kabe för 1,46 miljoner – och 81 kilo över"
 seoTitle: "Kabe husbil: pris, vikt och lastvikt för alla modeller"
-lead: "Det gäller Classic med fyra bälten och den vikt som vanligt B-körkort tillåter. En billigare Kabe klarar 505 kilo."
+lead: "Kabe Classic kostar 1 460 000 kronor. Vill du köra den på B-körkort får du kryssa i tillval för 81 kilo. En billigare Kabe tar 505."
 date: "2027-01-14T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"

@@ -44,4 +44,6 @@ Det är kanske det riktiga problemet. Elva meter är mer än många ställplatse
 
 Den som vill titta kan se modellen på mässan CMT i Stuttgart, som börjar den 16 januari.
 
+Hand på hjärtat: om du hade 8 miljoner, skulle du köpa den här eller tio vanliga husbilar?
+
 *Omräknat med Riksbankens kurs den 23 december 2026, 11,22 kronor per euro.*

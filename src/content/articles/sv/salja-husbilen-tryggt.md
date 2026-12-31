@@ -1,5 +1,5 @@
 ---
-title: "Släpp inte husbilsnyckeln förrän pengarna syns på kontot"
+title: "Sälja husbilen? – släpp inte nyckeln för tidigt"
 seoTitle: "Sälja husbil privat: så gör du affären säker"
 lead: "En bild på en banköverföring är inte pengar. Så säljer du tryggt, från städdagen till den dag du inte längre äger den."
 date: "2027-01-08T19:00:00+01:00"

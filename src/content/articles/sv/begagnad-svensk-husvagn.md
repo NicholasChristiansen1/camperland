@@ -1,7 +1,7 @@
 ---
-title: "Cabby för 135 000 kronor – men märket finns inte längre"
+title: "Kabe, Polar eller Cabby – så skiljer priset"
 seoTitle: "Begagnad svensk husvagn: pris på Kabe, Polar och Cabby"
-lead: "Kabe, Polar och Cabby är byggda för vintern. För omkring 250 000 kronor kunde vi välja mellan alla tre. Så skiljer de sig."
+lead: "Tre svenska märken, byggda för vintern. En Cabby från 2006 stod för 135 000 kronor. Men märket finns inte längre. Spelar det någon roll?"
 date: "2027-01-19T09:00:00+01:00"
 section: "kopguider"
 sub: "Husvagn"

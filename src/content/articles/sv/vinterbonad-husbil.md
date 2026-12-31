@@ -1,7 +1,7 @@
 ---
-title: "Vinterbonad husbil ska klara 15 minusgrader: be om papperet"
+title: "Vinterbonad husbil – ordet som ska klara −15"
 seoTitle: "Vinterbonad husbil eller husvagn: vad betyder det?"
-lead: "Säljarens ord räcker inte. Få tillverkare låter prova sina bilar fullt ut, och skillnaden märks när vattnet ska rinna på morgonen."
+lead: "Säljaren säger att den är vinterbonad. Då finns det en fråga som avslöjar om det stämmer, och den handlar inte om värmaren."
 date: "2027-01-14T15:00:00+01:00"
 section: "kopguider"
 sub: "Vinter"
