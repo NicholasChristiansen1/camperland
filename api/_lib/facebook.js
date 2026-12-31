@@ -34,6 +34,7 @@ const MANUELLT_DELADE = [
   'https://camperland.se/lagar-och-regler/overlast-husbil-boter',
   // 4 januari: högst tre delningar.
   'https://camperland.se/resor/husbil-i-norge',
+  'https://camperland.se/kopguider/vad-kostar-husbilen-per-natt',
   // 5 januari: högst tre delningar.
   'https://camperland.se/nyborjarskolan/hund-i-husbilen',
   'https://camperland.se/resor/tyskland-pristak-diesel-2027',

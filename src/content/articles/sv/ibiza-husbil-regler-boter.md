@@ -2,7 +2,7 @@
 title: "Husbil på Ibiza: fel nattplats kan kosta 337 000 kronor"
 seoTitle: "Husbil på Ibiza: regler, tillstånd och böter"
 lead: "Rulla av färjan, hitta en vik och somna till havet. På Ibiza kan den drömmen ge sexsiffriga böter. Ön har skärpt reglerna, och sju av tio husbilar och husvagnar har redan försvunnit."
-date: "2027-01-04T13:00:00+01:00"
+date: "2027-01-04T17:00:00+01:00"
 section: "lagar"
 sub: "Spanien"
 source: "Consell d'Eivissa via Noudiari, spansk lag 5/2024 (BOE)"
