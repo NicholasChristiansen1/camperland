@@ -1,7 +1,7 @@
 ---
-title: "Vildmarksvägen med husbil – 876 meter upp"
+title: "Husbil på 876 meters höjd: här får du inte alltid stanna"
 seoTitle: "Vildmarksvägen med husbil: öppet, regler och stopp"
-lead: "Vägen över Stekenjokk är bara öppen drygt fyra månader om året. Så planerar du resan, och här får du inte ens stanna till för att ta en bild."
+lead: "Vägen över Stekenjokk är bara öppen drygt fyra månader om året. När fåglarna häckar är det förbjudet att stanna till ens för en bild."
 date: "2027-01-18T15:00:00+01:00"
 section: "resor"
 sub: "Sverige"

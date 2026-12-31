@@ -1,5 +1,5 @@
 ---
-title: "Laga mat i husbilen – 10 smarta knep"
+title: "Fryst gryta hjälper kylen på vägen: tio knep för husbilsköket"
 seoTitle: "Laga mat i husbil: 10 knep för litet kök"
 lead: "Två lågor, en skärbräda och kö till diskhon. Med lite planering blir det god mat ändå, utan att bilen luktar lök i morgon."
 date: "2027-01-11T09:00:00+01:00"
@@ -44,7 +44,7 @@ Drycken är det som får kyldörren att öppnas hela dagen. Flytta ut den, så f
 
 ## 8. Stek ute, men aldrig i förtältet
 
-Fisk och bacon gör sig bäst utomhus. Fråga först om platsen tillåter grillning. Regnar det väljer du grytan i stället. Kolgrillen ska stå minst [en meter från bilen](https://www.energigas.se/media/2275/brandsaeker-camping-msb26602.pdf), enligt en broschyr från MSB. Ta aldrig in den i förtältet, för glödande kol avger giftig gas. Kolen kan vara varma i upp till tre dygn, så släng dem bara på anvisad plats.
+Fisk och bacon gör sig bäst utomhus. Fråga först om platsen tillåter grillning. Regnar det väljer du grytan i stället. Kolgrillen ska stå minst [en meter från bilen](https://www.energigas.se/media/2275/brandsaeker-camping-msb26602.pdf), enligt en broschyr från dåvarande MSB. Ta aldrig in den i förtältet, för glödande kol avger giftig gas. Kolen kan vara varma i upp till tre dygn, så släng dem bara på anvisad plats.
 
 ## 9. Torka före disken
 

@@ -1,7 +1,7 @@
 ---
-title: "Färja med husbilen – missarna som kan kosta"
+title: "Cykelstället räknas: fel mått kan stoppa husbilen vid färjan"
 seoTitle: "Färja med husbil: längd, gasol och kyl ombord"
-lead: "Cykelstället räknas, gasolen ska vara av och kylen går utan ström. Kolla det här innan du står i kön i hamnen."
+lead: "Rederiet kan ta extra betalt eller neka dig att åka med. Gasolen ska dessutom vara av, och räkna med att kylen får klara sig utan ström."
 date: "2027-01-07T15:00:00+01:00"
 section: "resor"
 sub: "Resa med husbil"
