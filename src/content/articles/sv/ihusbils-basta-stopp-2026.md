@@ -38,11 +38,11 @@ En fjärde person röstade på Lovatnet vid Loen, strax intill. Sjön är [drygt
 - **Skellefteå, i småbåtshamnen.** Båtklubbens bastu lockade. Vilken hamn det var framgick inte, men i [Kurjoviken](https://www.naturkartan.se/sv/vasterbottens-lan/stallplats-kurjoviken-skelleftehamn) finns tolv husbilsplatser hos ett segelsällskap.
 - **Jukkasjärvi.** Ett enda ord, ingen förklaring. Det behövs kanske inte.
 
+## Bäst i Europa
+
 ![De tre topparna Tre Cime di Lavaredo i kvällsljus](/bilder/ihusbils-basta-stopp-2026-tre-cime.jpg)
 
 *Foto: Bob van Aubel / Unsplash*
-
-## Bäst i Europa
 
 - **Tre Cime di Lavaredo, Italien.** Magisk vy och vandring, men svettiga serpentiner, särskilt när du ska väja för cyklister. Vägen upp till 2 333 meter [måste bokas på nätet](https://www.dolomiti.it/en/auronzo-misurina/news/toll-road-tre-cime-di-lavaredo-open). För husbil kostade den cirka 670 kronor (60 euro) 2026, och biljetten gällde i tolv timmar.
 - **Cambremer, Frankrike.** En by längs cidervägen i Normandie, med calvadosprovning nära. Ställplatsen är [gratis och har tolv platser](https://park4night.com/en/place/1039). Vatten och el kostar cirka 34 kronor (3 euro) per pollett.
