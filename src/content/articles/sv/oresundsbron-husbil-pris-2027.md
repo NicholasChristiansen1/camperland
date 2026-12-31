@@ -1,7 +1,7 @@
 ---
 title: "Husbil över bron: 1 410 kr – eller 550 kr"
 seoTitle: "Öresundsbron med husbil 2027: priser och rabatter"
-lead: "Från nyår blir det dyrare att ta husbilen över Öresundsbron. Men priset beror mest på hur du betalar, och skillnaden är 860 kronor per resa."
+lead: "Sedan nyår är det dyrare att ta husbilen över Öresundsbron. Men priset beror mest på hur du betalar, och skillnaden är 860 kronor per resa."
 kortsvar: "Från den 1 januari 2027 kostar det 550 kronor per enkel resa att köra en husbil på 6–10 meter över Öresundsbron med avtalet ØresundGO. I betalstationen kostar det 1 410 kronor. För en husbil på högst 6 meter är priserna 275 och 705 kronor."
 date: "2026-12-29T07:00:00+01:00"
 section: "resor"
@@ -15,7 +15,7 @@ imageAlt: "Öresundsbron sedd från vattnet"
 imageCredit: "Julian Hochgesang / Unsplash"
 ---
 
-Kör du fram till betalstationen med en sju meter lång husbil efter nyår kostar det 1 410 kronor att komma över till Danmark. Husbilen bredvid, precis lika lång, kan åka för 550. Skillnaden är ett avtal.
+Kör du fram till betalstationen med en sju meter lång husbil kostar det 1 410 kronor att komma över till Danmark. Husbilen bredvid, precis lika lång, kan åka för 550. Skillnaden är ett avtal.
 
 ## Så mycket kostar det från 1 januari
 
@@ -29,11 +29,11 @@ Priserna gäller enkel resa:
 
 För bil med husvagn gäller priset om bilen själv är högst 6 meter. Är husbilen över 10 meter, eller över 6 meter med släp, hamnar du i en dyrare klass. Alla klasser finns i [brons prislista](https://www.oresundsbron.com/da/priser).
 
-I betalstationen höjs priset för en husbil på 6–10 meter med 30 kronor. Kör du över senast på nyårsafton betalar du det gamla priset, 1 380 kronor.
+I betalstationen höjdes priset för en husbil på 6–10 meter med 30 kronor vid nyår, från 1 380 kronor.
 
 ## Avtalet lönar sig på första resan
 
-ØresundGO kostar 560 kronor om året från nyår. Så blir det för en husbil på sju meter, tur och retur:
+ØresundGO kostar 560 kronor om året. Så blir det för en husbil på sju meter, tur och retur:
 
 - **I betalstationen:** 2 820 kronor
 - **Med ØresundGO, årsavgiften inräknad:** 1 660 kronor
@@ -48,7 +48,7 @@ En husbil på 5,99 meter kostar som en vanlig personbil. Några centimeter till,
 
 ## Ska du vidare mot Tyskland?
 
-Då väntar Stora Bält, om du inte tar färjan. Även där [höjs priserna](https://storebaelt.dk/en/prices-and-discounts/motorhome/) vid nyår. En husbil på 6–10 meter kostar 657 danska kronor med kort, cirka 990 svenska.
+Då väntar Stora Bält, om du inte tar färjan. Även där [höjdes priserna](https://storebaelt.dk/en/prices-and-discounts/motorhome/) vid nyår. En husbil på 6–10 meter kostar 657 danska kronor med kort, cirka 990 svenska.
 
 Väger husbilen högst 3 500 kilo finns ett särskilt husbilsavtal. Då blir priset 320 danska kronor, cirka 480 svenska. Ordna det i god tid, för det kan ta några dagar innan avtalet börjar gälla.
 

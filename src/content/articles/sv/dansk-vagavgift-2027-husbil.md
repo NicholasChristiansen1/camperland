@@ -1,7 +1,7 @@
 ---
-title: "Danska vägavgiften från 3,5 ton – gäller husbil?"
+title: "Dansk vägavgift från 3,5 ton: vanlig husbil slipper"
 seoTitle: "Vägavgift i Danmark 2027: gäller den husbil över 3,5 ton?"
-lead: "Den 5 januari sänker Danmark gränsen för sin vägavgift från 12 till 3,5 ton. Äger du en tung husbil kan du ändå andas ut, med ett undantag att kontrollera."
+lead: "Den 5 januari 2027 sänker Danmark gränsen från 12 ton. Du med tung husbil kan ändå andas ut, med ett undantag att kontrollera."
 date: "2026-12-30T11:00:00+01:00"
 section: "lagar"
 sub: "Danmark"
@@ -18,7 +18,7 @@ Står det 4 200 kilo i registreringsbeviset och ska du genom Danmark i vinter? 
 
 ## Det här ändras den 5 januari
 
-I dag betalar lastbilar på minst 12 ton avgift för varje kilometer på många danska vägar. Från den 5 januari 2027 gäller det från 3 501 kilo. Ungefär 6 000 fler danska lastbilar berörs, enligt [Sund & Bælt](https://via.ritzau.dk/pressemeddelelse/15367334/nu-udvides-vejafgiften-til-flere-lastbiler?lang=da), som sköter systemet.
+Till och med den 4 januari 2027 betalar lastbilar på minst 12 ton avgift för varje kilometer på många danska vägar. Från den 5 januari 2027 gäller det från 3 501 kilo. Ungefär 6 000 fler danska lastbilar berörs, enligt [Sund & Bælt](https://via.ritzau.dk/pressemeddelelse/15367334/nu-udvides-vejafgiften-til-flere-lastbiler?lang=da), som sköter systemet.
 
 Avgiften gäller [fordon för godstransport](https://motorst.dk/nyt-til-virksomheder/nye-regler-paa-motoromraadet-fra-2027). Även privat godstransport räknas numera, enligt danska Motorstyrelsen.
 
@@ -44,4 +44,4 @@ Nederländerna införde en liknande avgift för lastbilar över 3,5 ton den 1 ju
 
 ## Broarna kostar fortfarande
 
-Vägavgiften slipper du, men inte broavgiften. Öresundsbron och Stora Bält tar betalt av alla, och båda höjer priset vid nyår.
+Vägavgiften slipper du, men inte broavgiften. Öresundsbron och Stora Bält tar betalt av alla, och båda höjde priset vid nyår.

@@ -35,7 +35,7 @@ Tysklands avgift från 3,5 ton gäller godstransport. [Rena husbilar slipper](ht
 
 ## Österrike: 3,5 ton ändrar allt
 
-**Högst 3,5 ton:** du köper en vinjett. På några sträckor, som Brenner och Tauern, betalar du [en extra avgift](https://www.ots.at/presseaussendung/OTS_20261228_OTS0060/asfinag-anpassung-einiger-tarife-fuer-fahrzeuge-bis-35-tonnen-gesamtgewicht-auf-den-streckenmaut-abschnitten-ab-1-jaenner-2027). Den höjs på flera av dem vid nyår. Köper du fel vinjett kan den börja gälla [först efter 18 dagar](/resor/osterrike-vinjett-2027-husbil).
+**Högst 3,5 ton:** du köper en vinjett. På några sträckor, som Brenner och Tauern, betalar du [en extra avgift](https://www.ots.at/presseaussendung/OTS_20261228_OTS0060/asfinag-anpassung-einiger-tarife-fuer-fahrzeuge-bis-35-tonnen-gesamtgewicht-auf-den-streckenmaut-abschnitten-ab-1-jaenner-2027). Den höjdes på flera av dem vid nyår. Köper du fel vinjett kan den börja gälla [först efter 18 dagar](/resor/osterrike-vinjett-2027-husbil).
 
 **Över 3,5 ton:** du betalar per kilometer med en GO-Box. Från Kufstein till Brenner och tillbaka blir det cirka 1 470 kronor för en husbil med två axlar och Euro 6. Den lätta husbilen kör samma väg för cirka 510.
 
