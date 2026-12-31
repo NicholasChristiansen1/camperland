@@ -1,12 +1,12 @@
 ---
-title: "AC i husvagnen – takmonterad eller split?"
+title: "AC i husvagnen för 29 000 – räkna med tio grader svalare"
 seoTitle: "AC till husvagn och husbil: tak eller split, pris och el"
-lead: "En takmonterad kostar runt 29 000 kronor före montering, en liten split 8 000. Skillnaden märks i vikten, elen och hur du sover."
+lead: "Det är 35 grader ute och ingen kan sova. En AC på taket kostar runt 29 000 kronor före montering, en liten split 8 000. Båda kyler, men du betalar även i kilo och ström."
 date: "2027-01-31T07:00:00+01:00"
 section: "prylar"
 sub: "Teknik och utrustning"
 translationKey: "ac-till-husvagn"
-draft: true
+draft: false
 image: "/bilder/ac-till-husvagn.jpg"
 imageAlt: "Husvagnar vid havet en varm kväll"
 imageCredit: "Radomir Moysia / Unsplash"
@@ -16,12 +16,12 @@ Ingen tänker på AC i januari. Just därför är det bra att göra det nu, när
 
 Det finns två vägar: en AC på taket som alltid är med, eller en split som du bär in när det blir varmt. Båda kyler. Resten är olika.
 
-## Jämför fyra modeller
+## Fyra modeller: från 7 999 kronor till 39 000 monterad
 
 - **[Dometic FreshJet FJX4 1700](https://www.dometic.com/sv-se/produkt/dometic-freshjet-fjx4-1700-81), tak:** 28 649 kronor utan montering. 1 700 watt kyla, 29 kilo.
 - **[Truma Aventa Compact](https://www.truma.com/products/air-conditioning-systems/aventa/aventa-compact/), tak:** cirka 39 000 kronor monterad hos en [dansk återförsäljare](https://camping-specialisten.dk/media/3976/ekstraudstyr-til-campingvogn.pdf) (25 995 danska, 2025). 1 700 watt kyla, cirka 27,5 kilo.
 - **[Liten split från Jula](https://www.jula.se/catalog/bygg-och-farg/varme-och-ventilation/kalluft/luftkonditionering/portabel-luftkonditionering-033938/):** 7 999 kronor. 1 460 watt kyla, 19,5 kilo i två delar.
-- **[Midea Porta Split](https://www.elgiganten.se/product/hem-hushall-tradgard/inomhusklimat-uppvarmning/avkylning/portabel-ac-och-luftkonditionering/midea-porta-split-barbar-varmepump-101105-vit/900218):** 11 990 kronor. 3 500 watt kyla, men 42 kilo och gjord för hemmet.
+- **[Midea Porta Split](https://www.elgiganten.se/product/hem-hushall-tradgard/inomhusklimat-uppvarmning/avkylning/portabel-ac-och-luftkonditionering/midea-porta-split-barbar-varmepump-101105-vit/900218):** 12 999 kronor. 3 500 watt kyla, men 42 kilo och gjord för hemmet.
 
 Vi har inte testat dem själva. Uppgifterna kommer från tillverkare och butiker.
 
@@ -39,13 +39,13 @@ Vi har inte testat dem själva. Uppgifterna kommer från tillverkare och butiker
 
 **Mindre bra:** slangen ska ut genom ett fönster eller en lucka, och glipan måste tätas. Utedelen ska stå stadigt. Vi avråder från att bara ställa den på dragstången utan fäste. Allt måste också packas undan före körning.
 
-## Vanlig bärbar med tjock slang?
+## Hoppa över den bärbara med tjock slang
 
 De blåser ut varm luft genom slangen. Den luften måste ersättas, och det blir varm luft utifrån. I ett litet utrymme är det en dålig affär. Välj hellre split.
 
-## Räcker elen på campingen?
+## Elen räcker på campingen, men inte på batteri
 
-Ja, nästan alltid. Trumas modell drar 2,8 ampere när den går, men **20 ampere under ett kort ögonblick** vid start. Truma säger att platsen bör ha minst 4 ampere.
+På campingen räcker elen nästan alltid. Trumas modell drar 2,8 ampere när den går, men **20 ampere under ett kort ögonblick** vid start. Truma säger att platsen bör ha minst 4 ampere.
 
 På 10 ampere kan AC:n alltså gå samtidigt som kylen. Slå däremot inte på vattenkokaren samtidigt. [Så räknar du på resten](/teknik/el-pa-campingen-10-ampere).
 
@@ -75,5 +75,3 @@ Prova dem utan AC också. För många svenska somrar räcker skugga, en fläkt o
 **Vänta** om du mest campar norr om Dalälven. Köp en bra fläkt och en extra glass.
 
 *Priserna är hämtade den 30 december 2026.*
-
-Hur klarar ni värmen? AC, fläkt eller blöt handduk?

@@ -1,12 +1,12 @@
 ---
-title: "Husbil i Frankrike – dekalerna du kan behöva"
+title: "Tung husbil i Frankrike: 1 500 kronor i böter utan dekal"
 seoTitle: "Husbil i Frankrike: regler, fart, dekaler och parkering"
-lead: "Tre varningsdekaler, en miljödekal och en fartgräns som experterna inte är ense om. Så slipper du böter på vägen till croissanten."
+lead: "En stol på trottoaren. En kloss under hjulet. En dekal som saknas. I Frankrike räcker det med små saker för att resan ska bli dyr, och mest gäller det husbilar över 3,5 ton."
 date: "2027-02-12T07:00:00+01:00"
 section: "resor"
 sub: "Europa"
 translationKey: "husbil-i-frankrike-regler"
-draft: true
+draft: false
 image: "/bilder/husbil-i-frankrike-regler.jpg"
 imageAlt: "Stor husbil parkerad på ett torg framför en gammal stenbyggnad"
 imageCredit: "Andrei Z. / Unsplash"
@@ -24,9 +24,9 @@ Titta på totalvikten i registreringsbeviset. Den avgör det mesta.
 
 Husbilen får vara högst 12 meter lång och 2,55 meter bred. Bil och husvagn får tillsammans vara 18 meter, [skriver ADAC](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/frankreich/uebersicht/camper-gespanne/).
 
-## "Angles Morts": varning för döda vinkeln
+## Tre dekaler varnar för döda vinkeln
 
-Husbilar över 3,5 ton ska ha en dekal på varje långsida och en bak. Det gäller även svenska bilar. För ekipage räcker det att bilen eller släpet väger över 3,5 ton.
+Dekalen heter "Angles Morts". Husbilar över 3,5 ton ska ha en på varje långsida och en bak. Det gäller även svenska bilar. För ekipage räcker det att bilen eller släpet väger över 3,5 ton.
 
 Så ska de sitta, [enligt ADAC](https://www.adac.de/news/wohnmobil-frankreich/):
 
@@ -75,7 +75,7 @@ Vildcamping är inte tillåten, särskilt inte på stränder, vid sevärdheter o
 
 Den behövs fortfarande i miljözonerna. Beställ den bara på den officiella sidan, för andra säljare tar ofta mycket mer. Pris, klasser och böter står i vår [guide till Europas miljözoner](/lagar-och-regler/miljozoner-husbil-europa).
 
-## Tre fällor till
+## Hörlurar, alkohol och tullar utan bom
 
 - **Hörlurar är förbjudna** när du kör, även för samtal.
 - **Alkohol:** gränsen är 0,5 promille, och 0,2 de tre första åren med körkort. Vårt råd är noll.
@@ -94,7 +94,5 @@ Polisen kan ta betalt [på plats, upp till 750 euro](https://www.adac.de/reise-f
 3. Beställ Crit'Air i god tid om du ska in i en stad.
 4. Lägg västarna i kupén.
 5. Kolla gasolen. [Flaskor och kopplingar skiljer sig mellan länder](/resor/gasol-utomlands).
-
-Vilken fransk by måste man stanna i med husbil?
 
 *Reglerna är hämtade den 30 december 2026. Euron är räknad till 11,22 kronor.*

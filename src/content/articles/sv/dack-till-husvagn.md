@@ -1,12 +1,12 @@
 ---
-title: "Däck till husvagn – läs siffran före köpet"
+title: "Var sjätte husvagn fick däckhaveri – läs siffran på däcket"
 seoTitle: "Däck till husvagn: storlek, lufttryck, ålder och C-däck"
-lead: "185R14C 102. Koden på däcket avslöjar om det orkar bära vagnen. Så läser du den, och så mycket luft behöver däcken."
+lead: "En smäll, och sovrummet lutar. Drygt hälften av haverierna i en undersökning var rena explosioner. Koden på däcket avslöjar om det orkar bära vagnen, och hur gammalt det är."
 date: "2027-02-22T07:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "dack-till-husvagn"
-draft: true
+draft: false
 image: "/bilder/dack-till-husvagn.jpg"
 imageAlt: "Äldre husvagn med grön rand på en äng i bergen"
 imageCredit: "Leo Foureaux / Unsplash"
@@ -16,7 +16,7 @@ Husvagnen har ofta bara två däck. De bär hela sovrummet, köket och din konse
 
 Det är synd. Var sjätte husvagnsägare hade haft minst ett däckhaveri på tio år, visade en [undersökning med 7 500 svar](https://www.mynewsdesk.com/se/dackbranschen/pressreleases/stor-andel-daeckexplosioner-paa-husvagnar-3187937) från 2021. Drygt hälften var rena explosioner. Och tre av tio fick skador på vagnen.
 
-## Så läser du 185R14C 102
+## 185R14C 102: så läser du koden
 
 - **185:** däckets bredd i millimeter
 - **R:** radialdäck, det vanliga i dag
@@ -38,7 +38,7 @@ Varför två siffror? Rådet är att husvagnens totalvikt ska vara **högst 90 p
 
 **Räkna själv:** ta husvagnens totalvikt och dela med 0,9. En vagn på 1 500 kilo behöver däck som tillsammans klarar 1 667 kilo.
 
-## Rätt lufttryck
+## Nästan dubbelt så mycket luft som i bilen
 
 De tre storlekarna ovan ska enligt tabellen ha **4,5 bar** vid full last. Det är nästan dubbelt mot en vanlig personbil. Men gå alltid efter siffran i vagnens instruktionsbok eller på dekalen.
 
@@ -51,7 +51,7 @@ Så gör du:
 
 För lite luft är farligare än det låter. Däcket blir varmt inifrån, och då kan det explodera.
 
-## Hur gamla får de vara?
+## Byt senast vid sju år, även med fint mönster
 
 Mönstret säger nästan ingenting. En husvagn hinner sällan slita ner det. Titta på de fyra sista siffrorna efter DOT. **1822** betyder vecka 18, år 2022.
 
@@ -78,4 +78,4 @@ Glöm inte reservhjulet. Det är lika gammalt som du tror, och ibland äldre.
 
 Börjar vagnen slingra trots bra däck? Kolla [kultrycket](/nyborjarskolan/kultryck-husvagn).
 
-Gå ut och läs DOT-siffran. Vilket år står det på dina?
+Gå ut och läs DOT-siffran i dag. Då vet du om bytet ska göras före sommaren.

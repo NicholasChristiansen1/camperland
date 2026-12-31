@@ -1,12 +1,12 @@
 ---
-title: "Italien med husbil – sju regler som kostar"
+title: "Italien med husbil: cykelstället kan kosta 980 kronor"
 seoTitle: "Husbil i Italien: regler, varningsskylt, ZTL och fart"
-lead: "En skylt på cykelstället kan spara dig tusen kronor. En markis på fel parkering kan göra tvärtom. Läs det här före Brennerpasset."
+lead: "Cyklarna är packade och du siktar på Brennerpasset. Utan rätt skylt bak kan resan börja med böter. Sex regler till kan bli dyra, från markisen till gråvattnet."
 date: "2027-02-10T07:00:00+01:00"
 section: "resor"
 sub: "Europa"
 translationKey: "italien-med-husbil"
-draft: true
+draft: false
 image: "/bilder/italien-med-husbil.jpg"
 imageAlt: "Husbil med cyklar bak på en bergsväg"
 imageCredit: "Rota Alternativa / Unsplash"
@@ -14,7 +14,7 @@ imageCredit: "Rota Alternativa / Unsplash"
 
 Italien är gott om allt: utsikt, kaffe, ställplatser och regler. Många böter handlar inte om att köra illa, utan om att inte veta.
 
-## 1. Skylten på cykelstället
+## 1. Cykelstället kräver en skylt av plåt
 
 Sticker något ut bakom husbilen ska det märkas med en **varningsskylt**: minst 50 gånger 50 centimeter, av plåt, med röda och vita ränder. Det gäller även cykelställ på dragkroken, skriver [ADAC i maj 2026](https://www.adac.de/news/reise-italien-transport-fahrrad-2026/). Täcker lasten hela bredden behövs två skyltar.
 
@@ -28,7 +28,7 @@ Zona a Traffico Limitato är gatorna i [stadens centrum](https://www.adac.de/rei
 
 **Gör så här:** parkera utanför och ta buss eller cykel in. Ska du till en camping innanför en zon, ring dem först.
 
-## 3. Parkera är inte att campa
+## 3. Fäll ut markisen och du campar
 
 Får bilar stå på platsen får husbilen också det, [enligt italiensk trafiklag](https://www.sicurauto.it/news/codice-della-strada/sosta-camper-normativa-italiana-e-divieti/). Men då ska den bara stå på hjulen:
 
@@ -39,7 +39,7 @@ Får bilar stå på platsen får husbilen också det, [enligt italiensk trafikla
 
 Gör du något av det campar du, och [fricamping är förbjuden nästan överallt](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/uebersicht/camper-gespanne). Kontrollen är hårdast på stränder och i naturskyddade områden.
 
-## 4. Gråvattnet
+## 4. Gråvatten på gatan kostar upp till 3 860 kronor
 
 Att tömma spillvatten på gatan kostar **87 till 344 euro**, cirka 980 till 3 860 kronor. Töm på en plats som är gjord för det. På italienska heter den ofta *camper service*, och ställplatsen heter *area di sosta*.
 
@@ -58,7 +58,7 @@ Att tömma spillvatten på gatan kostar **87 till 344 euro**, cirka 980 till 3 8
 
 - landsväg 70, motortrafikled 70, motorväg 80
 
-Kör du 20 för fort kostar det [från 170 euro](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/uebersicht/mit-dem-auto/), cirka 1 900 kronor. På natten är det en tredjedel dyrare.
+Kör du 20 för fort kostar det [från 175 euro](https://www.adac.de/reise-freizeit/reiseplanung/reiseziele/italien/uebersicht/mit-dem-auto/), cirka 1 960 kronor. På natten är det en tredjedel dyrare.
 
 ## 6. Läs linjerna på parkeringen
 
@@ -71,7 +71,7 @@ Kör du 20 för fort kostar det [från 170 euro](https://www.adac.de/reise-freiz
 
 - **Halvljus eller varselljus** ska vara på även dagtid utanför städer och på motorväg.
 - **Reflexväst** ska på när du kliver ut på vägen utanför tätort. Ha en per person, inne i kupén.
-- **Alkohol:** gränsen är 0,5 promille, men noll för den som har haft körkort i mindre än tre år. I Sverige är gränsen 0,2. Vårt råd är noll överallt.
+- **Alkohol:** gränsen är 0,5 promille. Den är [noll](https://aci.gov.it/codice-della-strada/art-186-bis/) om fordonet väger över 3,5 ton, om du är under 21 år eller har haft B-körkort i mindre än tre år. I Sverige är gränsen 0,2. Vårt råd är noll överallt.
 
 ## Fick du en bot?
 
@@ -85,10 +85,8 @@ Betalar du inom fem dagar får du 30 procents rabatt. Spara kvittot.
 4. **Vikten.** Väg husbilen lastad. [Överlast är dyrt](/lagar-och-regler/overlast-husbil-boter).
 5. **Första natten.** Boka den. Efter en lång dag bakom ratten vill ingen leta.
 
-## När ska man åka?
+## Undvik augusti
 
 Maj, början av juni och september är vår favorit. I augusti har italienarna själva semester, och då är kusten full.
-
-Har du varit i Italien med husbil? Vilken plats skulle du åka tillbaka till i morgon?
 
 *Reglerna är hämtade den 30 december 2026. Euron är räknad till 11,22 kronor.*

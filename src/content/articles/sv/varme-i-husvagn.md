@@ -1,20 +1,20 @@
 ---
-title: "Värme i husvagn – klarar din en kall natt?"
+title: "Värme i husvagnen: full effekt tömmer flaskan på 27 timmar"
 seoTitle: "Värme i husvagn: gasol, el eller vattenburen värme"
-lead: "En värmare klarar sig helt utan ström. En annan äter upp hela campingens säkring. Så fungerar värmen i husvagnen, och så räcker den."
+lead: "Klockan är fyra på natten och nästippen är kall. En värmare klarar sig helt utan ström, en annan äter upp nästan hela campingens säkring. Så vet du vad din vagn klarar."
 date: "2027-02-20T07:00:00+01:00"
 section: "teknik"
 sub: "Värme"
 translationKey: "varme-i-husvagn"
-draft: true
+draft: false
 image: "/bilder/varme-i-husvagn.jpg"
 imageAlt: "Inredning i en husvagn med kök, bord och säng"
 imageCredit: "Blake Wisz / Unsplash"
 ---
 
-Klockan är fyra på natten och nästippen är kall. Då är det bra att veta vad som sitter under garderoben. Två system är vanliga i husvagnar: varmluft eller vattenburen värme.
+Svaret sitter ofta under garderoben. Två system är vanliga i husvagnar: varmluft eller vattenburen värme.
 
-## Varmluft: snabb och enkel
+## Varmluft: fungerar även med tomt batteri
 
 En vanlig modell är **Truma S**. Den eldar gasol i en sluten låga och värmer luften i vagnen. Det finns [två storlekar](https://www.promobil.de/tipps/caravan-gaswarmluftheizung-truma-s-erklaert/):
 
@@ -25,7 +25,7 @@ En vanlig modell är **Truma S**. Den eldar gasol i en sluten låga och värmer 
 
 **Nackdelen:** du ställer in den i sju steg, inte på exakt grad. Och den värmer inget varmvatten. Det kräver en egen beredare.
 
-## Vattenburen: jämn och tyst
+## Vattenburen: jämn värme som behöver ström
 
 **Alde** värmer en vätska som går runt i element, som hemma. Värmen blir jämn även längs väggarna. Pannan Compact 3030 har de här siffrorna, [enligt manualen](https://www.alde.se/wp-content/uploads/2024/03/v-303034-compact-3030-3030-plus-rev-2262-230110-sv.pdf):
 
@@ -36,7 +36,7 @@ En vanlig modell är **Truma S**. Den eldar gasol i en sluten låga och värmer 
 
 **Nackdelen:** den behöver 12 volt för att fungera, och vätskan måste bytas. Vanlig glykol ska bytas **vartannat år**, Aldes egen Premium efter högst fem. Fråga alltid när det gjordes senast om du köper begagnat.
 
-## Så länge räcker gasolen
+## Elva kilo gasol räcker 27 till 45 timmar
 
 Pannan ovan drar 245 gram propan i timmen på lägre effekt och 405 gram på full. En elvakilosflaska räcker då:
 
@@ -57,7 +57,7 @@ I Tyskland kostar det från 240 euro, cirka 2 700 kronor, och en verkstad ska mo
 
 Se upp med högsta läget. Har platsen tio ampere finns det bara 1,5 kvar, och då [släcker kaffebryggaren hela vagnen](/teknik/el-pa-campingen-10-ampere). Kör på 1 000 watt och låt gasolen ta resten.
 
-## Räcker en liten värmefläkt?
+## Värmefläkten klarar kvällen, inte vinternatten
 
 Som hjälp, ja. Promobil provade en keramisk fläkt på 500 watt i en vagn på 12 kvadratmeter. Ute var det 15 grader. Efter ungefär två timmar var det 22 grader inne.
 
@@ -79,12 +79,10 @@ Den klarar alltså en sval sommarkväll, men inte en vinternatt. Den lät dessut
 - Ha en [kolmonoxidvarnare](/teknik/kolmonoxid-grill-husbil) och brandvarnare.
 - Värm aldrig vagnen med spisen.
 
-## Vilket är bäst?
+## Så väljer du
 
 Åker du mest på sommaren räcker varmluft gott. Är du ute på vintern, eller står på samma plats hela säsongen, är vattenburen värme skönare.
 
 Har du husbil är valet ofta ett annat: [gasol eller diesel](/teknik/gasol-eller-dieselvarme).
-
-Vad har du i din vagn, och hur kallt har den klarat?
 
 *Uppgifterna är hämtade den 30 december 2026. Euron är räknad till 11,22 kronor.*

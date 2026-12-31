@@ -1,12 +1,12 @@
 ---
-title: "Toalett i husvagnen – medel, papper och modell"
+title: "Vanligt toapapper i husvagnen: tillverkaren avråder"
 seoTitle: "Toalett i husvagn: Porta Potti, medel och toalettpapper"
-lead: "Blått, grönt eller tablett? Och måste papperet verkligen vara speciellt? Här är svaren på frågorna ingen ställer högt."
+lead: "Klockan tre på natten vill ingen fundera på kemi. Men fel papper kan ge stopp, och blått medel passar inte alla campingar. Här är svaren på frågorna ingen ställer högt."
 date: "2027-02-24T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vatten och avlopp"
 translationKey: "toalett-i-husvagn"
-draft: true
+draft: false
 image: "/bilder/toalett-i-husvagn.jpg"
 imageAlt: "Resväska full med toalettrullar"
 imageCredit: "Erik Mclean / Unsplash"
@@ -14,13 +14,13 @@ imageCredit: "Erik Mclean / Unsplash"
 
 Klockan är tre på natten, det regnar och servicehuset ligger 200 meter bort. Det är då man förstår varför husvagnen har toalett. Resten av dygnet vill man helst slippa tänka på den.
 
-## Två sorter
+## Fast kassett eller lös låda
 
 **Kassettoaletten** är fast inbyggd. Tanken drar du ut genom en lucka på vagnens utsida. Det är den vanliga lösningen i nyare vagnar.
 
 **Den bärbara toaletten** står löst och delas i två delar. Den övre har spolvatten, den nedre samlar upp. Den passar en äldre vagn, en liten campingbil eller förtältet.
 
-## Vilken storlek ska du ta?
+## Knäna märker skillnaden på sitthöjden
 
 Porta Potti är Thetfords namn på den bärbara. Så skiljer sig några modeller, enligt [2026 års produktblad](https://www.thetford.com/app/uploads/2024/08/Thetford_Portable-Toilets_2026_SV_LR.pdf):
 
@@ -47,13 +47,13 @@ Skillnaden mellan 32 och 44 centimeter låter liten. Knäna håller inte med. Pr
 
 Tänk också på vikten: 21 liter i tanken väger drygt 20 kilo. Är det tungt att bära är den mindre tanken bättre, fast du får tömma oftare.
 
-## Blått eller grönt medel?
+## Grönt medel om campingen har septiktank
 
 Medlet gör två saker: det dämpar lukten och löser upp innehållet. Så här ser det ut hos [Thetford](https://www.thetford.com/app/uploads/2024/07/Thetford_Overview_Toilet-Care-Products_2026_SV_LR.pdf):
 
 - **Blått koncentrat:** 60 milliliter räcker upp till fem dagar
 - **Blått i portionspåsar:** en påse åt gången, upp till fem dagar
-- **Grönt koncentrat:** 50 milliliter, upp till fyra dagar
+- **Grönt koncentrat:** 75 milliliter, upp till fyra dagar
 
 **Blått** är för campingar med riktig latrintömning. **Grönt** är sorten för [platser med septiktank](https://www.thetford.com/en/inspiration/cassette-toilet-maintenance/), alltså enskilt avlopp. Är du osäker på vad campingen har, fråga i receptionen eller välj grönt.
 
@@ -63,7 +63,7 @@ Häll i **två till tre liter vatten** tillsammans med medlet. En torr tank lukt
 
 Portioner är lätta att dosera och spiller inte i skåpet. Flaskan är bra för den som vill kunna anpassa mängden. Det viktiga är inte formen utan att dosen passar tankens storlek. Läs på förpackningen, och låt inte barn komma åt den.
 
-## Måste papperet vara speciellt?
+## Papperet: testa ditt eget i en burk
 
 Thetford säger ja. Deras eget papper [löses upp snabbt](https://www.thetford.com/en/inspiration/top-10-questions-about-the-cassette-toilet/) och minskar risken för stopp, och vanligt papper avråder de från. Kom ihåg att det är de som säljer det.
 
@@ -89,5 +89,3 @@ Lyft aldrig ut kassetten med luckan öppen. Hur du tömmer utan stänk har vi sk
 ## Köpt en begagnad vagn?
 
 Du behöver inte byta hela toaletten för att den känns som någon annans. Det finns färdiga satser med ny sits, nytt lock och ny tank. Läs av modellen först. Den står på en dekal under toaletten och på tankens undersida, till exempel som C följt av siffror.
-
-Till sist den stora frågan: vanligt papper eller specialpapper hemma hos er?

@@ -1,12 +1,12 @@
 ---
-title: "Säsongsplats för husvagnen – 11 000 och uppåt"
+title: "Säsongsplats för husvagnen: 11 000 kronor – sedan kommer elen"
 seoTitle: "Säsongsplats för husvagn: pris, el och villkor 2027"
-lead: "Samma utsikt hela sommaren och ingen vagn att dra. Men elen kommer till, och kön kan kosta 4 000 kronor."
+lead: "Samma utsikt hela sommaren och ingen vagn att dra. Men ett element kan kosta över 1 000 kronor i månaden, och på en camping betalar du 4 000 i förskott för att stå i kön."
 date: "2027-02-26T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Camping"
 translationKey: "sasongsplats-husvagn-pris"
-draft: true
+draft: false
 image: "/bilder/sasongsplats-husvagn-pris.jpg"
 imageAlt: "Blåvit husvagn med blommor i fönstret på en camping"
 imageCredit: "Waldemar Brandt / Unsplash"
@@ -14,14 +14,14 @@ imageCredit: "Waldemar Brandt / Unsplash"
 
 Förtältet står kvar. Grannen vet hur du vill ha kaffet. Och du slipper backa. En säsongsplats är som en sommarstuga på hjul, fast utan takläggning.
 
-## Det här kostar det
+## Tre campingar, tre helt olika priser
 
-Vi har läst tre campingars prislistor. Priserna skiljer sig, och det gör också vad som ingår.
+Vi har läst prislistorna. Det som ingår skiljer sig också.
 
 **Sommar**
 
 - **Isaberg, Småland:** [11 000 kronor](https://www.isaberg.com/en/accommodation/camping-site/pricelist-camping/) för 16 april till 29 augusti 2027. Med vatten och avlopp 11 500. Elen kommer till.
-- **Byske havsbad, Västerbotten:** [21 450 kronor](https://skelleftea.se/byske-havsbad/byske-havsbad/sidor/in-english---byske-havsbad/prices) för en plats med el, 26 450 för en stor med el och vatten. Sidan anger inte vilket år priset gäller.
+- **Byske havsbad, Västerbotten:** [21 450 kronor](https://skelleftea.se/byske-havsbad/byske-havsbad/sidor/in-english---byske-havsbad/prices) för en plats med el, 26 450 för en stor med el och vatten. Priserna är från 2025.
 
 **Vinter**
 
@@ -36,9 +36,9 @@ Isaberg tar 3 kronor per kilowattimme. Hos [First Camp](https://en.firstcamp.se/
 
 **Räkna så här:** ett element på 1 000 watt som går tio timmar om dagen drar 300 kilowattimmar på en månad. För 3,45 kronor blir det drygt **1 000 kronor**. För 5,70 blir det drygt 1 700.
 
-## När lönar det sig?
+## Efter 24 till 34 nätter har du tjänat in den
 
-Dela säsongspriset med vad en natt kostar. På Kristianopel i Blekinge kostar en natt med el [450 kronor i högsäsong 2027](https://kristianopelresort.se/en/prices), och 320 i maj.
+Dela säsongspriset med vad en natt kostar. På Kristianopel i Blekinge kostar en natt med el [450 kronor i högsäsong 2027](https://kristianopelresort.se/en/prices), och 320 till och med den 9 maj.
 
 En säsong för 11 000 kronor motsvarar då:
 
@@ -78,12 +78,10 @@ Få svaren skriftligt. "Det brukar gå bra" är inget villkor.
 - **Gasolen:** ett läckagetest [ingår inte i besiktningen](/teknik/gasolkontroll-husbil-husvagn).
 - **Snön:** fråga vem som skottar taket när du inte är där.
 
-## Passar det dig?
+## Köp platsen om du ändå alltid åker dit
 
 Ja, om du redan åker till samma ställe varje sommar, har barn som har hittat vänner där eller har tröttnat på att köra.
 
 Nej, om du köpte vagnen för att se något nytt runt varje krök.
-
-Var har du din säsongsplats, och hur länge fick du vänta på den?
 
 *Priserna är hämtade den 30 december 2026.*

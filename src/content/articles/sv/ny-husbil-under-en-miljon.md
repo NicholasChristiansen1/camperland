@@ -1,12 +1,12 @@
 ---
-title: "Ny husbil under miljonen – tolv att välja på"
-seoTitle: "Billigaste nya husbilarna 2027: tolv under en miljon"
-lead: "De billigaste är små, men redan kring 780 000 kronor finns plåtisar med dusch. Här är tolv nya campingbilar under miljonen."
+title: "Ny husbil med badrum från 779 100 kronor – här är listan"
+seoTitle: "Billigaste nya husbilarna 2027: tretton under en miljon"
+lead: "Du behöver inte köpa begagnat för att hamna under miljonen. Här är tretton nya campingbilar, från liten bil att sova i till halvintegrerad, och tilläggen som kan höja priset."
 date: "2027-01-21T11:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "ny-husbil-under-en-miljon"
-draft: true
+draft: false
 image: "/bilder/ny-husbil-under-en-miljon.jpg"
 imageAlt: "Husbilar på rad längs en grusväg i kvällsljus"
 imageCredit: "Arlind Photography / Unsplash"
@@ -25,15 +25,16 @@ De är bilar att bo i ibland. Fråga vad som ingår, och räkna med att använda
 ## 780 000 till 870 000: riktig plåtis med badrum
 
 - **[VanTourer 540 D](https://www.vantourer.de/fileadmin/data_vantourer/Dokumente/downloads/2027/eurocaravaning-vantourer-prislista-01-2027-se-web.pdf):** 779 100 kronor, 5,41 meter lång
+- **[Bürstner B66 C 600](https://bilweb.se/sok/burstner/husbil):** 799 900 kronor, automat
 - **VanTourer 600 L:** 821 300 kronor, 5,99 meter, långbäddar
 - **VanTourer 600 D:** 827 400 kronor, 5,99 meter, säng på tvären
 - **[Volkswagen California](https://bilweb.se/sok/volkswagen/california):** från 854 900 kronor i annons, 5,17 meter, inget badrum
-- **[Bürstner B66 C 644](https://bilweb.se/sok/burstner/husbil):** 862 900 kronor. [Vår guide till modellen](/kopguider/burstner-b66-c600-c640-c644)
+- **Bürstner B66 C 644:** 862 900 kronor. [Vår guide till modellen](/kopguider/burstner-b66-c600-c640-c644)
 - **VanTourer 630 L:** 863 600 kronor, 6,36 meter, långbäddar
 
 Priserna för VanTourer gäller manuell låda och 140 hästkrafter. Den starkare motorn kräver automat och kostar extra.
 
-Den mest prisvärda i gruppen är enligt oss 600 L. Den är under sex meter, har fasta sängar och kostar 42 000 mindre än den längre 630 L. Men den ena sängen är bara 1,80 lång. [Läs om längden först](/kopguider/platis-med-langbaddar).
+Den mest prisvärda i gruppen är enligt oss Bürstner B66 C 600, eftersom automatlådan ingår i priset. Vill du ha långbäddar är 600 L billigast av VanTourers två. Den är under sex meter och kostar 42 000 mindre än den längre 630 L. Men den ena sängen är bara 1,80 lång. [Läs om längden först](/kopguider/platis-med-langbaddar).
 
 ## 950 000 till en miljon: utrustat eller halvintegrerat
 
@@ -45,16 +46,16 @@ CaraCompact är de enda två halvintegrerade i listan. Där är bodelen byggd f�
 
 Lägg märke till den sista raden. Samma modell, 29 000 kronors skillnad. Ring två handlare.
 
-## Precis över gränsen
+## Fyra som precis missar gränsen
 
 - Bürstner B66 TD 690: 1 006 900 kronor
 - Dreamer D55 Select: 1 018 404 kronor
 - [Kabe Affinity](/kopguider/kabe-husbil-pris): från 1 095 700 kronor
 - [Adria Twin Select](/kopguider/adria-twin-begagnad-pris): från 1 115 900 kronor
 
-## Räkna med det här ovanpå
+## Grundpriset är sällan slutpriset
 
-Grundpriset är sällan slutpriset. Fråga vad det kostar att få med:
+Fråga vad det kostar att få med:
 
 - automatlåda
 - markis
@@ -62,7 +63,7 @@ Grundpriset är sällan slutpriset. Fråga vad det kostar att få med:
 - solpanel och större batteri
 - leverans, registrering och gasol
 
-Hos VanTourer kan du se vad det betyder. Paketet GO, med bland annat markis, backkamera och ramfönster, lyfter 600 L från 821 300 till 857 527 kronor.
+Hos VanTourer kan du se vad det betyder. Paketet GO lyfter 600 L från 821 300 till 857 527 kronor.
 
 ## Lagerbil från 2026 kan spara mest
 

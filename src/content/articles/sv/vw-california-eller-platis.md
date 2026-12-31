@@ -1,18 +1,18 @@
 ---
-title: "VW California eller plåtis – för samma pengar"
+title: "VW California kostar som en plåtis – men saknar badrum"
 seoTitle: "VW California eller plåtis? Pris, mått, säng och badrum"
-lead: "Runt 860 000 kronor räcker till en California eller en plåtis med dusch och fasta sängar. Så vet du vilken du kommer att ångra."
+lead: "Den ena får plats i p-huset. I den andra slipper du gå ut klockan fyra på natten. Runt 860 000 kronor räcker till båda, så det är vardagen som avgör, inte priset."
 date: "2027-01-22T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "vw-california-eller-platis"
-draft: true
+draft: false
 image: "/bilder/vw-california-eller-platis.jpg"
 imageAlt: "Volkswagen California med uppfällt tak på en strand"
 imageCredit: "Daniel J. Schwarz / Unsplash"
 ---
 
-Den ena får plats på jobbets parkering. I den andra slipper du gå ut klockan fyra på natten. Det är i grunden hela frågan.
+Kör du in i p-hus varje vecka pekar det åt ett håll. Vill du ha egen toalett och dusch pekar det åt ett annat.
 
 ## Priset är nästan detsamma
 
@@ -22,7 +22,7 @@ Den ena får plats på jobbets parkering. I den andra slipper du gå ut klockan 
 
 En nästan ny California, från 2026 med 1 109 mil, stod för 849 000 kronor.
 
-## Måtten avgör vardagen
+## I p-huset handlar det om någon centimeter
 
 **California**, enligt [ADAC](https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/vw-california-facelift/):
 
@@ -37,7 +37,7 @@ En nästan ny California, från 2026 med 1 109 mil, stod för 849 000 kronor.
 
 Två meter är en vanlig gräns i p-hus. California klarar den med någon centimeter. Plåtisen gör det inte.
 
-## Så sover du
+## Bädda varje kväll eller ha det klart
 
 **California:** en säng i lyfttaket på 2,05 × 1,14 meter. Där nere finns en till, 1,98 × 1,06 i versionerna med riktigt kök. Den bäddar du varje kväll.
 
@@ -47,14 +47,14 @@ Två meter är en vanlig gräns i p-hus. California klarar den med någon centim
 
 Är det blåsigt och tre grader ute är det tvärtom. Då är ett tak av plåt skönare än ett av tyg.
 
-## Kök och badrum
+## Toaletten avgör för många
 
 - **California** Coast och Ocean har kök med vask och en kyl som dras ut som en låda. ADAC nämner varken toalett eller dusch.
 - **Plåtisen** har kök, kyl, toalett, dusch och dieselvärme som standard.
 
-Det är här de flesta bestämmer sig. En bärbar toalett går att ha i en California, men någon ska kliva över någon annan för att nå den.
+En bärbar toalett går att ha i en California, men någon ska kliva över någon annan för att nå den.
 
-## Vad får du lasta?
+## Laddhybriden får lasta mindre än dieseln
 
 California får enligt ADAC lasta 601 kilo med dieselmotor och 499 kilo som laddhybrid. En plåtis på 3 500 kilo kan ha ungefär lika mycket eller mer, men det skiljer mellan modeller och tillval. Fråga efter vikten på just din.
 

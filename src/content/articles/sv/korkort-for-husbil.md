@@ -1,12 +1,12 @@
 ---
-title: "Körkort för husbil – 3 500 kilo är gränsen"
+title: "Husbil på 3 850 kilo: B-kortet räcker bara om det är gammalt"
 seoTitle: "Körkort för husbil: B, B96, C1 eller C? Så vet du"
-lead: "Med vanligt B-kort får husbilen ha en totalvikt på 3 500 kilo. Tog du kortet före den 1 juli 1996 gäller något helt annat. Hitta din rad här."
+lead: "Du har hittat drömhusbilen, men vad är totalvikten? Den siffran avgör om du får köra hem den. Hitta din rad här, och se vad proven kostar om kortet inte räcker."
 date: "2027-02-02T07:00:00+01:00"
 section: "lagar"
 sub: "Körkort"
 translationKey: "korkort-for-husbil"
-draft: true
+draft: false
 image: "/bilder/korkort-for-husbil.jpg"
 imageAlt: "Husbil på en landsväg"
 imageCredit: "Carl Tronders / Unsplash"
@@ -14,7 +14,7 @@ imageCredit: "Carl Tronders / Unsplash"
 
 Slå upp registreringsbeviset och leta efter **totalvikt**. Den siffran avgör vilket körkort du behöver, inte vad husbilen väger just i dag.
 
-## Hitta din rad
+## Datumet den 1 juli 1996 avgör
 
 - **B, taget den 1 juli 1996 eller senare:** husbil på högst 3 500 kilo
 - **B, taget före den 1 juli 1996:** husbil registrerad som personbil, oavsett vikt
@@ -37,7 +37,7 @@ Rätten försvinner om körkortet har varit återkallat efter den 1 juli 1996. D
 
 Obs: **B96 hjälper inte för en tung husbil.** Det gäller bil med släp. En ensam husbil på 4 250 kilo kräver fortfarande C1.
 
-## Vad kostar C1?
+## Proven för C1 kostar 2 190 kronor
 
 Provavgifterna hos [Trafikverket](https://www.trafikverket.se/korkort/priser/) på dagtid:
 
@@ -60,18 +60,16 @@ C1 gäller i **fem år**. Sedan måste du förnya det och visa att du uppfyller 
 
 Kanske, men inte än. EU har bestämt att B ska kunna gälla för husbilar upp till 4 250 kilo efter utbildning, prov eller båda. I Sverige ska reglerna användas från slutet av 2029. [Här är hela tidplanen](/lagar-och-regler/b-korkort-4250-kg).
 
-## Kan jag väga ner husbilen?
+## Sänkt totalvikt äter av lasten
 
 Det kan gå att sänka totalvikten i registreringsbeviset i vissa fall. Då räcker B. Men vikten försvinner från det du får lasta, inte från bilen. Väger den 3 300 kilo tom är det 200 kvar till hela familjen. Räkna först, och fråga en besiktningsfirma vad som krävs.
 
-## Vad händer om man kör ändå?
+## Fel körkort är inte samma sak som överlast
 
 Då saknar du behörighet, och det kan räknas som olovlig körning. Har du rätt körkort men lastar för mycket är det i stället överlast. Den ger böter, och i vissa länder får du inte köra vidare. [Så mycket kostar det](/lagar-och-regler/overlast-husbil-boter).
 
 ## Kom ihåg
 
 Prova siffran på nästa annons du tittar på. Står det 3 850 eller 4 250 kilo i totalvikt är den inte till för ett vanligt B-kort, hur fin den än är.
-
-Vilket körkort har du, och har det stoppat ett husbilsköp?
 
 *Avgifterna är kontrollerade den 30 december 2026.*

@@ -1,20 +1,20 @@
 ---
-title: "Husvagn med elbil – räckvidden nästan halveras"
+title: "Husvagn bakom elbilen: räckvidden rasade från 40 till 22 mil"
 seoTitle: "Dra husvagn med elbil: räckvidd, dragvikt och laddning"
-lead: "I ett tyskt test sjönk räckvidden från 40 till 22 mil med en husvagn på 1 600 kilo. Det går bra ändå, om du planerar stoppen och håller 80."
+lead: "Packningen är klar och elbilen är fulladdad. Med husvagn på kroken räcker laddningen ungefär hälften så långt. Det går bra ändå, om du vet var du kan ladda utan att koppla loss."
 date: "2027-01-23T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"
 translationKey: "dra-husvagn-med-elbil"
-draft: true
+draft: false
 image: "/bilder/dra-husvagn-med-elbil.jpg"
 imageAlt: "Laddkabel i en elbil"
 imageCredit: "CHUTTERSNAP / Unsplash"
 ---
 
-Räkna med att komma ungefär hälften så långt. Det är det korta svaret, och två olika tester pekar åt samma håll. Resten handlar om tre saker: vad bilen får dra, hur fort du kör och var du kan ladda utan att koppla loss.
+Två olika tester pekar åt samma håll. Hur resan blir handlar om tre saker: vad bilen får dra, hur fort du kör och var du kan ladda utan att koppla loss.
 
-## Så mycket mer ström går det åt
+## En lätt vagn hjälper mindre än man tror
 
 Tyska bilklubben ADAC körde en Kia EV6 med en Dethleffs-vagn på 1 600 kilo [över Alperna till Slovenien och hem](https://www.adac.de/reise-freizeit/ratgeber/tests/elektroauto-mit-wohnwagen/), 128 mil på tre dagar.
 
@@ -22,7 +22,7 @@ Tyska bilklubben ADAC körde en Kia EV6 med en Dethleffs-vagn på 1 600 kilo [ö
 - **Med vagn:** 3,7 kWh per mil och 22 mils räckvidd
 - **Lagom etapp i verkligheten:** 18 till 20 mil
 
-Teknisk Ukeblad i Norge fick liknande siffror med en Tesla Model 3 och [en liten vagn](https://www.tu.no/artikler/slik-fungerer-tesla-model-3-med-campingvogn/469210) på omkring 550 kilo. Den drog 3,3 kWh per mil och kom ungefär 22 mil. En lätt vagn hjälper alltså mindre än man tror. Luftmotståndet kan betyda mer än kilona.
+Teknisk Ukeblad i Norge fick liknande siffror med en Tesla Model 3 och [en liten vagn](https://www.tu.no/artikler/slik-fungerer-tesla-model-3-med-campingvogn/469210) på omkring 550 kilo. Den drog 3,3 kWh per mil och kom ungefär 22 mil. Luftmotståndet kan betyda mer än kilona.
 
 ## Sänk farten, det är gratis räckvidd
 
@@ -34,7 +34,7 @@ ADAC [mätte samma stora husvagn i tre farter](https://www.adac.de/rund-ums-fahr
 
 I Sverige är [80 högsta tillåtna fart med husvagn](/lagar-och-regler/husvagn-100-km-tim) i dag. För en elbil är det nästan en tjänst.
 
-## Vad får elbilen dra?
+## Från 1 000 till 3 000 kilo: så olika får elbilarna dra
 
 Det skiljer enormt. ADAC:s [lista från juli 2026](https://www.adac.de/rund-ums-fahrzeug/auto-kaufen-verkaufen/kauftipps/elektroautos-mit-anhaengerkupplung-2026/) visar högsta vikt för en bromsad vagn:
 
@@ -55,7 +55,7 @@ Elbilar är tunga. Med vanligt B-kort får bil och vagn över 750 kilo tillsamma
 
 ## Ladda utan att koppla loss
 
-Det här är den svagaste punkten. I ADAC:s test fick vagnen kopplas av vid **varje** laddning. Teknisk Ukeblad hittade stationer där det gick att stå kvar, men långt ifrån överallt.
+Det här är den svagaste punkten. I ADAC:s test fick vagnen ofta kopplas av för att ladda. Första dagen hände det vid **båda** stoppen. Teknisk Ukeblad hittade stationer där det gick att stå kvar, men långt ifrån överallt.
 
 1. **Leta efter genomfart.** Sök laddare där du kan köra rakt igenom, som på en vanlig mack. Titta på satellitbilden före resan.
 2. **Kolla var luckan sitter.** Sitter laddluckan bak på bilen är det svårare att nå fram med vagnen på.
@@ -74,5 +74,3 @@ I en Tesla ska släpvagnsläget [alltid vara på](https://www.tesla.com/ownersma
 ## Så tycker vi
 
 Kör du två långresor om året och resten till campingen runt hörnet fungerar elbilen fint. Drar du vagnen till Kroatien varje sommar kommer laddstoppen att styra dagen. Då är det värt att välja en bil med stort batteri före en med hög dragvikt.
-
-Drar du husvagn med elbil? Berätta var man kan ladda utan att koppla loss. Den listan behöver alla.
