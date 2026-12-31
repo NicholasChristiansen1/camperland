@@ -1,7 +1,7 @@
 ---
-title: "Brandrisk i nya Ducato – kolla chassinumret"
+title: "Brandrisk i nya husbilar: Ducato och tre syskon återkallas"
 seoTitle: "Fiat Ducato återkallas: brandrisk i husbilar från 2025–2026"
-lead: "Drygt 6 500 skåpbilar från 2025 och 2026 kan läcka diesel. Chassin står ofta i månader innan de blir husbilar, så felet kan sitta i en helt ny bil."
+lead: "Drygt 6 500 bilar från 2025 och 2026 kan läcka diesel. Chassin kan stå i månader innan de blir husbilar, så felet kan sitta i en helt ny bil."
 date: "2027-01-04T09:00:00+01:00"
 section: "nyheter"
 sub: "Återkallelser"

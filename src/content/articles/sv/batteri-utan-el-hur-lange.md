@@ -1,7 +1,7 @@
 ---
-title: "Utan el på ställplats – så länge räcker batteriet"
+title: "Husbil utan el: kylen tömmer batteriet på drygt ett dygn"
 seoTitle: "Hur länge räcker batteriet i husbilen utan el?"
-lead: "En kväll, en helg eller en hel vecka? Tre räkneexempel visar vad som tömmer batteriet först. Det är sällan lamporna."
+lead: "Det gäller ett blybatteri på 100 amperetimmar. Med litium blir det två dygn, och med kylen på gasol fem. Tre räkneexempel visar vad som drar mest."
 date: "2027-01-03T17:00:00+01:00"
 section: "teknik"
 sub: "El"

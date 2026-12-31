@@ -1,7 +1,7 @@
 ---
-title: "Unket vatten i tanken? – så blir det friskt"
+title: "Konstigt kaffe i husbilen: felet sitter ofta i vattentanken"
 seoTitle: "Rengöra färskvattentanken i husbilen, steg för steg"
-lead: "Smakar kaffet konstigt i husbilen är det sällan bönornas fel. Så rengör du hela vattensystemet, från tanken till duschslangen."
+lead: "Vatten som står still bildar en hinna där bakterier trivs. Så rengör du hela systemet, från tanken till duschslangen."
 date: "2026-12-27T15:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Vatten och avlopp"

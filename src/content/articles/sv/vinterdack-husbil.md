@@ -1,7 +1,7 @@
 ---
-title: "Vinterdäck på husbilen – 3 mm räcker inte alltid"
+title: "Tung husbil kräver 5 millimeter mönster, inte 3"
 seoTitle: "Vinterdäck på husbil: regler och mönsterdjup"
-lead: "Väger husbilen mer än 3 500 kilo kräver Sverige djupare mönster än på en vanlig bil. Så läser du däcken innan du kör norrut eller mot Alperna."
+lead: "Däcken som duger på familjens bil kan vara olagliga på husbilen. Gränsen går vid 3 500 kilos totalvikt. Så läser du däcken innan du kör norrut eller mot Alperna."
 date: "2027-01-01T11:00:00+01:00"
 section: "lagar"
 sub: "Vinter"

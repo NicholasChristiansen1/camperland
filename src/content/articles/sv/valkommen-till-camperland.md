@@ -1,5 +1,5 @@
 ---
-title: "Välkommen till camperland – här börjar du"
+title: "Välkommen till camperland.se – här börjar du"
 seoTitle: "Camperland: guider om husbil, campervan och husvagn"
 lead: "Ska du köpa din första husbil, hyra en till sommaren eller bara få fason på den du har? Här är artiklarna att börja med."
 date: "2026-12-19T10:50:00+01:00"

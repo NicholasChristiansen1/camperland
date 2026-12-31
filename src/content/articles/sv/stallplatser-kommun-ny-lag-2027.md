@@ -1,7 +1,7 @@
 ---
-title: "310 kr per natt – därför anmäldes kommunen"
+title: "Ställplats för 310 kronor: campingägare anmäler kommunen"
 seoTitle: "Kommunala ställplatser: ny lag 2027 skärper kraven"
-lead: "Kommunens ställplats är ofta billigast på orten. En campingägare anser att det är olagligt, och vid nyår skärps kraven på kommunerna."
+lead: "En campingägare i Lysekil anser att kommunens billiga ställplatser är olagliga. Från nyår skärps kraven på alla kommuner, och ingen vet än vad som händer med priset."
 date: "2027-01-01T07:00:00+01:00"
 section: "nyheter"
 sub: "Ställplatser"
@@ -26,9 +26,9 @@ Campingägaren uppger att nio av tio husbilar som brukade komma har försvunnit,
 
 Kommundirektören Karolina Samuelsson svarar i samma tidning att kommunen inte har någon ambition att konkurrera ut företag. Hon säger också att det är osäkert hur lagen kommer att tillämpas.
 
-## Det händer den 1 januari
+## Det här gäller från den 1 januari
 
-Då börjar nästa del av lagen gälla. Kommuner, regioner och staten ska regelbundet utvärdera det de säljer och redovisa det för sig, enligt [Konkurrensverket](https://www.konkurrensverket.se/informationsmaterial/nyhetsarkiv/2026/nya-regler-for-offentlig-och-privat-konkurrens-fran-1-augusti/).
+Nu börjar nästa del av lagen gälla. Kommuner, regioner och staten ska regelbundet utvärdera det de säljer och redovisa det för sig, enligt [Konkurrensverket](https://www.konkurrensverket.se/informationsmaterial/nyhetsarkiv/2026/nya-regler-for-offentlig-och-privat-konkurrens-fran-1-augusti/).
 
 Det kan göra det lättare att se om ställplatsen bär sina egna kostnader. Den kommun som bryter mot lagen kan tvingas sluta och få betala upp till 20 miljoner kronor.
 
@@ -47,5 +47,3 @@ Uddevalla kommun har också börjat se över sina verksamheter.
 ## Inför nästa sommar
 
 Kontrollera priset på kommunens egen sida innan du åker. Uppgifter i appar och gamla inlägg kan vara inaktuella.
-
-Vad tycker du: ska kommunen få hålla billiga ställplatser, eller är det orättvist mot campingen?

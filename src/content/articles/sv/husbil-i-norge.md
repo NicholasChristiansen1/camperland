@@ -1,7 +1,7 @@
 ---
-title: "Husbil i Norge – 9 saker att ha koll på"
+title: "Husbil till Norge: lämna potatisen hemma och registrera bilen"
 seoTitle: "Husbil i Norge: vägtullar, regler och fjällvägar"
-lead: "Fel vägtull, stängt fjäll och potatis i skafferiet. Norge är nära, men några regler överraskar även den som varit där förut."
+lead: "Fel vägtull, stängt fjäll och en hund utan avmaskning. Norge är nära, men nio regler överraskar även den som varit där förut."
 date: "2027-01-04T11:00:00+01:00"
 section: "resor"
 sub: "Resmål"

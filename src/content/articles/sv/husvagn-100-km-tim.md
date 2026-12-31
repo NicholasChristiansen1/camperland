@@ -1,7 +1,7 @@
 ---
-title: "Husvagn i 100 km/tim – myndigheterna säger nej"
+title: "Husvagn i 100: tunga myndigheter är kritiska till förslaget"
 seoTitle: "Husvagn 100 km/tim: förslaget, kraven och vad som händer nu"
-lead: "Regeringen vill låta husvagnar rulla i 100 på motorvägen från den 1 mars. Nu har svaren kommit in, och flera tunga myndigheter vill stoppa förslaget."
+lead: "Regeringen vill låta husvagnar rulla i 100 på motorvägen från den 1 mars. Nu har svaren kommit in. Transportstyrelsen säger nej, och flera andra ser stora risker."
 date: "2027-01-04T07:00:00+01:00"
 section: "lagar"
 sub: "Trafikregler"
@@ -36,12 +36,12 @@ Räkna på ditt eget ekipage här:
 
 <!--verktyg-->
 
-## Därför säger myndigheterna nej
+## Därför är myndigheterna kritiska
 
 - [Transportstyrelsen](https://www.regeringen.se/contentassets/d8021bac583a4ee39354123b06cabc60/transportstyrelsen.pdf) avstyrker. Följderna är inte tillräckligt utredda, och bromsproven för släp görs i högst 60 kilometer i timmen.
 - [VTI](https://www.regeringen.se/contentassets/d8021bac583a4ee39354123b06cabc60/statens-vag--och-transportforskningsinstitut.pdf), statens trafikforskare, avråder. Vinsten i trafikflödet är för liten jämfört med riskerna.
-- [Trafikverket](https://www.regeringen.se/contentassets/d8021bac583a4ee39354123b06cabc60/trafikverket.pdf) är emot. Krockarna blir värre och utsläppen ökar.
-- [Åklagarmyndigheten](https://www.regeringen.se/contentassets/d8021bac583a4ee39354123b06cabc60/aklagarmyndigheten.pdf) är också emot. Kontrollerna längs vägen tar längre tid.
+- [Trafikverket](https://www.regeringen.se/contentassets/d8021bac583a4ee39354123b06cabc60/trafikverket.pdf) är negativt till förslaget av klimatskäl. Krockarna blir dessutom värre.
+- [Åklagarmyndigheten](https://www.regeringen.se/contentassets/d8021bac583a4ee39354123b06cabc60/aklagarmyndigheten.pdf) är också kritisk. Kontrollerna längs vägen tar längre tid.
 
 På andra sidan står HRF och bilägarnas organisation [M Sverige](https://www.regeringen.se/contentassets/d8021bac583a4ee39354123b06cabc60/riksforbundet-m-sverige-.pdf). De säger ja, HRF med villkoret att viktregeln ändras.
 

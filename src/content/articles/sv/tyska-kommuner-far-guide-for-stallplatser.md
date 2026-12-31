@@ -1,7 +1,7 @@
 ---
-title: "Fler ställplatser på väg – tyska kommuner får stöd"
+title: "Tyska kommuner får hjälp att bygga fler ställplatser"
 seoTitle: "Ställplatser i Tyskland: fler kommuner får hjälp att bygga"
-lead: "Tyskland har redan 5 500 ställplatser. Nu vill husbilsbranschen få fler kommuner att bygga, och hjälper dem med argumenten."
+lead: "Landet har redan 5 500. Nu vill husbilsbranschen få fler städer att bygga, och hjälper dem med argumenten."
 date: "2026-12-19T09:00:00+01:00"
 section: "resor"
 sub: "Ställplatser"
@@ -33,7 +33,7 @@ Underlaget lyfter fram Kitzingen i Bayern. Staden används som exempel på hur e
 
 ## Vad betyder det för dig?
 
-Inte så mycket till sommaren, och rubriken är ingen garanti. En ny ställplats måste planeras, godkännas och byggas. Men på sikt kan det bli lättare att hitta en plats nära centrum i mindre städer.
+Inte så mycket till sommaren, och underlaget är ingen garanti. En ny ställplats måste planeras, godkännas och byggas. Men på sikt kan det bli lättare att hitta en plats nära centrum i mindre städer.
 
 Till nästa resa kan du redan nu göra så här:
 

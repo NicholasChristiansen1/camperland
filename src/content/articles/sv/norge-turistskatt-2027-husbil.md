@@ -1,7 +1,7 @@
 ---
-title: "Norges nya turistskatt – husbilen slipper undan"
+title: "Norges nya turistskatt träffar stugan men inte husbilen"
 seoTitle: "Turistskatt i Norge 2027: gäller den husbil?"
-lead: "Från nyår får Lofoten och Tromsø ta ut tre procent av gäster som sover över. Men sover du i din egen husbil betalar du ingenting."
+lead: "Från nyår får Lofoten och Tromsø ta ut tre procent extra av den som hyr rum eller stuga. Sover du i din egen husbil betalar du ingenting."
 date: "2027-01-01T11:00:00+01:00"
 section: "resor"
 sub: "Norge"

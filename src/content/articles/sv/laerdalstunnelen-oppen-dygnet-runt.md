@@ -1,7 +1,7 @@
 ---
-title: "Lærdalstunnelen öppen dygnet runt – till 3 januari"
+title: "Lærdalstunnelen stänger på nätterna från den 3 januari"
 seoTitle: "Lærdalstunnelen med husbil: öppettider till 3 januari 2027"
-lead: "Den 3 januari klockan 18 stänger den långa tunneln på E16 för natten igen. Så planerar du resan mellan östra och västra Norge."
+lead: "Klockan 18 den dagen är det slut på öppet dygnet runt på E16. Så planerar du resan mellan östra och västra Norge."
 date: "2026-12-20T13:45:00+01:00"
 section: "resor"
 sub: "Norge"

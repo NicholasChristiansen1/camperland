@@ -1,7 +1,7 @@
 ---
-title: "Husvagn på 805 kg – för cirka 220 000 kronor"
+title: "805 kilo lätt husvagn för 220 000 kronor har en hake"
 seoTitle: "Fendt Next 380: lätt husvagn på 805 kilo"
-lead: "Tyska Next 380 väger mindre än många småbilar och har dubbelsäng, kök och toalett. Men läs om lasten innan du slår till."
+lead: "Tyska Next 380 har dubbelsäng, kök och toalett. Men du får bara lasta 195 kilo, varmvattnet kostar extra och priset gäller i Tyskland."
 date: "2027-01-02T11:00:00+01:00"
 section: "nyheter"
 sub: "Husvagn"
