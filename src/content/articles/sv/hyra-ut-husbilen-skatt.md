@@ -1,7 +1,7 @@
 ---
-title: "Hyra ut husbilen? – så mycket tar skatten"
+title: "Hyr ut husbilen i fyra veckor: skatten kan bli 6 300 kronor"
 seoTitle: "Hyra ut husbil privat: skatt och försäkring"
-lead: "Husbilen kan tjäna ihop till sin egen vinterplats. Men skatten räknas på ett annat sätt än många tror, och försäkringen gäller sällan."
+lead: "I vårt räkneexempel blir 18 600 kronor kvar. Skatten räknas på ett annat sätt än många tror, och försäkringen gäller sällan."
 date: "2027-01-06T15:00:00+01:00"
 section: "lagar"
 sub: "Skatt"

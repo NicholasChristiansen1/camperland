@@ -1,7 +1,7 @@
 ---
-title: "Husbil för 400 000 – räkna med årsmodell 2007"
+title: "400 000 kronor räcker till en husbil från 2007"
 seoTitle: "Begagnad husbil under 400 000 kronor: det här får du"
-lead: "Av 73 husbilar i annonserna vi gick igenom kostade sju mindre än 400 000 kronor. Den nyaste var från 2009."
+lead: "Av 73 husbilar i annonserna vi gick igenom låg sju under gränsen. Den nyaste var från 2009, och 100 000 kronor till ger ofta fem år nyare."
 date: "2027-01-16T09:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"

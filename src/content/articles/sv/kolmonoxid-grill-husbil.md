@@ -17,7 +17,7 @@ Gör aldrig det.
 
 ## Kolen lever längre än kvällen
 
-Glödande grillkol ger ifrån sig kolmonoxid, en giftig gas som också kallas koloxid. Därför är rådet glasklart i MSB:s broschyr om brandsäker camping: [grilla aldrig i förtält eller hustält](https://www.energigas.se/media/2275/brandsaeker-camping-msb26602.pdf).
+Glödande grillkol ger ifrån sig kolmonoxid, en giftig gas som också kallas koloxid. Därför är rådet glasklart i dåvarande MSB:s broschyr om brandsäker camping: [grilla aldrig i förtält eller hustält](https://www.energigas.se/media/2275/brandsaeker-camping-msb26602.pdf).
 
 Samma broschyr har en siffra som förvånar. Använt grillkol kan hålla värme och glöd i **upp till tre dygn**. Grillen från i fredags kan alltså vara farlig på måndag.
 

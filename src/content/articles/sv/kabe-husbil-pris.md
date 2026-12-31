@@ -1,7 +1,7 @@
 ---
-title: "Kabe för 1,46 miljoner – och 81 kilo över"
+title: "Kabe för 1,46 miljoner: bara 81 kilo kvar till tillval"
 seoTitle: "Kabe husbil: pris, vikt och lastvikt för alla modeller"
-lead: "Kabe Classic kostar 1 460 000 kronor. Vill du köra den på B-körkort får du kryssa i tillval för 81 kilo. En billigare Kabe tar 505."
+lead: "Det gäller Classic med fyra bälten och den vikt som vanligt B-körkort tillåter. En billigare Kabe klarar 505 kilo."
 date: "2027-01-14T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -65,7 +65,7 @@ Fråga handlaren vad som ingår i körklar vikt för båda innan du jämför. Oc
 
 ## Dyrast betyder inte mest lastvikt
 
-Den största Imperial, i930, kostar 3 187 800 kronor och får lasta 660 kilo. En Crown i830 för 2 333 500 får lasta 1 260 till och med om du väljer den tyngre sängen.
+Den största Imperial, i930, kostar 3 187 800 kronor och får lasta 660 kilo. En Crown i830 för 2 333 500 får lasta 1 230 till 1 260 kilo, beroende på vilken säng du väljer.
 
 Kör du med cyklar, båtmotor eller barnbarn är det en siffra att titta på före skinnklädseln.
 

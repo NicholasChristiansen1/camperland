@@ -1,7 +1,7 @@
 ---
-title: "Vårstart – 10 kontroller efter vinterförvaringen"
+title: "Missad besiktning stoppar husbilen i vår: börja med papperen"
 seoTitle: "Vårkontroll av husbilen: 10 punkter efter vintern"
-lead: "Börja med papperen, inte med tvättsvampen. En missad besiktning stoppar resan snabbare än ett dött batteri."
+lead: "Tio kontroller efter vintern hittar de flesta felen på en förmiddag. Gör dem två till tre veckor före första resan."
 date: "2027-03-01T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"

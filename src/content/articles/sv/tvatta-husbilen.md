@@ -1,7 +1,7 @@
 ---
-title: "Tvätta husbilen – undvik de dyra misstagen"
+title: "Torrt papper på husbilens fönster kan bli dyrt"
 seoTitle: "Tvätta husbil: högtryckstvätt, fönster och tak"
-lead: "Fel avstånd med högtryckstvätten och torrt papper på fönstret. Två små misstag som kan bli dyra. Så gör du i stället."
+lead: "Rutorna är ofta av akryl och repas lätt. Fel avstånd med högtryckstvätten är ett annat misstag. Så gör du i stället."
 date: "2027-03-08T09:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"

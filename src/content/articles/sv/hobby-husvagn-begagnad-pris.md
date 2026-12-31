@@ -1,7 +1,7 @@
 ---
-title: "Begagnad Hobby – från 135 000 till 349 900"
+title: "Hobby från 2021 kan kosta 100 000 mindre än en från 2017"
 seoTitle: "Begagnad Hobby husvagn: pris per årsmodell"
-lead: "En tio år gammal Hobby kostar ofta omkring 260 000 kronor. Men en från 2021 hittade vi för under 200 000. Så läser du prislappen."
+lead: "Storleken väger tyngre än året. Vi har läst 23 annonser för begagnade husvagnar, och så här läser du prislappen."
 date: "2027-01-19T11:00:00+01:00"
 section: "kopguider"
 sub: "Husvagn"

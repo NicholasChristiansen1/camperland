@@ -1,7 +1,7 @@
 ---
-title: "Husbilsskatten 2027 – räkna ut vad din kostar"
+title: "Två likadana husbilar, helt olika skatt: datumet avgör"
 seoTitle: "Skatt på husbil 2027: så räknar du ut fordonsskatten"
-lead: "Två likadana husbilar kan ha helt olika skatt. Det beror på när de rullade ut på vägen första gången. Fyll i dina siffror och se vad din kostar."
+lead: "Det som räknas är när husbilen rullade ut på vägen första gången. Fyll i dina siffror och se vad din kostar 2027."
 date: "2027-01-05T07:00:00+01:00"
 section: "lagar"
 sub: "Skatt"
@@ -51,7 +51,7 @@ Köpte du ny husbil för ett par år sedan minns du kanske den höga skatten de 
 
 ## Glöm inte avgiften
 
-Utöver skatten betalar du en registeravgift. Den höjs från 74 till [80 kronor](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/klart-med-nya-avgifter-fran-2027) vid årsskiftet.
+Utöver skatten betalar du en registeravgift. Den höjdes från 74 till [80 kronor](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/klart-med-nya-avgifter-fran-2027) vid årsskiftet.
 
 Husvagnen, då? Den är [skattefri](/lagar-och-regler/husvagnen-skattefri) för de flesta. Där har husvagnsfolket ett övertag vid kaffebordet.
 

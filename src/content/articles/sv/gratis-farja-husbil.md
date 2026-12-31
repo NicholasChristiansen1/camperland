@@ -1,7 +1,7 @@
 ---
-title: "Gratis båttur med husbilen – sex färjor"
+title: "Sex gratis båtturer med husbilen – en tar tre minuter"
 seoTitle: "Gratis vägfärjor i Sverige: sex turer med husbilen"
-lead: "Den längsta tar tio minuter och går över en fjord. Den kortaste är över på tre. Ingen av dem kostar en krona, och du behöver inte boka."
+lead: "Den längsta tar tio och går över en fjord. Ingen av dem kostar en krona, och du behöver inte boka."
 date: "2027-01-17T15:00:00+01:00"
 section: "resor"
 sub: "Sverige"

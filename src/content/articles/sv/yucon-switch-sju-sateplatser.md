@@ -1,7 +1,7 @@
 ---
-title: "Vardagsbil och camper – för cirka 515 000 kr"
+title: "Vardagsbil och camper för cirka 515 000 – diskbänken kostar extra"
 seoTitle: "Yucon Switch: campervan på Renault Trafic, upp till 7 säten"
-lead: "Yucon Switch ska klara skolskjuts på fredagen och camping på lördagen. Men diskbänken och de tre extra sätena kostar mer."
+lead: "Yucon Switch ska klara skolskjuts på fredagen och camping på lördagen. Även de tre extra sätena är tillval."
 date: "2027-01-06T09:00:00+01:00"
 section: "nyheter"
 sub: "Campervan"
