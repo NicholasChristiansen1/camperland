@@ -1,5 +1,5 @@
 ---
-title: "Vin på ställplatsen – vem flyttar bilen i natt?"
+title: "Vin på ställplatsen: några meters körning kan kosta körkortet"
 seoTitle: "Alkohol i husbilen: får du dricka på ställplatsen?"
 lead: "Ni har skålat och krupit till kojs. Då knackar det på dörren: bilen måste flyttas. Vem av er får köra?"
 date: "2026-12-31T09:00:00+01:00"

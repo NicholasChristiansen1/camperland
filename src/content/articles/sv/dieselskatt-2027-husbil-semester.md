@@ -1,7 +1,7 @@
 ---
-title: "Dieselskatten 2027 – 1 150 kr mer på semestern"
+title: "Dieselrabatten är borta: husbilsresan kan bli 1 150 kronor dyrare"
 seoTitle: "Dieselskatten 2027: så mycket dyrare blir husbilsresan"
-lead: "Höjningen den 1 januari märks knappt. Det som svider är att sommarens låga skatt är borta när du ska ut på nästa semester."
+lead: "Höjningen vid nyår märks knappt. Det som svider är att förra sommarens låga skatt är borta när du ska ut på nästa semester."
 date: "2027-01-01T17:00:00+01:00"
 section: "nyheter"
 sub: "Bränsle"
@@ -18,13 +18,13 @@ Tankade du husbilen i juli? Då betalade du ovanligt lite skatt på dieseln. Rab
 
 ## 8 öre är inte problemet
 
-Den 1 januari höjs skatten på diesel med 8,5 öre litern, från 3,96 till 4,05 kronor. Det visar [Skatteverkets tabell](https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpabransle.4.15532c7b1442f256bae5e56.html). Med moms blir det knappt 11 öre. En full tank på 80 liter kostar cirka 8,50 kronor mer.
+Den 1 januari höjdes skatten på diesel med 8,5 öre litern, från 3,96 till 4,05 kronor. Det visar [Skatteverkets tabell](https://www.skatteverket.se/foretag/skatterochavdrag/punktskatter/energiskatter/skattpabransle.4.15532c7b1442f256bae5e56.html). Med moms blir det knappt 11 öre. En full tank på 80 liter kostar cirka 8,50 kronor mer.
 
 Den stora höjningen kom redan den 1 december. Då steg skatten med 2,40 kronor litern, eller 3 kronor med moms. Det är 240 kronor på samma tank.
 
 ## Så påverkas sommarresan
 
-Från juli till september i år var skatten 1,24 kronor litern. Ligger 2027 års skatt kvar till sommaren betalar du 2,80 kronor mer, eller cirka 3,50 kronor med moms.
+Från juli till september 2026 var skatten 1,24 kronor litern. Ligger 2027 års skatt kvar till sommaren betalar du 2,80 kronor mer, eller cirka 3,50 kronor med moms.
 
 Räkna på en semester på 300 mil med en husbil som drar 1,1 liter milen:
 
@@ -41,11 +41,11 @@ Jämför du med januari 2026 är skillnaden liten. Då var skatten 3,96 kronor, 
 
 ## Har du bensinmotor?
 
-Bensinskatten höjs med 10 öre den 1 januari, från 4,79 till 4,89 kronor litern. Med moms är det 12,5 öre. Även den var tillfälligt sänkt i somras, till 1,57 kronor.
+Bensinskatten höjdes med 10 öre den 1 januari, från 4,79 till 4,89 kronor litern. Med moms är det 12,5 öre. Även den var tillfälligt sänkt sommaren 2026, till 1,57 kronor.
 
 ## Gör så här
 
-1. Strunta i att köa på nyårsafton. En full tank sparar dig inte ens en tia.
+1. Bry dig inte om nyårshöjningen. På en full tank är den mindre än en tia.
 2. Räkna ut din egen resa: antal mil gånger liter per mil gånger 3,50 kronor.
 3. Jämför priset i en app innan du tankar. Några tiotals öre mellan två mackar betyder mer än nyårshöjningen.
 

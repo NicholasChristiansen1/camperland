@@ -1,7 +1,7 @@
 ---
-title: "Begagnad husbil – hitta fukten innan du köper"
+title: "Begagnad husbil: fukten gömmer sig bakom den fina tapeten"
 seoTitle: "Fukt i begagnad husbil: så upptäcker du skadan före köpet"
-lead: "En fuktskada kan gömma sig bakom en fin tapet. Så letar du, och därför spelar det stor roll vem du köper av."
+lead: "Vatten kan ha arbetat i åratal innan skadan syns. Tio minuter räcker för att leta efter tecknen själv. Och det spelar stor roll om du köper av en handlare eller privat."
 date: "2027-01-01T09:00:00+01:00"
 section: "kopguider"
 sub: "Begagnat"

@@ -1,7 +1,7 @@
 ---
-title: "185 blir 91 kronor – norsk vägtull halveras"
+title: "Norsk vägtull halverad: husbilen kör sträckan för 91 kronor"
 seoTitle: "Vägtull på E39 i Norge halveras 2027: pris för husbil"
-lead: "Från nyår blir det billigare att köra husbil längs norska sydkusten. Men sänkningen gäller bara ett halvår, och på andra håll i landet höjs priserna."
+lead: "Sedan nyår är det billigare att köra husbil längs norska sydkusten. Men sänkningen gäller bara ett halvår, och på andra håll i landet höjs priserna."
 date: "2026-12-31T11:00:00+01:00"
 section: "resor"
 sub: "Norge"
@@ -14,13 +14,13 @@ imageAlt: "Landsväg med gul mittlinje vid en hängbro i Norge"
 imageCredit: "Julia Taubitz / Unsplash"
 ---
 
-Rullar du av färjan i Kristiansand för att köra västerut möter du fem vägtullar på rad. I dag kostar de tillsammans cirka 185 kronor (175 norska) för en husbil på högst 3,5 ton utan avtal. Från den 1 januari kostar de cirka 91 kronor (86 norska).
+Rullar du av färjan i Kristiansand för att köra västerut möter du fem vägtullar på rad. Före nyår kostade de tillsammans cirka 185 kronor (175 norska) för en husbil på högst 3,5 ton utan avtal. Nu kostar de cirka 91 kronor (86 norska).
 
 Det visar de nya priserna från vägtullsbolaget [Ferde](https://ferde.no/bomanlegg-og-priser/e39-kristiansand-lyngdal).
 
 ## Fem stationer mellan Kristiansand och Lyngdal
 
-Priser från nyår i norska kronor, utan avtal:
+Priser i norska kronor, utan avtal:
 
 - **Storemyr:** 13
 - **Lohnelier:** 23
@@ -51,6 +51,6 @@ Till och med den 30 juni 2027, enligt norska [Skyttelpass](https://skyttelpass.n
 
 ## Dyrare på andra håll
 
-I Oslo, Bergen och Tromsø höjs vägtullarna vid nyår. Även bilfärjorna i AutoPASS-systemet blir 3,7 procent dyrare. Där avgör fordonets längd priset, så med husvagn på kroken märks det mer.
+I Oslo, Bergen och Tromsø höjdes vägtullarna vid nyår. Även bilfärjorna i AutoPASS-systemet blev 3,7 procent dyrare. Där avgör fordonets längd priset, så med husvagn på kroken märks det mer.
 
 *Omräknat med Riksbankens kurs den 23 december 2026, 1,056 svenska kronor per norsk krona.*

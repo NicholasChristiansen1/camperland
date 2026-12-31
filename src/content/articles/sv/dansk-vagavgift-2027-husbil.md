@@ -44,4 +44,4 @@ Nederländerna införde en liknande avgift för lastbilar över 3,5 ton den 1 ju
 
 ## Broarna kostar fortfarande
 
-Vägavgiften slipper du, men inte broavgiften. Öresundsbron och Stora Bält tar betalt av alla, och båda höjer priset vid nyår.
+Vägavgiften slipper du, men inte broavgiften. Öresundsbron och Stora Bält tar betalt av alla, och båda höjde priset vid nyår.

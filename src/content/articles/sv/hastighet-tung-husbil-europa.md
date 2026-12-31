@@ -1,7 +1,7 @@
 ---
-title: "Tung husbil? – så fort får du köra i Europa"
+title: "Tung husbil: 110 hemma kan bli 80 i Danmark"
 seoTitle: "Hur snabbt får en husbil köra? Sverige och Europa"
-lead: "Hemma får du ligga i 110. I Danmark kan samma husbil vara begränsad till 80. Det är en siffra i registreringsbeviset som avgör."
+lead: "Samma bil, samma motorväg, helt andra regler. Över 3,5 ton sänker flera länder farten för husbilar. En siffra i registreringsbeviset avgör."
 date: "2027-01-01T15:00:00+01:00"
 section: "lagar"
 sub: "Trafikregler"

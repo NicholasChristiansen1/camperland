@@ -41,8 +41,6 @@ Priser för bil och husbil på högst 3,5 ton:
 | 2 månader | cirka 366 | 32,60 |
 | 1 år | cirka 1 222 | 108,90 |
 
-Köper du årsvinjetten senast den 31 december betalar du 2026 års pris. Du sparar drygt 20 kronor, så det är inget att stressa för om du är osäker på resan.
-
 ## Tung husbil? Då räcker inte vinjetten
 
 Väger husbilen mer än 3,5 ton behövs en GO-Box, en dosa som räknar kilometer. Det är den tekniska totalvikten som avgör, [fält F.1 i registreringsbeviset](https://www.adac.de/news/maut-oesterreich-wohnmobile/). Den kan vara högre än vikten du kör på.
