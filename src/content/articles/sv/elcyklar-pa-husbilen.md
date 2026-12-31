@@ -36,7 +36,7 @@ Du kan alltså ligga under totalvikten och ändå ha överlast på bakaxeln. Vä
 
 ## 3. Skylten måste synas
 
-Cyklarna och stället får inte skymma registreringsskylten. Sedan 2022 får du [beställa en extra skylt](https://transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/registreringsskyltar/extra-registreringsskylt-for-lasthallare) hos Transportstyrelsen. Den kostar lika mycket som en vanlig, 62 kronor.
+Cyklarna och stället får inte skymma registreringsskylten. Sedan 2022 får du [beställa en extra skylt](https://transportstyrelsen.se/sv/vagtrafik/fordon/aga-kopa-eller-salja-fordon/registreringsskyltar/extra-registreringsskylt-for-lasthallare) hos Transportstyrelsen. Den kostar 70 kronor, lika mycket som en vanlig.
 
 Har du flera bilar behöver du komma ihåg att byta. Numret på stället ska vara samma som på bilen.
 

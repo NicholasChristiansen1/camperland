@@ -46,7 +46,7 @@ I våras såg de franska zonerna ut att försvinna. Men i maj [stoppade författ
 
 - **Pris:** cirka 58 kronor (5,11 euro) med porto på den officiella sidan certificat-air.gouv.fr, [enligt ADAC](https://www.adac.de/verkehr/recht/verkehrsvorschriften-ausland/umweltzonen-frankreich/). Andra säljare tar ofta mycket mer.
 - **Klass 3 eller sämre:** får inte köra in i de centrala delarna av Paris, Lyon och Grenoble.
-- **Bot:** cirka 770 kronor (68 euro) för fordon upp till 3,5 ton och cirka 1 500 kronor (135 euro) för tyngre.
+- **Bot:** cirka 770 kronor (68 euro) för fordon upp till 3,5 ton och cirka 1 500 kronor (135 euro) för tyngre. [Paris och Grenoble har skjutit upp böterna](https://media.roole.fr/transition/territoires/zfe-en-2027-ce-qui-change-ville-par-ville-et-les-restrictions-de-circulation-a-connaitre), men förbudet gäller och dekalen ska sitta på rutan.
 
 Beställ i god tid. Dekalen kommer med posten.
 
