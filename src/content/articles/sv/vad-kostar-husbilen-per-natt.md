@@ -1,7 +1,7 @@
 ---
-title: "Husbil – vad kostar en natt egentligen?"
+title: "En natt i husbilen kan kosta 2 600 kronor"
 seoTitle: "Vad kostar det att ha husbil? Räkna per år och natt"
-lead: "Ställplatsen kostar några hundralappar. Räknar du in allt annat blir summan en helt annan. Så räknar du på din egen husbil."
+lead: "Ställplatsen är den lilla posten. Värdeminskning, skatt och försäkring rullar även när husbilen står still. Byt ut siffrorna i vårt påhittade exempel mot dina egna."
 date: "2027-01-04T15:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -37,7 +37,7 @@ Nya husbilar slipper sedan februari 2025 den förhöjda skatten de första tre �
 
 De flesta husvagnar är däremot [skattefria](/lagar-och-regler/husvagnen-skattefri).
 
-Till skatten kommer en registeravgift. Den höjs till [80 kronor](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/klart-med-nya-avgifter-fran-2027) vid årsskiftet.
+Till skatten kommer en registeravgift. Den höjdes till [80 kronor](https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/klart-med-nya-avgifter-fran-2027) vid årsskiftet.
 
 ## 3. Platsen den står på
 
@@ -49,7 +49,7 @@ Schweiziska priser är inte svenska, men fråga vad vinterplatsen kostar innan d
 
 Drar husbilen en liter milen och du kör 1 000 mil om året går det åt 1 000 liter. Med [listpriset strax före jul](https://bensinpriserna.se/dieselpris/), 22,89 kronor, blir det cirka 22 900 kronor.
 
-Samma sida visar att priset i år har pendlat mellan ungefär 16 och 26 kronor. Räkna hellre med ett högt pris än ett lågt.
+Samma sida visar att priset under 2026 pendlade mellan ungefär 16 och 26 kronor. Räkna hellre med ett högt pris än ett lågt.
 
 ## 5. Allt det andra
 

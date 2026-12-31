@@ -1,7 +1,7 @@
 ---
-title: "Körkort före 1996? – då får du köra tung husbil"
+title: "Gammalt B-kort räcker för tung husbil – tills det återkallas"
 seoTitle: "Körkort före 1996: så tung husbil får du köra"
-lead: "Med ett gammalt B-körkort slipper du gränsen på 3 500 kilo. Men rätten kan försvinna för alltid, och i två populära länder räcker den inte."
+lead: "Tog du B-körkort före den 1 juli 1996 slipper du gränsen på 3 500 kilo. Men blir körkortet återkallat är rätten borta, och i två populära länder räcker den inte."
 date: "2027-01-03T11:00:00+01:00"
 section: "lagar"
 sub: "Körkort"
@@ -36,7 +36,7 @@ Att förnya körkortet är däremot ofarligt. Det är också ofarligt att anmäl
 
 Övergångsregeln är svensk och okänd för många poliser utomlands. I Schweiz och Storbritannien gäller den inte, enligt [M Sverige](https://via.tt.se/pressmeddelande/3959952/svensk-husbil-i-eu-har-specialregler?publisherId=33197&lang=sv). Dit behöver du C1 eller C, eller en husbil på högst 3 500 kilo.
 
-I andra EES-länder bör du kontrollera med landet före resan. Transportstyrelsen tipsar om att ta med en kopia av [EU-kommissionens jämförelsetabell](https://www.transportstyrelsen.se/sv/vagtrafik/korkort/har-korkort/svenskt-korkort-utomlands/att-kora-med-svenskt-korkort-i-andra-lander-inom-ees/) över körkort.
+I andra EES-länder gäller den, enligt Transportstyrelsen. Men alla poliser känner inte till regeln. Myndigheten tipsar om att ta med en kopia av [EU-kommissionens jämförelsetabell](https://www.transportstyrelsen.se/sv/vagtrafik/korkort/har-korkort/svenskt-korkort-utomlands/att-kora-med-svenskt-korkort-i-andra-lander-inom-ees/) över körkort.
 
 ## Kontrollera det här i kväll
 

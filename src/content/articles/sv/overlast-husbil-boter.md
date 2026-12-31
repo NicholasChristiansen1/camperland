@@ -1,7 +1,7 @@
 ---
-title: "Övervikt i husbilen – så stora blir böterna"
+title: "175 kilo för mycket i husbilen kostar 1 000 kronor"
 seoTitle: "Överlast i husbil: böter i Sverige och Europa"
-lead: "175 kilo för mycket kostar 1 000 kronor i Sverige. I Österrike kan resan ta slut vid vågen."
+lead: "Det är priset i Sverige för en husbil på 3,5 ton. I Österrike kan polisen stoppa resan redan vid två procents övervikt, och då börjar urlastningen."
 date: "2027-01-02T15:00:00+01:00"
 section: "lagar"
 sub: "Vikter"
@@ -38,7 +38,7 @@ Tyska ADAC har [samlat vad det kostar](https://www.adac.de/reise-freizeit/campin
 - **Tyskland:** cirka 110 till 2 700 kronor (10–235 euro). Upp till fem procent brukar passera.
 - **Österrike:** upp till cirka 1 900 kronor (170 euro) vid 5–10 procent. Redan vid två procent kan polisen stoppa resan.
 - **Italien:** cirka 470 till 2 000 kronor (42–173 euro) vid 5–15 procent. Du får inte köra vidare förrän vikten är nere.
-- **Spanien:** cirka 3 400 till 4 500 kronor (301–400 euro) vid 6–15 procent. Även där måste du lasta ur först.
+- **Spanien:** cirka 3 400 till 4 500 kronor (301–400 euro) vid 6–15 procent. Även där kan du tvingas lasta ur innan du får köra vidare.
 
 Det är urlastningen som svider. Var gör man av 200 kilo semester på en rastplats i Tyrolen?
 

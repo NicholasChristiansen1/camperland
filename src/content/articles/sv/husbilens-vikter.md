@@ -1,7 +1,7 @@
 ---
-title: "Tjänstevikt, totalvikt, lastvikt – så räknar du"
+title: "500 kilo last i husbilen: så lite blir kvar"
 seoTitle: "Husbilens vikter: tjänstevikt, totalvikt och maxlast"
-lead: "500 kilo låter som gott om plats. Räkna in familjen, cyklarna och vattnet, så är det nästan borta. Så här gör du sista räkningen på en våg."
+lead: "Familj, cyklar, markis och mat. I vårt exempel återstår 80 kilo innan någon har handlat till grillen. Så räknar du på din egen husbil och kontrollerar på en våg."
 date: "2027-01-02T13:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vikter"

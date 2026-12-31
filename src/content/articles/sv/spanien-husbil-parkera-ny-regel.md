@@ -1,7 +1,7 @@
 ---
-title: "Ny regel i Spanien – fäll inte ut markisen"
+title: "Fäll ut markisen i Spanien och husbilen räknas inte som parkerad"
 seoTitle: "Parkera och sova i husbil i Spanien: reglerna 2027"
-lead: "Du får sova i husbilen på en vanlig p-plats i Spanien. Men fäller du ut markisen eller stödbenen är du inte parkerad längre."
+lead: "Du får sova i husbilen på en tillåten p-plats, så länge inget sticker ut och stödbenen är uppe. Men kommunen kan ha egna regler, så läs skylten."
 date: "2027-01-03T07:00:00+01:00"
 section: "lagar"
 sub: "Spanien"

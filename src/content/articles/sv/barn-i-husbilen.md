@@ -1,5 +1,5 @@
 ---
-title: "Barn i husbilen – så sitter de säkert"
+title: "Husbilens säng får vänta: så sitter barnen säkert på vägen"
 seoTitle: "Barn i husbil: regler för bälte och bilbarnstol"
 lead: "Bordet är dukat för spel och sängen är bäddad. Men när bilen rullar är det bältet och bilstolen som gäller, precis som i en vanlig bil."
 date: "2027-01-03T09:00:00+01:00"

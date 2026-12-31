@@ -1,7 +1,7 @@
 ---
-title: "Adria Twin återkallas – takrutan kan lossna"
+title: "Takrutan kan lossna under färd: 1 355 Adria Twin återkallas"
 seoTitle: "Adria Twin och Supertwin återkallas för takfönstret"
-lead: "Ett stenskott kan räcka för att takfönstret över förarhytten ska ge vika. 1 355 plåtisar från 2022 till 2026 ska in på verkstad."
+lead: "Ett stenskott mot takfönstret över förarhytten kan räcka. Plåtisar byggda från 2022 till 2026 ska in på verkstad. Reparationen är gratis, och du kan kontrollera din egen bil i dag."
 date: "2027-01-02T09:00:00+01:00"
 section: "nyheter"
 sub: "Återkallelser"
