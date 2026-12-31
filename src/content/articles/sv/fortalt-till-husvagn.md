@@ -6,7 +6,7 @@ date: "2027-02-06T07:00:00+01:00"
 section: "prylar"
 sub: "Husvagn"
 translationKey: "fortalt-till-husvagn"
-draft: true
+draft: false
 image: "/bilder/fortalt-till-husvagn.jpg"
 imageAlt: "Husvagnar med förtält på en camping"
 imageCredit: "Alexandra Mirgheș / Unsplash"

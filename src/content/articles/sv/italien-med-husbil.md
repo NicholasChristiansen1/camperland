@@ -6,7 +6,7 @@ date: "2027-02-10T07:00:00+01:00"
 section: "resor"
 sub: "Europa"
 translationKey: "italien-med-husbil"
-draft: true
+draft: false
 image: "/bilder/italien-med-husbil.jpg"
 imageAlt: "Husbil med cyklar bak på en bergsväg"
 imageCredit: "Rota Alternativa / Unsplash"

@@ -6,7 +6,7 @@ date: "2027-02-18T07:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Vatten och avlopp"
 translationKey: "vattenpump-husvagn-felsok"
-draft: true
+draft: false
 image: "/bilder/vattenpump-husvagn-felsok.jpg"
 imageAlt: "Diskho och gasspis i en campingbil i motljus"
 imageCredit: "Silvan Schuppisser / Unsplash"

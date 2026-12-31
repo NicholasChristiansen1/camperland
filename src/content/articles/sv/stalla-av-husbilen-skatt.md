@@ -6,7 +6,7 @@ date: "2027-01-29T07:00:00+01:00"
 section: "lagar"
 sub: "Skatt"
 translationKey: "stalla-av-husbilen-skatt"
-draft: true
+draft: false
 image: "/bilder/stalla-av-husbilen-skatt.jpg"
 imageAlt: "Husbil parkerad på en gräsmatta"
 imageCredit: "lucas Favre / Unsplash"

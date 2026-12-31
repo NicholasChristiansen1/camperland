@@ -6,7 +6,7 @@ date: "2027-01-21T07:00:00+01:00"
 section: "resor"
 sub: "Sverige"
 translationKey: "gotland-med-husbil"
-draft: true
+draft: false
 image: "/bilder/gotland-med-husbil.jpg"
 imageAlt: "Raukar i vattnet på Gotland"
 imageCredit: "Arvid Høidahl / Unsplash"

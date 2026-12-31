@@ -6,7 +6,7 @@ date: "2027-01-22T07:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "vw-california-eller-platis"
-draft: true
+draft: false
 image: "/bilder/vw-california-eller-platis.jpg"
 imageAlt: "Volkswagen California med uppfällt tak på en strand"
 imageCredit: "Daniel J. Schwarz / Unsplash"

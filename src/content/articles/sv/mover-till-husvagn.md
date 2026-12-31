@@ -6,7 +6,7 @@ date: "2027-01-27T07:00:00+01:00"
 section: "prylar"
 sub: "Husvagn"
 translationKey: "mover-till-husvagn"
-draft: true
+draft: false
 image: "/bilder/mover-till-husvagn.jpg"
 imageAlt: "Husvagn uppställd på gräs på kvällen"
 imageCredit: "Stephan Widua / Unsplash"

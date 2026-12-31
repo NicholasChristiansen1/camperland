@@ -9,7 +9,7 @@ sub: "Resmål"
 translationKey: "ihusbils-basta-stopp-2026"
 source: "iHusbil på Facebook"
 sourceUrl: "https://www.facebook.com/groups/ihusbil.se/permalink/1870261714283066/"
-draft: true
+draft: false
 image: "/bilder/ihusbils-basta-stopp-2026.jpg"
 imageAlt: "Sjön Lovatnet vid Loen i Norge, omgiven av branta fjäll"
 imageCredit: "Finge Holden / Unsplash"

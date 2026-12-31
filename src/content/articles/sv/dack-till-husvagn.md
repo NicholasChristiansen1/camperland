@@ -6,7 +6,7 @@ date: "2027-02-22T07:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Underhåll"
 translationKey: "dack-till-husvagn"
-draft: true
+draft: false
 image: "/bilder/dack-till-husvagn.jpg"
 imageAlt: "Äldre husvagn med grön rand på en äng i bergen"
 imageCredit: "Leo Foureaux / Unsplash"

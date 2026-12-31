@@ -6,7 +6,7 @@ date: "2027-02-12T07:00:00+01:00"
 section: "resor"
 sub: "Europa"
 translationKey: "husbil-i-frankrike-regler"
-draft: true
+draft: false
 image: "/bilder/husbil-i-frankrike-regler.jpg"
 imageAlt: "Stor husbil parkerad på ett torg framför en gammal stenbyggnad"
 imageCredit: "Andrei Z. / Unsplash"

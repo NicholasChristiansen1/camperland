@@ -6,7 +6,7 @@ date: "2027-01-25T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Camping"
 translationKey: "campingkort-vilket-behover-du"
-draft: true
+draft: false
 image: "/bilder/campingkort-vilket-behover-du.jpg"
 imageAlt: "Camping med husvagnar och husbilar vid en strand"
 imageCredit: "yadav studio / Unsplash"

@@ -2,13 +2,13 @@
 title: "Husbil på Ibiza: fel nattplats kan kosta 337 000 kronor"
 seoTitle: "Husbil på Ibiza: regler, tillstånd och böter"
 lead: "Rulla av färjan, hitta en vik och somna till havet. På Ibiza kan den drömmen ge sexsiffriga böter. Ön har skärpt reglerna, och sju av tio husbilar och husvagnar har redan försvunnit."
-date: "2027-01-04T13:00:00+01:00"
+date: "2027-01-04T17:00:00+01:00"
 section: "lagar"
 sub: "Spanien"
 source: "Consell d'Eivissa via Noudiari, spansk lag 5/2024 (BOE)"
 sourceUrl: "https://www.noudiari.es/local-ibiza/ibiza-fulmina-la-entrada-de-caravanas-con-un-713-menos-desde-la-regulacion/"
 translationKey: "ibiza-husbil-regler-boter"
-draft: true
+draft: false
 kortsvar: "Sommaren 2026 krävdes bokad campingplats och tillstånd för att ta in husbilen på Ibiza. Att sova i fordonet på landsbygdsmark utanför en camping kan ge böter på 10 001–30 000 euro, cirka 112 000–337 000 kronor. Reglerna för sommaren 2027 har vi inte sett än."
 image: "/bilder/ibiza-husbil-regler-boter.jpg"
 imageAlt: "Klippön Es Vedrà utanför Ibiza i solnedgång"

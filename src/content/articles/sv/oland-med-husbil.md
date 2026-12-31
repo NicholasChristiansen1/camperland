@@ -6,7 +6,7 @@ date: "2027-02-08T07:00:00+01:00"
 section: "resor"
 sub: "Sverige"
 translationKey: "oland-med-husbil"
-draft: true
+draft: false
 image: "/bilder/oland-med-husbil.jpg"
 imageAlt: "Väderkvarnar på Öland"
 imageCredit: "Jānis Beitiņš / Unsplash"

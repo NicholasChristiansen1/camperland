@@ -6,7 +6,7 @@ date: "2027-02-28T07:00:00+01:00"
 section: "resor"
 sub: "Tyskland"
 translationKey: "husbil-i-tyskland-regler"
-draft: true
+draft: false
 image: "/bilder/husbil-i-tyskland-regler.jpg"
 imageAlt: "Motorväg i skymningen med bilar och lastbilar"
 imageCredit: "Markus McKay / Unsplash"

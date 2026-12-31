@@ -6,7 +6,7 @@ date: "2027-02-14T07:00:00+01:00"
 section: "resor"
 sub: "Kroatien"
 translationKey: "kroatien-med-husbil"
-draft: true
+draft: false
 image: "/bilder/kroatien-med-husbil.jpg"
 imageAlt: "Utsikt från en bil över blått hav och gröna öar"
 imageCredit: "Norbert Buduczki / Unsplash"

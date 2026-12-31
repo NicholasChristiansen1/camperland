@@ -6,7 +6,7 @@ date: "2027-02-24T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Vatten och avlopp"
 translationKey: "toalett-i-husvagn"
-draft: true
+draft: false
 image: "/bilder/toalett-i-husvagn.jpg"
 imageAlt: "Resväska full med toalettrullar"
 imageCredit: "Erik Mclean / Unsplash"

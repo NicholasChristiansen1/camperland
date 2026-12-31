@@ -6,7 +6,7 @@ date: "2027-02-20T07:00:00+01:00"
 section: "teknik"
 sub: "Värme"
 translationKey: "varme-i-husvagn"
-draft: true
+draft: false
 image: "/bilder/varme-i-husvagn.jpg"
 imageAlt: "Inredning i en husvagn med kök, bord och säng"
 imageCredit: "Blake Wisz / Unsplash"

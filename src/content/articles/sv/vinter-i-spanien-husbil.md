@@ -6,7 +6,7 @@ date: "2027-02-16T07:00:00+01:00"
 section: "resor"
 sub: "Europa"
 translationKey: "vinter-i-spanien-husbil"
-draft: true
+draft: false
 image: "/bilder/vinter-i-spanien-husbil.jpg"
 imageAlt: "Tom sandstrand med palmer och en hög klippa vid havet"
 imageCredit: "Fran Couto / Unsplash"

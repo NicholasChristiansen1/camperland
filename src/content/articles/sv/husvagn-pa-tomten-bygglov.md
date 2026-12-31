@@ -6,7 +6,7 @@ date: "2027-01-20T07:00:00+01:00"
 section: "lagar"
 sub: "Parkering"
 translationKey: "husvagn-pa-tomten-bygglov"
-draft: true
+draft: false
 image: "/bilder/husvagn-pa-tomten-bygglov.jpg"
 imageAlt: "Vit plåtis parkerad på gräsmattan framför ett hus"
 imageCredit: "Joseph Prospere / Unsplash"

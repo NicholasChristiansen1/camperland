@@ -6,7 +6,7 @@ date: "2027-02-04T07:00:00+01:00"
 section: "lagar"
 sub: "Försäkring"
 translationKey: "husvagnsforsakring-vad-galler"
-draft: true
+draft: false
 image: "/bilder/husvagnsforsakring-vad-galler.jpg"
 imageAlt: "Husvagnar på rad på en äng"
 imageCredit: "Maryna Nikolaieva / Unsplash"

@@ -6,7 +6,7 @@ date: "2027-01-31T07:00:00+01:00"
 section: "prylar"
 sub: "Teknik och utrustning"
 translationKey: "ac-till-husvagn"
-draft: true
+draft: false
 image: "/bilder/ac-till-husvagn.jpg"
 imageAlt: "Husvagnar vid havet en varm kväll"
 imageCredit: "Radomir Moysia / Unsplash"

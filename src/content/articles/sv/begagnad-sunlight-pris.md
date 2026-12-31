@@ -6,7 +6,7 @@ date: "2027-01-20T11:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "begagnad-sunlight-pris"
-draft: true
+draft: false
 image: "/bilder/begagnad-sunlight-pris.jpg"
 imageAlt: "Halvintegrerad husbil på en parkering vid höga berg"
 imageCredit: "Anders Nielsen / Unsplash"

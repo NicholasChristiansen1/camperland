@@ -6,7 +6,7 @@ date: "2027-02-02T07:00:00+01:00"
 section: "lagar"
 sub: "Körkort"
 translationKey: "korkort-for-husbil"
-draft: true
+draft: false
 image: "/bilder/korkort-for-husbil.jpg"
 imageAlt: "Husbil på en landsväg"
 imageCredit: "Carl Tronders / Unsplash"

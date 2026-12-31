@@ -6,7 +6,7 @@ date: "2027-02-25T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Körning"
 translationKey: "husbilens-langd"
-draft: true
+draft: false
 image: "/bilder/husbilens-langd.jpg"
 imageAlt: "Husbil med cyklar bak vid en sjö på hösten"
 imageCredit: "Lucas Miguel / Unsplash"

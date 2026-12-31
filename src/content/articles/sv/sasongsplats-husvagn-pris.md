@@ -6,7 +6,7 @@ date: "2027-02-26T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Camping"
 translationKey: "sasongsplats-husvagn-pris"
-draft: true
+draft: false
 image: "/bilder/sasongsplats-husvagn-pris.jpg"
 imageAlt: "Blåvit husvagn med blommor i fönstret på en camping"
 imageCredit: "Waldemar Brandt / Unsplash"

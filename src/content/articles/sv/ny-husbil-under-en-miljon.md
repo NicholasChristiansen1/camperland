@@ -6,7 +6,7 @@ date: "2027-01-21T11:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
 translationKey: "ny-husbil-under-en-miljon"
-draft: true
+draft: false
 image: "/bilder/ny-husbil-under-en-miljon.jpg"
 imageAlt: "Husbilar på rad längs en grusväg i kvällsljus"
 imageCredit: "Arlind Photography / Unsplash"

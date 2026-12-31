@@ -6,7 +6,7 @@ date: "2027-01-23T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Husvagn"
 translationKey: "dra-husvagn-med-elbil"
-draft: true
+draft: false
 image: "/bilder/dra-husvagn-med-elbil.jpg"
 imageAlt: "Laddkabel i en elbil"
 imageCredit: "CHUTTERSNAP / Unsplash"
