@@ -1,7 +1,7 @@
 ---
-title: "Mover till husvagnen – kilona du tappar på köpet"
+title: "Mover parkerar husvagnen – men äter upp till 64 kilo last"
 seoTitle: "Mover till husvagn: pris, vikt och vad du ska välja"
-lead: "En motor på hjulen parkerar vagnen åt dig med fjärrkontroll. Men den väger 28 till 64 kilo, och de kilona försvinner från det du får lasta."
+lead: "Grannarna sitter redan i solstolarna och tittar när du backar. En motor på hjulen löser det med fjärrkontroll. Men du betalar både i kronor och i kilo, och i backe orkar den mindre."
 date: "2027-01-27T07:00:00+01:00"
 section: "prylar"
 sub: "Husvagn"
@@ -12,11 +12,11 @@ imageAlt: "Husvagn uppställd på gräs på kvällen"
 imageCredit: "Stephan Widua / Unsplash"
 ---
 
-Grannarna sitter redan i solstolarna och tittar. Uppfarten lutar, häcken är nära och passageraren viftar åt fel håll. Det är då man börjar googla på mover.
+Uppfarten lutar, häcken är nära och passageraren viftar åt fel håll. Det är då man börjar googla på mover.
 
 En mover är två eller fyra elmotorer som trycker rullar mot husvagnens däck. Du går bredvid med en fjärrkontroll och kör vagnen utan bil, sakta och på centimetern.
 
-## Vad kostar en mover?
+## Från 22 600 kronor med montering
 
 Vi hittade ingen svensk prislista med montering. En [dansk återförsäljare](https://camping-specialisten.dk/media/3976/ekstraudstyr-til-campingvogn.pdf) har däremot en tydlig, från 2025. Priserna är med montering, laddare och ett batteri på 75 Ah:
 
@@ -27,7 +27,7 @@ Vi hittade ingen svensk prislista med montering. En [dansk återförsäljare](ht
 
 Se dem som riktpris, och be om offert **inklusive montering, laddare och batteri**. Det är där två offerter brukar skilja sig.
 
-## Kilona du tappar
+## Kilona försvinner från lastvikten
 
 Movern sitter fast på vagnen och räknas från lastvikten.
 
@@ -70,12 +70,10 @@ Ladda batteriet före hemresan. En mover som stannar halvvägs in på tomten är
 - **Köra mot en kant.** Hinder över två centimeter kräver en kil som ramp.
 - **Köra i väg med rullarna mot däcken.** De ska vara helt utfällda innan bilen drar.
 
-## Behöver du en?
+## Köp eller låt bli
 
 **Ja,** om du parkerar i trång uppfart, i lutning eller är ensam om att koppla.
 
 **Nej,** om du mest står på plan camping och kan skjuta vagnen för hand. Då är det bättre att lägga en timme på att [öva backning](/nyborjarskolan/backa-med-husvagn). Det är gratis, och väger ingenting.
 
 *Danska priser är räknade till 1,50 kronor per dansk krona, 30 december 2026.*
-
-Har du mover? Skulle du köpa den igen?

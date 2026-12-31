@@ -1,7 +1,7 @@
 ---
-title: "Ny husbil under miljonen – tolv att välja på"
+title: "Ny husbil med badrum från 779 100 kronor – här är listan"
 seoTitle: "Billigaste nya husbilarna 2027: tolv under en miljon"
-lead: "De billigaste är små, men redan kring 780 000 kronor finns plåtisar med dusch. Här är tolv nya campingbilar under miljonen."
+lead: "Du behöver inte köpa begagnat för att hamna under miljonen. Här är tolv nya campingbilar, från liten bil att sova i till halvintegrerad, och tilläggen som kan höja priset."
 date: "2027-01-21T11:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -45,16 +45,16 @@ CaraCompact är de enda två halvintegrerade i listan. Där är bodelen byggd f�
 
 Lägg märke till den sista raden. Samma modell, 29 000 kronors skillnad. Ring två handlare.
 
-## Precis över gränsen
+## Fyra som precis missar gränsen
 
 - Bürstner B66 TD 690: 1 006 900 kronor
 - Dreamer D55 Select: 1 018 404 kronor
 - [Kabe Affinity](/kopguider/kabe-husbil-pris): från 1 095 700 kronor
 - [Adria Twin Select](/kopguider/adria-twin-begagnad-pris): från 1 115 900 kronor
 
-## Räkna med det här ovanpå
+## Grundpriset är sällan slutpriset
 
-Grundpriset är sällan slutpriset. Fråga vad det kostar att få med:
+Fråga vad det kostar att få med:
 
 - automatlåda
 - markis

@@ -1,7 +1,7 @@
 ---
-title: "Vinter i Spanien – från 4 400 kr i månaden"
+title: "Vinter i Spanien med husbil: från 4 400 kronor i månaden"
 seoTitle: "Husbil i Spanien på vintern: pris, regler och försäkring"
-lead: "Ju längre du stannar, desto billigare blir natten. Här är priserna på sex platser och de fyra datumen du måste hålla koll på."
+lead: "Ju längre du stannar, desto billigare blir natten. Ibland kostar 28 nätter mer än 31. Men missar du ett av fyra datum kan försäkring och vård bli ett problem."
 date: "2027-02-16T07:00:00+01:00"
 section: "resor"
 sub: "Europa"
@@ -35,7 +35,7 @@ Många spanska campingar ger rabatt till den som stannar länge. Här är exempe
 
 Priserna i Murcia och Andalusien kommer från [tyska Promobils genomgång](https://www.promobil.de/touren/mit-dem-wohnmobil-im-winter-nach-spanien-langzeitcamping-mit-hohen-rabatten/) i oktober 2025. Be om en ny offert innan du bestämmer dig.
 
-## Läs det finstilta
+## Åk hem i förtid och pengarna kan vara borta
 
 Billigast betyder ofta mest bundet. På Benisol gäller till exempel:
 
@@ -58,20 +58,18 @@ Ditt värmeelement är ofta den dyraste gästen. På Sunset ingår 12 kilowattim
 
 **4. Datumet på EU-kortet.** Kortet är gratis och gäller i tre år. Men det tar [upp till tio dagar](https://www.forsakringskassan.se/privatperson/flytta-jobba-studera-eller-fa-vard-utomlands/eu-kort-och-vard-utomlands/eu-kortet---for-en-sakrare-sjukvard-utomlands) att få hem det, och det finns inget digitalt.
 
-## EU-kortet räcker inte hela vägen
+## EU-kortet betalar inte flyget hem
 
 Kortet ger dig nödvändig vård till samma pris som en spanjor betalar. Även vård för en kronisk sjukdom kan räknas dit.
 
 Det betalar **inte** flyget hem om du blir allvarligt sjuk. För det behöver du en reseförsäkring. Kolla hur många dagar resedelen i din hemförsäkring gäller, och köp till om det inte räcker.
 
-## Kan man stå gratis?
+## En natt gratis är inte en hel vinter
 
 En natt på en vanlig parkering går ofta bra, om inget sticker ut från bilen. Men en hel vinter är något annat, och kommunen kan ha egna förbud. Läs [vad som gäller sedan i höstas](/lagar-och-regler/spanien-husbil-parkera-ny-regel).
 
-## Provbo först
+## Börja med 31 nätter
 
 Har du aldrig övervintrat? Boka 31 nätter på ett ställe, inte fem månader. Då får du rabatten, och du märker om det är lagom eller långtråkigt. Tänk på att det blir kyligt på kvällen även vid Medelhavet, så värmen i bilen måste fungera.
-
-Har du bott i Spanien en hel vinter? Vad önskar du att någon hade sagt innan?
 
 *Priserna är hämtade den 30 december 2026 om inget annat står. Euron är räknad till 11,22 kronor.*

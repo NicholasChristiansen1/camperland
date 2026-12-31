@@ -1,7 +1,7 @@
 ---
-title: "Öland med husbil – från 100 kronor natten"
+title: "Öland med husbil: här sover du för 100 kronor natten"
 seoTitle: "Öland med husbil: ställplatser, camping och regler"
-lead: "Från asfalt vid köpcentret till 340 platser vid hamnen i Böda. Här sover du, här tömmer du toan och så klarar du bron utan lång kö."
+lead: "Kör över bron, parkera och betala en hundralapp. Så enkelt kan det vara, om du nöjer dig med asfalt utan el. Här är platserna, brons avstängda körfält och reglerna på ön."
 date: "2027-02-08T07:00:00+01:00"
 section: "resor"
 sub: "Sverige"
@@ -14,7 +14,7 @@ imageCredit: "Jānis Beitiņš / Unsplash"
 
 Ingen färja, ingen bokning av bilplats. Bara sex kilometer bro, och sedan väderkvarnar. Öland är det enklaste ö-äventyret för den som har husbil eller husvagn. Några saker är ändå bra att veta före bron.
 
-## Bron: kör i rätt tid
+## Bron: ett körfält stängs till och med mars
 
 Ölandsbron ska [renoveras till 2030](https://www.trafikverket.se/aktuellt-i-lanet/kalmar/pa-gang/vi-forbattrar-i-kalmar-lan/).
 
@@ -23,7 +23,7 @@ Ingen färja, ingen bokning av bilplats. Bara sex kilometer bro, och sedan väde
 
 Köer kan det ändå bli i juli och vid [skördefesten](https://via.tt.se/pressmeddelande/4558926/skordefest-pa-oland-rakna-med-mycket-trafik?publisherId=44450) på hösten. Åk tidigt på morgonen eller efter middagen. Och kolla vinden: en hög husbil märker av den ute på bron. [Så gör du när det blåser](/nyborjarskolan/husbil-i-blast).
 
-## Fyra ställen att sova på
+## Från hundralappen på asfalt till pool i Böda
 
 - **Enklast och billigast: [Ölands Köpstad](https://www.campercontact.com/en/md/30407), Färjestaden.** 100 kronor, 20 platser, högst ett dygn. Asfalt och toalett men ingen el. Bra första natt, men lastbilarna kommer tidigt.
 - **Störst: [Böda hamn](https://www.campercontact.com/en/sweden/kalmar-county/borgholms-kommun/10500/boda-hamn-husbilsstallplats.md).** Från 230 kronor, upp till 340 platser. Vatten, dusch, toalett och tömning ingår. El kostar extra.
@@ -32,7 +32,7 @@ Köer kan det ändå bli i juli och vid [skördefesten](https://via.tt.se/pressm
 
 Dessutom listar [turistbyrån](https://www.oland.se/en/book/lay-by-for-motor-homes) platser vid bland annat Borgholms slott, badplatsen i Ekerum, Gräsgårds hamn och Mörbylånga. Kontrollera pris och säsong innan du kör dit.
 
-## Reglerna på ön
+## Alla hjul i rutan och aldrig ut på alvaret
 
 Ölands egen [husbilsfolder](https://www.oland.se/sites/cb_oland/files/2023-06/husbilsfolder-2023-sv-webb_0.pdf) är tydlig:
 
@@ -44,7 +44,7 @@ Dessutom listar [turistbyrån](https://www.oland.se/en/book/lay-by-for-motor-hom
 
 Följ alltid skylten på platsen, den kan säga något annat. Många av de finaste ställena är naturreservat, och där gäller egna regler. [Mer om fricamping i Sverige](/lagar-och-regler/fricamping-och-allemansratten).
 
-## Tömma toaletten
+## Här tömmer du toaletten
 
 Trafikverkets rastplatser vid **Idehultet, Albrunna och Halltorp** har utslagsvask för kassetten. Häll aldrig ut gråvatten eller toalett i naturen, i en brunn på gatan eller i reservatens dass.
 
@@ -61,12 +61,10 @@ På sommaren är förbuden vanliga på ön. Kolla vad som gäller innan du tänd
 
 Kör söderut först om du kommer en fredag. Då får du en lugn start på helgen.
 
-## Bästa tiden
+## Åk i maj, juni eller september
 
 Maj och juni för blommorna på alvaret, september för lugnet och skörden. I juli är det folk överallt, och då behöver du boka.
 
 Vill du ha en ö till? [Gotland med husbil](/resor/gotland-med-husbil) kräver mer planering, men har fler raukar.
-
-Vilken är din bästa plats på Öland? Norra eller södra änden?
 
 *Priserna gäller två personer och är hämtade den 30 december 2026.*

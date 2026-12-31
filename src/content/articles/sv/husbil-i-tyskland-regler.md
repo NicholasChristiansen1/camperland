@@ -1,7 +1,7 @@
 ---
-title: "Husbil i Tyskland – skylten som gäller dig"
+title: "Tung husbil i Tyskland: 20 för fort kan kosta 1 800 kronor"
 seoTitle: "Husbil i Tyskland: regler, hastighet, dekal och böter"
-lead: "Fri fart på Autobahn? Inte för en tung husbil. Här är reglerna du behöver innan du rullar av färjan i Rostock."
+lead: "Fri fart på Autobahn? Inte om husbilen väger över 3,5 ton. Då är gränsen högst 100, och flera av lastbilens skyltar gäller även dig. Det här behöver du veta före färjan till Rostock."
 date: "2027-02-28T07:00:00+01:00"
 section: "resor"
 sub: "Tyskland"
@@ -43,14 +43,14 @@ En rund skylt med en röd lastbil bredvid en svart bil betyder att tunga fordon 
 
 Har du en lättare husbil kan du köra vidare.
 
-## Vad kostar det att köra för fort?
+## Över 3,5 ton blir fartboten mer än dubbelt så hög
 
 Kör du 20 för fort skiljer sig boten efter vikten, enligt [Bussgeldkatalog](https://www.bussgeldkatalog.org/wohnmobil/):
 
 - **Högst 3,5 ton:** 60 till 70 euro, cirka 670 till 790 kronor
 - **Över 3,5 ton:** 140 till 160 euro, cirka 1 570 till 1 800 kronor
 
-## Stockning? Gör en gata
+## Gör en gata redan när kön börjar
 
 När trafiken stannar på en väg med flera filer ska du göra plats för ambulansen. Det heter *Rettungsgasse*.
 
@@ -59,7 +59,7 @@ När trafiken stannar på en väg med flera filer ska du göra plats för ambula
 
 Gör det redan när det börjar gå långsamt. Med en sju meter lång husbil är det för sent när sirenen hörs.
 
-## Vinterdäck: leta efter berget
+## M+S på däcket räcker inte längre
 
 Är det snö, slask eller is krävs vinterdäck. Bara däck med **alpsymbolen**, ett berg med en snöflinga, godkänns. [M+S räcker inte](https://www.oeamtc.at/laenderinfo/deutschland/deutschland-welche-verkehrsregeln-sollte-man-unbedingt-kennen-81389795) sedan oktober 2024. Boten börjar på 60 euro, cirka 670 kronor, och avgifter tillkommer.
 
@@ -69,7 +69,7 @@ Titta på dina däck innan du åker. Står det bara M+S på sidan duger de inte 
 
 I miljözonerna behöver du den gröna dekalen, även med svensk bil. Pris, böter och var du köper den står i [guiden till Europas miljözoner](/lagar-och-regler/miljozoner-husbil-europa).
 
-## Får man sova i husbilen?
+## Ställ ut stolen och du campar
 
 En natt för att orka köra vidare går ofta bra. Ställer du ut stolen är det camping, och det är förbjudet utanför campingar och ställplatser. Läs [var gränsen går](/lagar-och-regler/sova-gratis-i-tyskland).
 
@@ -89,7 +89,5 @@ På trottoaren får du bara stå om skylten tillåter det och husbilen väger h�
 3. Leta efter alpsymbolen om det är vinter.
 4. [Tanka inte vid Autobahn](/resor/tyskland-pristak-diesel-2027) om du kan låta bli.
 5. Boka första natten om du kommer sent med färjan.
-
-Vart i Tyskland åker du helst, Mosel, Alperna eller Östersjökusten?
 
 *Reglerna är hämtade den 30 december 2026. Euron är räknad till 11,22 kronor.*

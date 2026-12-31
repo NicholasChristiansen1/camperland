@@ -1,7 +1,7 @@
 ---
-title: "Förtält till husvagnen – måttet som avgör allt"
+title: "Förtält till husvagnen: ett snöre avgör om det passar"
 seoTitle: "Förtält till husvagn: A-mått, luft eller stång, pris"
-lead: "Fel storlek går inte att spänna rätt. Så mäter du med ett snöre på fem minuter, och så väljer du mellan luft, stång och ett litet tält."
+lead: "Drömmen är dubbelt så stor yta. Mardrömmen är ett tält som inte går att spänna. Fem minuter med ett snöre räddar köpet. Sedan återstår valet mellan luft och stång."
 date: "2027-02-06T07:00:00+01:00"
 section: "prylar"
 sub: "Husvagn"
@@ -14,7 +14,7 @@ imageCredit: "Alexandra Mirgheș / Unsplash"
 
 Ett förtält kan ge dig [mer än dubbelt så stor yta](https://www.campingandcaravanningclub.co.uk/advice/equipment/caravan-awnings/). Det kan också bli tjugo kilo tyg som inte passar. Börja därför med snöret, inte med butiken.
 
-## Mät A-måttet
+## Så mäter du: från marken, genom skenan, till marken
 
 Ett helt förtält löper längs hela vagnens sida. Storleken väljs efter **A-måttet**, som också kallas omloppsmått.
 
@@ -27,7 +27,7 @@ Får du till exempel 1 020 centimeter passar storleken som täcker 1 015 till 1 
 
 Väljer du ett **mindre tält** som bara täcker en del av sidan är det i stället **höjden** från marken till skenan som gäller. Kolla också att fönster och luckor inte hamnar i vägen.
 
-## Luft eller stång?
+## Luft går fortast, stång är lättare att bära
 
 **Luft** har uppblåsbara balkar i stället för rör.
 
@@ -49,7 +49,7 @@ Väljer du ett **mindre tält** som bara täcker en del av sidan är det i stäl
 
 Djupet på ett helt förtält är ofta 2,1 till 3,5 meter. Fråga campingen vad som ryms på tomten innan du köper det djupaste.
 
-## Vad kostar det?
+## Från 5 999 kronor, men ett helt tält kostar mer
 
 Två exempel från samma dag, båda uppblåsbara och 3,9 meter breda:
 
@@ -58,7 +58,7 @@ Två exempel från samma dag, båda uppblåsbara och 3,9 meter breda:
 
 Ett helt förtält kostar mer. Brittiska RAC anger 1 000 till 4 000 pund, och det finns gott om begagnade. Köper du begagnat: res tältet innan du betalar. Titta på dragkedjor, mögel och sömmar, och räkna alla rör.
 
-## Glöm inte vikten
+## Tält, matta och stolar: snabbt 50 kilo
 
 33 kilo tält, 10 kilo matta och några stolar. Det blir snabbt 50 kilo av [lastvikten](/nyborjarskolan/husbilens-vikter). Lägg det tunga lågt och nära hjulen.
 
@@ -83,7 +83,5 @@ Grilla inte i förtältet, även om det regnar. En grill kan släppa ut [dödlig
 ## Försäkringen
 
 Alla husvagnsförsäkringar täcker inte förtältet. [Fråga innan höststormen](/lagar-och-regler/husvagnsforsakring-vad-galler).
-
-Luft eller stång, vad har ni? Och hur många minuter tar det på riktigt?
 
 *Priserna är hämtade den 30 december 2026. Euron är räknad till 11,22 kronor.*

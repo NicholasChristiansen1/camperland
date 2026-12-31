@@ -1,7 +1,7 @@
 ---
-title: "Campingkort – tre kort från 229 till 299 kronor"
+title: "Fel campingkort är bortkastade pengar – så väljer du"
 seoTitle: "Campingkort: Camping Key, ACSI eller First Camp?"
-lead: "Camping Key ger försäkring och rabatter, ACSI billiga nätter i Europa och First Camp fast pris i Norden. Här ser du när varje kort har betalat sig."
+lead: "Camping Key, ACSI eller First Camp? Korten kostar 229 till 299 kronor men är gjorda för helt olika resor. Ett av dem gäller inte alls under högsommaren."
 date: "2027-01-25T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Camping"
@@ -12,9 +12,9 @@ imageAlt: "Camping med husvagnar och husbilar vid en strand"
 imageCredit: "yadav studio / Unsplash"
 ---
 
-Tre kort, tre helt olika idéer. Inget av dem är dyrt, men fel kort är ändå bortkastade pengar. Välj efter **när** du campar, inte efter hur många rabatter som står på listan.
+Tre kort, tre helt olika idéer. Välj efter **när** du campar, inte efter hur många rabatter som står på listan.
 
-## Kort svar
+## Fyra snabba svar
 
 - **Du campar mest i Sverige på sommaren:** Camping Key Europe
 - **Du reser i Europa vår och höst:** CampingCard ACSI
@@ -60,16 +60,14 @@ Ett kort för en enda kedja. Det kostar [299 kronor för 2027](https://en.firstc
 
 **Betalar sig när:** om ordinarie pris är 375 kronor sparar du hundralappen per natt. Då är kortet betalt efter tre nätter.
 
-## Måste man ha campingkort?
+## Ingen lag kräver campingkort
 
-Det finns ingen lag som kräver det. En enskild camping kan däremot ha egna villkor för att checka in. Titta på campingens sida innan du åker, så slipper du köpa kort i luckan klockan nio på kvällen.
+En enskild camping kan däremot ha egna villkor för att checka in. Titta på campingens sida innan du åker, så slipper du köpa kort i luckan klockan nio på kvällen.
 
-## Kan man ha flera?
+## Två kort kan löna sig
 
-Ja. Den som bor i husbilen från april till oktober kan ha nytta av två: ACSI för resan söderut och Camping Key för färjan och försäkringen. Tillsammans kostar de cirka 500 kronor.
+Den som bor i husbilen från april till oktober kan ha nytta av två: ACSI för resan söderut och Camping Key för färjan och försäkringen. Tillsammans kostar de cirka 500 kronor.
 
 Fundera också på om du behöver campingen varje natt. En [ställplats](/nyborjarskolan/stallplats-eller-camping) är ofta billigare, och där behövs sällan något kort.
 
 *Priserna är hämtade den 30 december 2026. Euron är räknad till 11,22 kronor.*
-
-Vilket kort har du, och har det betalat sig?

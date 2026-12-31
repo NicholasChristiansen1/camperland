@@ -1,7 +1,7 @@
 ---
-title: "Begagnad Sunlight – från 449 900 till 969 000"
+title: "Begagnad Sunlight: nio år äldre sparar 300 000 kronor"
 seoTitle: "Begagnad Sunlight husbil: pris på T67, T68, T69 och Cliff"
-lead: "En Sunlight T 68 från 2016 kostar 579 000 kronor. En från 2025 kostar 879 000. Vi har läst alla 19 annonser."
+lead: "Samma modell kostar 579 000 eller 879 000 kronor, beroende på årgång. Vi läste alla 19 annonser och hittade en sexsitsig alkov för samma pengar som en halvintegrerad."
 date: "2027-01-20T11:00:00+01:00"
 section: "kopguider"
 sub: "Köp och val av husbil"
@@ -16,7 +16,7 @@ Sunlight är märket för den som vill ha en vanlig husbil utan krusiduller. Och
 
 I slutet av december låg [19 stycken](https://bilweb.se/sok/sunlight/husbil) på Bilweb.
 
-## Halvintegrerade T, år för år
+## T-modellen år för år: från 449 900 kronor
 
 - **2014:** T58 för 449 900 kronor, 8 200 mil
 - **2015:** fyra bilar för 529 900 till 599 900 kronor
@@ -27,13 +27,13 @@ I slutet av december låg [19 stycken](https://bilweb.se/sok/sunlight/husbil) p�
 - **2023:** T69 för 969 000 kronor, 1 090 mil
 - **2025:** T68 för 879 000 kronor, 550 mil
 
-## Nio år skiljer 300 000
+## Drygt 33 000 per år för en nyare
 
 En T 68 från 2016 mot en från 2025: skillnaden är 300 000 kronor. Det blir drygt 33 000 per år.
 
 Jämförelsen säger inget om vad bilen från 2016 kostade som ny. Men den visar vad du sparar på att välja den äldre. Lägg en del av pengarna på fukttest, däck och service, så är du ändå långt under.
 
-## Plåtis, alkov och helintegrerad
+## Alkoven sticker ut: sex åkplatser för 679 000
 
 - **Cliff 540, 2020:** 629 900 kronor
 - **Cliff 600, 2023:** 699 900 kronor
@@ -41,13 +41,13 @@ Jämförelsen säger inget om vad bilen från 2016 kostade som ny. Men den visar
 - **A68, 2021:** 679 000 kronor, alkov med sex åkplatser
 - **I67S, 2021:** 849 000 kronor, helintegrerad
 
-Alkoven sticker ut. Sex som får åka, våningssäng och 3 675 mil för samma pengar som en halvintegrerad från 2020. [Räkna bältena](/lagar-och-regler/hur-manga-far-aka-i-husbilen) och lastvikten innan du lägger budet.
+Sex som får åka, våningssäng och 3 675 mil för samma pengar som en halvintegrerad från 2020. [Räkna bältena](/lagar-och-regler/hur-manga-far-aka-i-husbilen) och lastvikten innan du lägger budet.
 
-## Titta på milen också
+## 5 800 färre mil kostar hundra tusen
 
 Den som gått längst är en T 67 från 2018 med 9 074 mil. Den kostar 629 900 kronor. En T 68 från samma år med 3 297 mil kostar 729 000.
 
-Hundra tusen för 5 800 färre mil alltså. Åker du 500 mil om året är det mer än tio års semestrar. Är servicen dokumenterad skulle vi fundera på den med många mil.
+Åker du 500 mil om året är det mer än tio års semestrar. Är servicen dokumenterad skulle vi fundera på den med många mil.
 
 ## Fem saker att kontrollera
 

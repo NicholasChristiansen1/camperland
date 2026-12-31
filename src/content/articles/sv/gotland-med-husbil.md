@@ -1,7 +1,7 @@
 ---
-title: "Gotland med husbil – 9 saker att ordna före färjan"
+title: "Gotland med husbil: några meter mot stranden är förbjudet"
 seoTitle: "Gotland med husbil: ställplatser, camping och färja"
-lead: "Ett dygn vid vägen, campingförbud på många badplatser och fem ställplatser på hela listan. Så fungerar ön när du har sängen med dig."
+lead: "Raukar i kvällssol och en väg som slutar vid vattnet. Frestelsen att köra ut på gräset är stor, men där går gränsen. Här är nio saker att ha koll på före och efter färjan."
 date: "2027-01-21T07:00:00+01:00"
 section: "resor"
 sub: "Sverige"
@@ -12,7 +12,7 @@ imageAlt: "Raukar i vattnet på Gotland"
 imageCredit: "Arvid Høidahl / Unsplash"
 ---
 
-Raukar i kvällssol, saffranspannkaka och en väg som nästan alltid slutar vid vattnet. Gotland är gjort för husbil. Men inte för den som tror att det går att ställa sig var som helst.
+Saffranspannkaka, fyrar och korta avstånd till havet. Gotland är gjort för husbil. Men inte för den som tror att det går att ställa sig var som helst.
 
 ## 1. Boka båten nu
 
@@ -20,7 +20,7 @@ Destination Gotland har rörliga priser. [Efterfrågan styr](https://www.destina
 
 Mät husbilen först, med cykelställ. Uppge rätt längd och höjd när du bokar.
 
-## 2. Var i tid
+## 2. Grinden stänger 20 minuter före
 
 Grinden öppnar ungefär en och en halv timme före avgång och [stänger 20 minuter före](https://destinationgotland.se/en/ferry/travel-info/before-crossing). Då ska du redan ha checkat in.
 
@@ -34,7 +34,7 @@ Vibrationerna i fartyget kan utlösa det. Det är ingen rolig resa för hundarna
 
 Har du egen hund med? Den får stanna i bilen eller följa med till husdjursplatserna. De är få och måste bokas i förväg.
 
-## 5. Lär dig ettdygnsregeln
+## 5. Ett dygn vid vägen – aldrig ut i terrängen
 
 Länsstyrelsen har en [särskild broschyr](https://catalog.lansstyrelsen.se/store/30/resource/2017__2) om husbilar på Gotland. Den är från 2017, så kontrollera skyltarna på plats. I korthet:
 
@@ -55,7 +55,7 @@ Mer om vad som gäller i hela landet finns i [guiden om fricamping](/lagar-och-r
 
 Priserna är från en campingsajt och kan vara högre i juli. Kolla med campingen.
 
-## 7. Eller ta en ställplats
+## 7. Ställplatserna är få: kom tidigt
 
 Tyska [Promobil](https://www.promobil.de/touren/gotland-reise-tipps-sehenswuerdigkeiten-natur-und-camping/) har listat fem:
 
@@ -65,13 +65,13 @@ Tyska [Promobil](https://www.promobil.de/touren/gotland-reise-tipps-sehenswuerdi
 - **Katthammarsvik:** 15 platser vid rökeriet, utan el
 - **Visby:** 9 platser på en parkering vid en matbutik
 
-Det är inte många på en hel ö. Kom tidigt på dagen, och ha en camping i reserv.
+Kom tidigt på dagen, och ha en camping i reserv.
 
 ## 8. Ta gratisfärjan till Fårö
 
 Färjan från Fårösund kostar inget. Ta med mat och åk tidigt. Raukarna är finast när bussarna har åkt hem. [Fler gratisfärjor](/resor/gratis-farja-husbil) finns i hela landet.
 
-## 9. Tänk på vägarna
+## 9. Parkera vid stora vägen, cykla sista biten
 
 Räkna inte med att komma fram till allt. Vid flera av de finaste platserna är vägen smal och vändplanen liten. Parkera vid den större vägen och ta cykeln sista biten.
 
@@ -82,5 +82,3 @@ Räkna inte med att komma fram till allt. Vid flera av de finaste platserna är 
 3. **Fårö:** raukar, fyren och bad
 4. **Katthammarsvik och Ljugarn:** rökt fisk och östkust
 5. **Klintehamn:** bastu, sedan tillbaka mot Visby
-
-Vad har vi glömt? Skriv din bästa plats, men kanske inte den allra hemligaste.

@@ -1,7 +1,7 @@
 ---
-title: "Husbilens längd – sex meter är den dyra gränsen"
+title: "Husbil på sex meter: några centimeter fördubblar bropriset"
 seoTitle: "Husbil längd: färja, bro, parkering och körkort"
-lead: "Några centimeter kan fördubbla priset på bron. Så lång får husbilen vara, och de fyra längderna som påverkar plånboken."
+lead: "En plåtis på 5,99 meter med cykelställ är inte längre under sex meter. Det kan märkas på bron, i hamnen och i p-rutan. Här är längderna som påverkar plånboken."
 date: "2027-02-25T07:00:00+01:00"
 section: "nyborjarskolan"
 sub: "Körning"
@@ -14,14 +14,14 @@ imageCredit: "Lucas Miguel / Unsplash"
 
 Säljaren pratar om sängar och kylskåp. Fråga om centimetrarna i stället. Längden bestämmer var du får plats, vad färjan kostar och hur svettig du blir i en fransk by.
 
-## Så långa är de
+## 5,99 meter är ingen slump
 
 Två exempel från samma tillverkare, Carado:
 
 - **Plåtis, CV600:** 5,99 meter
 - **Halvintegrerad, T447:** 7,41 meter
 
-Lägg märke till 5,99. Det är en centimeter under gränsen på både Öresundsbron och Stora Bält.
+Det är en centimeter under gränsen på både Öresundsbron och Stora Bält.
 
 ## Fyra längder som kostar
 
@@ -48,7 +48,7 @@ En plåtis på 5,99 meter med ett cykelställ är alltså inte längre en bil p�
 
 Uppge det måttet när du bokar. Anger du för kort kan du [få betala i hamnen eller nekas att åka med](/resor/farja-med-husbil).
 
-## Får den plats i p-rutan?
+## En vanlig p-ruta är nästan en meter för kort
 
 En vanlig p-ruta är [2,5 gånger 5 meter](https://lawline.se/answers/hur-stor-ska-en-parkeringsplats-vara-). Till och med en kort plåtis är alltså nästan en meter för lång.
 
@@ -56,9 +56,9 @@ Enligt juristerna på [Lawline](https://lawline.se/answers/ska-hela-fordonet-ell
 
 Vårt råd: backa in med överhänget över en gräskant, aldrig över trottoaren eller cykelbanan. I Tyskland får husbilen [inte sticka ut utanför rutan](/lagar-och-regler/sova-gratis-i-tyskland).
 
-## Spelar längden roll för körkortet?
+## Körkortet bryr sig om vikt, inte längd
 
-Nej. Körkortet handlar om **vikt**. Med B får du köra husbil med en totalvikt på högst 3 500 kilo, oavsett om den är 5 eller 8 meter lång. Men en lång husbil väger mer och får därför ofta lasta mindre. Läs mer i [guiden om körkort för husbil](/lagar-och-regler/korkort-for-husbil).
+Med B får du köra husbil med en totalvikt på högst 3 500 kilo, oavsett om den är 5 eller 8 meter lång. Men en lång husbil väger mer och får därför ofta lasta mindre. Läs mer i [guiden om körkort för husbil](/lagar-och-regler/korkort-for-husbil).
 
 ## Vilken längd ska du välja?
 
@@ -73,7 +73,5 @@ Osäker? Hyr en i den längden över en helg. Kör till din vanliga matbutik och
 ## Överhänget, det du glömmer
 
 Det som sticker ut bakom bakhjulen svänger åt andra hållet när du vrider på ratten. Ju längre överhäng, desto större sväng. Håll därför extra avstånd till stolpar och pumpar på macken, och ta svängen lugnt på färjerampen så att bakdelen inte slår i.
-
-Hur lång är din husbil, och har du någon gång önskat att den var kortare?
 
 *Priserna gäller 2027 och är kontrollerade den 30 december 2026.*

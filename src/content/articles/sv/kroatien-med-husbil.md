@@ -1,7 +1,7 @@
 ---
-title: "Kroatien med husbil – nollan du måste känna till"
+title: "Kroatien med tung husbil: ett glas vin kan bli för mycket"
 seoTitle: "Husbil i Kroatien: regler, fart, camping och fricamping"
-lead: "Väger husbilen över 3,5 ton är promillegränsen noll. Fricamping kan kosta tusenlappar. Och en buckla måste du ha papper på."
+lead: "Middag vid hamnen, ett glas vin och tidig avfärd. Väger husbilen över 3,5 ton är gränsen noll promille. Fel nattplats kan dessutom kosta tusenlappar, och en buckla kräver papper."
 date: "2027-02-14T07:00:00+01:00"
 section: "resor"
 sub: "Kroatien"
@@ -35,13 +35,13 @@ Vinet till middagen kan alltså märkas morgonen efter. Vårt råd är noll för
 
 Är du under 24 år är gränserna lägre även i personbil. Siffrorna kommer från [österrikiska ÖAMTC](https://www.oeamtc.at/laenderinfo/kroatien/kroatien-welche-verkehrsregeln-sollte-man-unbedingt-kennen-77650904).
 
-## Fricamping: upp till 400 euro
+## Fel nattplats: upp till 4 500 kronor
 
 Att campa vilt och att sova i husbilen utanför camping är förbjudet. Boten kan bli [upp till 400 euro](https://phototravellers.de/campen-in-kroatien/), cirka 4 500 kronor, enligt den tyska resesajten Phototravellers. Kontrollen är hårdast vid kusten och i nationalparkerna.
 
 Det finns en allvarligare orsak att hålla sig till vägen. Inåt landet, vid Velebit och Zadar, varnar samma sajt för minor från kriget. Följ skyltarna och gå på stigarna.
 
-## Vad kostar campingen?
+## Campingen: 450 kronor i högsäsong
 
 Räkna med omkring 40 euro natten i högsäsong för en husbil, cirka 450 kronor.
 
@@ -54,7 +54,7 @@ Det går att komma undan billigare. Här är från-priser för två vuxna i [Pin
 
 Det är lägsta pris, inte julipris. Maj, juni och september är snällare både mot plånboken och mot den som ska sova i värmen.
 
-## Fick du en buckla? Ring polisen
+## Med buckla kommer du inte ut utan intyg
 
 Alla olyckor ska anmälas till polisen. Har bilen skador på karossen får du bara lämna landet med ett **intyg från polisen**.
 
@@ -83,7 +83,5 @@ Kroatien byter bommar mot kameror. Vad du ska göra före resan står i vår [gu
 2. Ordna vägtullen.
 3. Kolla att du har [rätt munstycke för gasolen](/resor/gasol-utomlands).
 4. Boka första natten om du åker i juli eller augusti.
-
-Istrien, öarna eller Dalmatien: vart skulle du köra först?
 
 *Uppgifterna är hämtade den 30 december 2026. Euron är räknad till 11,22 kronor.*

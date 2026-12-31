@@ -1,7 +1,7 @@
 ---
-title: "Inget vatten i kranen? – lyssna på pumpen"
+title: "Inget vatten i husvagnen: pumpens ljud avslöjar felet"
 seoTitle: "Vattenpumpen i husvagnen fungerar inte: så felsöker du"
-lead: "Tyst, surrande eller hackande. Ljudet från vattenpumpen berättar var felet sitter, och flera av felen kan du lösa själv."
+lead: "Kaffet är uppmätt, du vrider på kranen och inget händer. Tyst, surrande eller hackande pump betyder olika fel. Flera av dem löser du själv, utan verkstad."
 date: "2027-02-18T07:00:00+01:00"
 section: "gor-det-sjalv"
 sub: "Vatten och avlopp"
@@ -12,26 +12,26 @@ imageAlt: "Diskho och gasspis i en campingbil i motljus"
 imageCredit: "Silvan Schuppisser / Unsplash"
 ---
 
-Kaffet är uppmätt, du vrider på kranen och inget händer. Innan du ringer verkstaden: öppna kranen igen och lyssna. Guiden gäller både husvagn och husbil.
+Innan du ringer verkstaden: öppna kranen igen och lyssna. Guiden gäller både husvagn och husbil.
 
-## Vad hör du?
+## Fyra tecken, fyra fel
 
 - **Ingenting:** pumpen får troligen ingen ström. Börja med steg 1.
 - **Pumpen går men inget vatten kommer:** troligen slut i tanken, eller luft och läckor. Gå till steg 3.
 - **Bara en kran är död:** felet sitter i den kranen. Gå till steg 4.
 - **Pumpen hackar eller stannar aldrig:** ofta tryckvakten. Gå till steg 5.
 
-## Steg 1: Säkringen
+## Steg 1: Byt säkringen, men aldrig till en större
 
 Leta upp säkringen till vattenpumpen. Ritningen finns i instruktionsboken eller vid elcentralen. Är den trasig byter du till en ny med **samma ampere**, aldrig en större. Går den nya direkt är det kortslutning eller en pump som har kärvat. Då är det dags för verkstad.
 
-## Steg 2: Knappen
+## Steg 2: Knappen som är lätt att stöta till
 
 Många har en huvudströmbrytare för pumpen på panelen. Den är lätt att stöta till. Slå på den och [lyssna efter pumpen](https://helpcenter.buerstner.com/hc/en-gb/articles/30061073985565-Water-supply-or-pump-fault), råder tillverkaren Bürstner.
 
 Kolla också batteriet. Pumpen går på 12 volt, och ett trött batteri ger en trött pump.
 
-## Steg 3: Vattnet
+## Steg 3: Är tanken tom ska pumpen av
 
 Titta i tanken, lita inte på mätaren. **Stäng av pumpen direkt om det är tomt.** Den kan bli överhettad av för lite vatten, och då kan den behöva bytas.
 
@@ -43,13 +43,13 @@ Finns det vatten? Följ slangen från tanken och känn efter:
 
 Den sista är en klassiker på våren.
 
-## Steg 4: Kranen
+## Steg 4: En enda död kran är sällan pumpens fel
 
 I många husvagnar sitter det en liten **mikrobrytare** i varje kran. När du lyfter spaken säger den åt pumpen att starta.
 
 Fungerar vattnet i köket men inte på toaletten? Då är pumpen frisk, och mikrobrytaren i den tysta kranen är troligen trasig. Den går att byta utan att byta pump.
 
-## Steg 5: Tryckvakten
+## Steg 5: Hackar den är det ofta tryckvakten
 
 Andra vagnar har en **tryckvakt**. Den känner att trycket sjunker och startar pumpen. Är den fel inställd kan det märkas på tre sätt, [skriver brittiska Practical Caravan](https://www.pressreader.com/uk/practical-caravan/20210902/281655373163247):
 
@@ -71,9 +71,9 @@ Tryckvakten är känslig för spänningen. Därför kan den börja krångla när
 
 Det kan krävas ett par försök. Att varmvattnet dröjer upp till tio sekunder är normalt. Har du ett annat märke: följ dess instruktion.
 
-## Ska du köpa ny pump?
+## Skriv av tre saker innan du köper ny
 
-Skriv av tre saker från den gamla innan du beställer:
+Titta på den gamla pumpen före beställningen:
 
 - **Typ:** ligger den nere i tanken eller sitter den på slangen utanför?
 - **Spänning:** 12 volt är det vanliga. En pump för 230 volt passar inte på samma kablar.
@@ -87,5 +87,3 @@ Ta en bild på pumpen och märkplåten. Då slipper du åka till butiken två g�
 - Slå av den när du kör och när du lämnar vagnen.
 - Töm hela systemet före frosten.
 - [Rengör vattentanken](/gor-det-sjalv/rengora-farskvattentank) varje vår, så slipper pumpen skräp.
-
-Vad var felet när ditt vatten tog slut? Den enklaste lösningen vinner.

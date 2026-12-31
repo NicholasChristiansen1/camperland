@@ -1,7 +1,7 @@
 ---
-title: "Husbil på tomten – 4,5 meter från grannen gäller"
+title: "Din egen husvagn kan kräva bygglov – på din egen tomt"
 seoTitle: "Husbil eller husvagn på tomten: när krävs bygglov?"
-lead: "Två får stå över vintern utan bygglov. Men flyttar någon in, eller står vagnen kvar år efter år, kan den räknas som ett hus."
+lead: "Husvagnen har stått vid staketet i flera år och grannen suckar. Två får stå över vintern utan bygglov. Men avståndet till gränsen, tiden och den som flyttar in kan ändra allt."
 date: "2027-01-20T07:00:00+01:00"
 section: "lagar"
 sub: "Parkering"
@@ -16,7 +16,7 @@ Grannens husvagn har stått mot staketet sedan 2019. Den är grön på ena sidan
 
 Kanske inte. Det beror på var den står, hur länge och vad den används till.
 
-## Det här får du göra utan bygglov
+## Två får stå – om du följer fem villkor
 
 Så här beskriver [Vara kommun](https://www.varanet.se/byggamiljoochinfrastruktur/bygganyttandraellerriva/vadskadubygga/upplag.1657.html), som uppdaterade sin sida i oktober 2026, reglerna:
 
@@ -40,7 +40,7 @@ En husvagn som står på samma plats längre än en normal säsong och används 
 
 Att någon i familjen sover i den under en sommarhelg är alltså en sak. Att sonen flyttar in till hösten är en annan.
 
-## Reglerna ändrades nyligen
+## Nya regler sedan december 2025: ring innan du gjuter
 
 Den 1 december 2025 kom nya bygglovsregler, och alla kommuner har inte hunnit uppdatera sina sidor. Dessutom kan detaljplanen för just ditt område säga något annat. Det gäller också kulturhistoriskt värdefulla områden och tomter nära vatten, där strandskyddet spelar in.
 
@@ -71,5 +71,3 @@ Där är det trafikreglerna som styr, inte bygglovet. I tättbebyggt område få
 - Ställ den så att du når dörren, batteriet och gasolskåpet.
 
 Resten finns i [guiden om vinterförvaring](/gor-det-sjalv/vinterforvaring-steg-for-steg).
-
-Hur länge har din stått på samma plats?
