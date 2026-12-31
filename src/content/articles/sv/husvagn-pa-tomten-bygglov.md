@@ -1,7 +1,7 @@
 ---
-title: "Din egen husvagn kan kräva bygglov – på din egen tomt"
+title: "Din egen husbil kan kräva bygglov – på din egen tomt"
 seoTitle: "Husbil eller husvagn på tomten: när krävs bygglov?"
-lead: "Husvagnen har stått vid staketet i flera år och grannen suckar. Två får stå över vintern utan bygglov. Men avståndet till gränsen, tiden och den som flyttar in kan ändra allt."
+lead: "Husbilen har stått vid staketet i flera år och grannen suckar. Två får stå över vintern utan bygglov. Men avståndet till gränsen, tiden och den som flyttar in kan ändra allt."
 date: "2027-01-20T07:00:00+01:00"
 section: "lagar"
 sub: "Parkering"
