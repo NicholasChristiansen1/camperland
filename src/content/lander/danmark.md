@@ -1,9 +1,9 @@
 ---
 land: "Danmark"
-title: "Husbil i Danmark: broar, fart och var du får sova"
+title: "Husbil i Danmark: du får sova, men bordet ska vara inne"
 seoTitle: "Husbil i Danmark 2027: regler, hastighet och broar"
-lead: "Du får sova på en vanlig parkering, men bordet ska stanna inne. Här är broarnas priser, farten och reglerna som skiljer sig från Sverige."
-kortsvar: "I Danmark får du sova en natt i husbilen på en vanlig parkering om ingen skylt förbjuder det, men du får inte ställa upp bord eller markis. En husbil över 3,5 ton får köra högst 80 på motorvägen, en lättare upp till 130. Motorvägarna är gratis, men Öresundsbron och Stora Bält kostar."
+lead: "Samma bro kan kosta 550 eller 1 410 kronor, och på motorvägen får den tunga husbilen som regel bara köra 80. Här är reglerna och priserna, sorterade efter vad du kör."
+kortsvar: "I Danmark får du i regel sova en natt i husbilen på en vanlig parkering, om ingen skylt förbjuder det. Bord och markis kräver tillstånd. En husbil över 3,5 ton får köra högst 80 på motorvägen, en lättare upp till 130. Motorvägarna är gratis, men Öresundsbron och Stora Bält kostar."
 publicerad: "2027-01-01T12:00:00+01:00"
 kontrollerad: "2027-01-01T12:00:00+01:00"
 ordning: 2
@@ -26,7 +26,7 @@ ekipage:
     - { vad: "Vind", text: "Stora Bält stoppar lätta husvagnar redan vid 15 meter per sekund." }
 skillnad:
   - { vad: "Promillegräns", hemma: "0,2", dar: "0,5, men 0,2 de tre första åren med körkort" }
-  - { vad: "Husbil över 3,5 ton på motorväg", hemma: "Följer skylten", dar: "80" }
+  - { vad: "Husbil över 3,5 ton på motorväg", hemma: "Följer skylten", dar: "80, eller 100 med danskt intyg" }
   - { vad: "Husbil upp till 3,5 ton på motorväg", hemma: "Högst 120", dar: "Högst 130" }
   - { vad: "Sova i naturen", hemma: "Ofta längs vägen, inte i terrängen", dar: "Inte i skog, park eller på strand" }
   - { vad: "Tidsbegränsad parkering", hemma: "Skylten visar vad som gäller", dar: "P-skiva krävs" }
@@ -85,7 +85,7 @@ Den som kör mer än dubbelt så fort som tillåtet, i över 100, kan [bli av me
 
 Där parkeringen är tidsbegränsad ska du [använda p-skiva](https://www.visitdenmark.com/denmark/plan-your-trip/plan-your-trip-faq). Ställ den på [slutet av den kvart](https://fdm.dk/guides/regler/parkering-paa-offentligt-omraade) då du parkerade, och håll tio meter till korsningen.
 
-Köpenhamn, Frederiksberg, Århus, Odense och Ålborg har [miljözoner](https://miljoezoner.dk/en/vehicles-included). En dieselbil ska ha partikelfilter eller klara minst Euro 5. Är husbilen från före 2011 kan du behöva [anmäla den](https://www.retsinformation.dk/eli/lta/2023/1066/pdf) senast samma dag. Boten är cirka 2 300 kronor (1 500 danska).
+Köpenhamn, Frederiksberg, Århus, Odense och Ålborg har [miljözoner](https://miljoezoner.dk/en/vehicles-included). En dieselbil ska ha partikelfilter eller klara minst Euro 5. Är husbilen från före 2011 kan du behöva [anmäla den](https://www.retsinformation.dk/eli/lta/2023/1066/pdf) senast samma dag. Boten är cirka 2 300 kronor (1 500 danska). Fordon över 30 år är undantagna.
 
 ## Broarna när det blåser
 

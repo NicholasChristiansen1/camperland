@@ -1,8 +1,8 @@
 ---
 land: "Norge"
-title: "Husbil i Norge: regler, vägtull och var du får sova"
+title: "Husbil i Norge: vägtull utan bom och böter som svider"
 seoTitle: "Husbil i Norge 2027: regler, vägtull och hastighet"
-lead: "Fjällvägar, färjor och vägtullar utan bom. Här är reglerna och priserna du behöver innan du kör över gränsen, sorterade efter vad du kör."
+lead: "Ingen bom stoppar dig, men kameran läser skylten. Och mobilen i handen kan kosta cirka 11 400 kronor. Här är reglerna och priserna, sorterade efter vad du kör."
 kortsvar: "I Norge får du ofta sova i husbilen där det är tillåtet att parkera, om ingen skylt säger nej. Håll minst 150 meter till hus och kör aldrig ut i terrängen. Vägtullen läses av med kamera. Registrera bilen hos Epass24 före resan. Väger husbilen över 3,5 ton behöver du avtal och bombricka för att betala personbilspris."
 publicerad: "2027-01-01T12:00:00+01:00"
 kontrollerad: "2027-01-01T12:00:00+01:00"
