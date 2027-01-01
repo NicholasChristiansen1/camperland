@@ -9,7 +9,7 @@ sub: "Återkallelser"
 source: "EU Safety Gate, bland annat SR/02125/26 och SR/02145/26, via RecallRecall, Car-Recalls och InfoCons, samt promobil, CamperStyle och OpenVan.camp"
 sourceUrl: "https://car-recalls.eu/motorhomes-and-camper-vans-recalls-30-26/"
 translationKey: "isofix-aterkallelse-husbil"
-draft: true
+draft: false
 image: "/bilder/isofix-aterkallelse-husbil.jpg"
 imageAlt: "Tom barnstol i baksätet på en bil"
 imageCredit: "Erik Mclean / Unsplash"
