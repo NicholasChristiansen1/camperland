@@ -14,9 +14,11 @@ import Vagavgift from '../components/verktyg/Vagavgift.astro';
 import Quiz from '../components/verktyg/Quiz.astro';
 import { splitBody } from '../lib/brodtext';
 import '../styles/verktyg.css';
+import '../styles/land.css';
+import { getLander, landPath } from '../lib/lander';
 import { site } from '../site.config';
 import { organisation } from '../lib/avsandare';
-import { getArticles, relatedTo, articlePath, fmtDate, langOf, type Article } from '../lib/articles';
+import { getArticles, relatedTo, articlePath, fmtDate, langOf, slugOf, type Article } from '../lib/articles';
 import { getCollection } from 'astro:content';
 import { sections, t, type SectionKey } from '../i18n/config';
 interface Props { article: Article }
@@ -33,6 +35,7 @@ const related = near.filter((a) => a !== tips).slice(0, 4);
 const more = all.filter((a) => a.id !== article.id && a !== tips && !related.includes(a)).slice(0, 12);
 const tools = { lastvikt: Lastvikt, slap: Slap, skatt: Skatt, vagavgift: Vagavgift, quiz: Quiz };
 const Tool = d.verktyg && tools[d.verktyg];
+const land = lang === 'sv' ? (await getLander()).find((l) => l.data.artiklar.includes(slugOf(article))) : undefined;
 const url = new URL(articlePath(article), Astro.site).toString();
 const alternates = d.translationKey
   ? (await getCollection('articles', (a) => a.data.translationKey === d.translationKey && !a.data.draft && a.data.date <= new Date()))
@@ -81,6 +84,7 @@ import '../styles/reportage.css';
         )) : <div class="body"><Content /></div>}
         {Tool && !parts.some((p) => p.kind === 'verktyg') && <Tool />}
         {d.source && <p class="meta" style="border:0">{t(lang, 'article.source')}: {d.sourceUrl ? <a href={d.sourceUrl} rel="nofollow noopener">{d.source}</a> : d.source}</p>}
+        {land && <p class="till-land"><a href={landPath(land)}><strong>Husbil i {land.data.land}</strong> Alla regler och priser på en sida</a></p>}
         {related.length > 0 && <nav class="next" aria-label={t(lang, 'article.next')}><CardGrid lang={lang} items={related} title={t(lang, 'article.next')} /></nav>}
         <a class="share" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">{t(lang, 'article.share')}</a>
         {lang === 'sv' && site.facebook && (

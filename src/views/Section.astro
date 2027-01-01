@@ -4,6 +4,7 @@ import Feed from '../components/Feed.astro';
 import Sidebar from '../components/Sidebar.astro';
 import AdSlot from '../components/AdSlot.astro';
 import ReportageList from '../components/ReportageList.astro';
+import LandLista from '../components/LandLista.astro';
 import { getArticles } from '../lib/articles';
 import { sections, sectionIntro, sectionSeo, t, type Lang, type SectionKey } from '../i18n/config';
 interface Props { lang: Lang; section: SectionKey }
@@ -23,6 +24,7 @@ const intro = sectionIntro[section]?.[lang];
         {def.subs && <div class="subs">{def.subs[lang].map((s) => <span>{s}</span>)}</div>}
       </div>
       {intro && <p class="section-intro">{intro}</p>}
+      {section === 'resor' && lang === 'sv' && <LandLista />}
       {!items.length ? <p>{t(lang, 'empty.section')}</p>
         : section === 'reportage' ? <ReportageList lang={lang} items={items} />
         : <Feed lang={lang} items={items} showSection={false} />}

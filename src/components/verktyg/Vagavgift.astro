@@ -2,6 +2,9 @@
 // Räknar ihop broar, vinjetter och vägavgifter. Priserna ligger i src/lib/vagavgifter.ts. Inget sparas.
 import { KONTROLLERAD, PRISAR } from '../../lib/vagavgifter';
 import { site } from '../../site.config';
+// forval: vilka broar och länder som är ikryssade från början (landssidorna väljer egna)
+interface Props { forval?: string[] }
+const { forval = ['oresund', 'storabalt', 'tyskland', 'osterrike'] } = Astro.props;
 const fel = `mailto:${site.emails.redaktion}?subject=${encodeURIComponent('Vägavgiftsräknaren visar fel')}&body=${encodeURIComponent('Min resa och husbil:\n\nRäknaren visar:\n\nRätt pris är (gärna med länk):\n')}`;
 ---
 <section class="vt va" data-vagavgift aria-label="Räkna ut vägavgifterna">
@@ -15,12 +18,12 @@ const fel = `mailto:${site.emails.redaktion}?subject=${encodeURIComponent('Väga
   </div>
   <fieldset class="va-val">
     <legend>Du kör genom</legend>
-    <label><input type="checkbox" data-f="oresund" checked /> Öresundsbron</label>
-    <label><input type="checkbox" data-f="storabalt" checked /> Stora Bält</label>
-    <label><input type="checkbox" data-f="tyskland" checked /> Tyskland</label>
-    <label><input type="checkbox" data-f="osterrike" checked /> Österrike</label>
-    <label><input type="checkbox" data-f="schweiz" /> Schweiz</label>
-    <label><input type="checkbox" data-f="norge" /> Norge</label>
+    <label><input type="checkbox" data-f="oresund" checked={forval.includes('oresund')} /> Öresundsbron</label>
+    <label><input type="checkbox" data-f="storabalt" checked={forval.includes('storabalt')} /> Stora Bält</label>
+    <label><input type="checkbox" data-f="tyskland" checked={forval.includes('tyskland')} /> Tyskland</label>
+    <label><input type="checkbox" data-f="osterrike" checked={forval.includes('osterrike')} /> Österrike</label>
+    <label><input type="checkbox" data-f="schweiz" checked={forval.includes('schweiz')} /> Schweiz</label>
+    <label><input type="checkbox" data-f="norge" checked={forval.includes('norge')} /> Norge</label>
   </fieldset>
   <div class="vt-rad va-bred">
     <label data-visa="bro">Avtal på broarna <select data-f="avtal"><option value="nej">Nej, betalar på plats</option><option value="ja">Ja</option></select></label>

@@ -75,4 +75,31 @@ const articles = defineCollection({
   }),
 });
 
-export const collections = { articles };
+// Landssidor (/resor/<land>): en fil per land i src/content/lander. Samlar reglerna och länkar till artiklarna.
+// Priser och regler ses över varje nyår och inför sommaren; ändra då även kontrollerad.
+const rad = z.object({ vad: z.string(), text: z.string() });
+const lander = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/lander' }),
+  schema: z.object({
+    land: z.string(),
+    title: z.string().max(60),
+    seoTitle: z.string().max(60),
+    lead: z.string(),
+    kortsvar: z.string().max(420),
+    publicerad: z.coerce.date(),
+    kontrollerad: z.coerce.date(),
+    ordning: z.number(),
+    image: z.string().min(1), imageAlt: z.string().min(1), imageCredit: z.string().min(1),
+    // Vad som skiljer sig från Sverige: fråga, svenska svaret, landets svar
+    skillnad: z.array(z.object({ vad: z.string(), hemma: z.string(), dar: z.string() })),
+    // Reglerna för läsarens eget fordon
+    ekipage: z.object({ latt: z.array(rad), tung: z.array(rad), husvagn: z.array(rad) }),
+    // Artiklar om landet (slug), viktigast först. Visas när de är publicerade.
+    artiklar: z.array(z.string()),
+    // Broar och länder som är ikryssade i vägavgiftsräknaren. Visas vid <!--verktyg-->.
+    raknare: z.array(z.enum(['oresund', 'storabalt', 'tyskland', 'osterrike', 'schweiz', 'norge'])).optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { articles, lander };
