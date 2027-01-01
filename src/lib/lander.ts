@@ -10,8 +10,11 @@ export async function getLander() {
 }
 
 // Länkar till artiklar som inte är publicerade än blir vanlig text, så att ingen hamnar på en tom sida.
+// Är länken en egen mening ("Så planerar du.") tas hela meningen bort.
 export function utanDodaLankar(html: string, live: Article[], lander: Land[]) {
   const finns = new Set([...live.map(articlePath), ...lander.map(landPath)]);
-  return html.replace(/<a href="(\/[^"#]*)(#[^"]*)?"[^>]*>([\s\S]*?)<\/a>/g, (hel, vag, _ankare, text) =>
-    vag.split('/').length < 3 || finns.has(vag) ? hel : text);
+  const ok = (vag: string) => vag.split('/').length < 3 || finns.has(vag);
+  return html
+    .replace(/(?<=[.!?]) <a href="(\/[^"#]*)(?:#[^"]*)?"[^>]*>[^<]*<\/a>\./g, (hel, vag) => (ok(vag) ? hel : ''))
+    .replace(/<a href="(\/[^"#]*)(?:#[^"]*)?"[^>]*>([\s\S]*?)<\/a>/g, (hel, vag, text) => (ok(vag) ? hel : text));
 }

@@ -90,8 +90,8 @@ const lander = defineCollection({
     kontrollerad: z.coerce.date(),
     ordning: z.number(),
     image: z.string().min(1), imageAlt: z.string().min(1), imageCredit: z.string().min(1),
-    // Vad som skiljer sig från Sverige: fråga, svenska svaret, landets svar
-    skillnad: z.array(z.object({ vad: z.string(), hemma: z.string(), dar: z.string() })),
+    // Vad som skiljer sig från Sverige: fråga, svenska svaret, landets svar (utelämnas för Sverige)
+    skillnad: z.array(z.object({ vad: z.string(), hemma: z.string(), dar: z.string() })).optional(),
     // Reglerna för läsarens eget fordon
     ekipage: z.object({ latt: z.array(rad), tung: z.array(rad), husvagn: z.array(rad) }),
     // Artiklar om landet (slug), viktigast först. Visas när de är publicerade.

@@ -63,13 +63,13 @@ const jsonLd = {
           {val.map((v) => <dl data-e={v.id}>{v.rader.map((r) => <div><dt>{r.vad}</dt><dd>{tal(r.text)}</dd></div>)}</dl>)}
         </section>
 
-        <div class="body">
+        {d.skillnad && <div class="body">
           <h2 id="skillnad">Jämfört med hemma</h2>
           <table>
             <thead><tr><th></th><th>Sverige</th><th>{d.land}</th></tr></thead>
             <tbody>{d.skillnad.map((r) => <tr><td><strong>{r.vad}</strong></td><td>{r.hemma}</td><td>{tal(r.dar)}</td></tr>)}</tbody>
           </table>
-        </div>
+        </div>}
 
         <nav class="hoppa" aria-label="På den här sidan">
           <strong>Hoppa till</strong>
