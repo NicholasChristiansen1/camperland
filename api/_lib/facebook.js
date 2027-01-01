@@ -40,6 +40,7 @@ const MANUELLT_DELADE = [
   'https://camperland.se/nyborjarskolan/hund-i-husbilen',
   'https://camperland.se/resor/tyskland-pristak-diesel-2027',
   'https://camperland.se/kopguider/kopa-husbil-i-tyskland',
+  'https://camperland.se/lagar-och-regler/besiktiga-husbilen',
   // 6 januari: högst tre delningar.
   'https://camperland.se/resor/gasol-utomlands',
   'https://camperland.se/lagar-och-regler/miljozoner-husbil-europa',

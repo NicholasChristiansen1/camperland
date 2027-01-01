@@ -2,7 +2,7 @@
 title: "Barnstolen kan lossna i en krock – tolv husbilsmärken återkallar"
 seoTitle: "Isofix i husbil återkallas: märken och modeller"
 lead: "Du klickar fast barnstolen och hör att den låser. Men i vissa husbilar kan svetsen i själva fästet brista vid en krock. Hymer, Knaus, Adria och Dethleffs finns på listan."
-kortsvar: "Minst tolv husbilsmärken återkallar bilar där en svets i isofixfästet kan brista vid en krock. Uppgivna byggår är 2017–2026. Använd inte isofixfästet förrän en verkstad har kontrollerat det. Husbilen får köras, och en barnstol som är godkänd för bilbälte kan användas under tiden. Chassinumret avgör om just din bil berörs."
+kortsvar: "Minst tolv husbilsmärken återkallar bilar där en svets i isofixfästet kan brista vid en krock. Uppgivna byggår är 2017–2026. Använd inte isofixfästet förrän en verkstad har kontrollerat det. Husbilen får köras, och en barnstol som är godkänd för bilbälte kan användas under tiden, om husbilens instruktionsbok tillåter det. Chassinumret avgör om just din bil berörs."
 date: "2027-01-05T17:00:00+01:00"
 section: "nyheter"
 sub: "Återkallelser"
@@ -17,7 +17,7 @@ imageCredit: "Erik Mclean / Unsplash"
 
 Felet sitter inte i barnstolen. Det sitter i bilen, i svetsen på den bygel som isofixstolen klickas fast i.
 
-Går den av i en krock kan stolen lossna med barnet i. Så beskrivs risken i [varningarna i EU:s system Safety Gate](https://recallrecall.com/r/safety-gate/SR-02125-26).
+Går den av i en krock kan barnstolen lossna från bilen. Så beskrivs risken i [varningarna i EU:s system Safety Gate](https://car-recalls.eu/motorhomes-and-camper-vans-recalls-30-26/).
 
 Inga olyckor eller skador på grund av felet är kända, [enligt tyska CamperStyle](https://camperstyle.de/neuer-isofix-rueckruf-jetzt-auch-robeta-wohnmobile-von-mangel-bei-kindersitzhalterungen-betroffen-424088/).
 
@@ -38,7 +38,7 @@ Förklaringen är att flera märken köper sina fästen från samma leverantör,
 | Elios | Van |
 | Etrusco | Flera i serierna A, I, T och V |
 | Hymer | Ayers Rock, BMC, BML, Exsis, Free, Free S, Grand Canyon, Grand Canyon S, ML-T, Yellowstone, Yosemite |
-| Knaus | [Van TI, Sky TI, Sun TI, L!ve, Box Time med flera](https://infocons.ro/alerta-infocons-protectia-consumatorilor-knaus-camioneta-camper/) |
+| Knaus | [Van TI, Sky TI, Sun TI, L!ve, Box Time](https://infocons.ro/alerta-infocons-protectia-consumatorilor-knaus-camioneta-camper/), BoxLife, Tourer Van med flera |
 | Laika | Kreos, Kosmo |
 | LMC | Tourer Lift, Roadsurfer H 634 |
 | Robeta | Flera, även under namnet Womondo |
@@ -54,7 +54,7 @@ Hur många av bilarna som finns i Sverige har vi inte hittat någon uppgift om.
 
 Husbilen får användas som vanligt. Det är isofixfästet du ska låta bli tills det är kontrollerat.
 
-Under tiden finns en väg runt problemet. Är barnstolen godkänd för montering med bilbälte kan den sättas fast så, enligt stolstillverkarens anvisning. En stol som bara är gjord för isofix får inte fästas på något annat sätt.
+Under tiden finns en väg runt problemet. Är barnstolen godkänd för montering med bilbälte kan den sättas fast så, om både stolens och husbilens instruktionsbok tillåter det på platsen. En stol som bara är gjord för isofix får inte fästas på något annat sätt.
 
 ## Ring handlaren före nästa resa
 
