@@ -2,7 +2,7 @@
 title: "Ställplats för 310 kronor: campingägare anmäler kommunen"
 seoTitle: "Kommunala ställplatser: ny lag 2027 skärper kraven"
 lead: "En campingägare i Lysekil anser att kommunens billiga ställplatser är olagliga. Från nyår skärps kraven på alla kommuner, och ingen vet än vad som händer med priset."
-date: "2027-01-01T07:00:00+01:00"
+date: "2027-01-01T11:00:00+01:00"
 section: "nyheter"
 sub: "Ställplatser"
 source: "Konkurrensverket, riksdagen, Bohusläningen"
