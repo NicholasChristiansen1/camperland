@@ -67,7 +67,7 @@ Promillegränsen är [0,2](https://polisen.se/lagar-och-regler/trafik-och-fordon
 
 ## Tullar och broar
 
-Motorvägarna är gratis. Det här kostar:
+Motorvägarna är gratis. Öresundsbron har egna priser, och dem hittar du på [sidan om Danmark](/resor/danmark). Inne i landet kostar det här:
 
 | Var | Personbil |
 | --- | --- |
@@ -90,7 +90,7 @@ Trängselskatten gäller normalt inte på kvällar, nätter och helger. I Göteb
 
 Under 2025 hände [drygt 73 300 olyckor med klövvilt](https://www.naturvardsverket.se/om-oss/aktuellt/nyheter-och-pressmeddelanden/2026/februari/trafikolyckor-med-klovvilt-kvar-pa-hoga-nivaer/). Risken är störst i [gryning och skymning](https://www.trafikverket.se/viltolyckor).
 
-Kör du på ett djur ska du ringa 112, även om det sprang vidare. [Så gör du steg för steg](/lagar-och-regler/viltolycka-husbil).
+Kör du på ett större djur, till exempel älg, rådjur eller vildsvin, ska du ringa 112. Det gäller även om djuret sprang vidare. [Så gör du steg för steg](/lagar-och-regler/viltolycka-husbil).
 
 ## Före avfärd
 
