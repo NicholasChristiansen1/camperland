@@ -1,0 +1,22 @@
+---
+// Ingångar till landssidorna. Visas överst på vinjetten Resor och längst ned på landssidorna.
+import Bild from './Bild.astro';
+import { getLander, landPath } from '../lib/lander';
+import '../styles/land.css';
+interface Props { utom?: string }
+const list = (await getLander()).filter((l) => l.id !== Astro.props.utom);
+---
+{list.length > 0 && (
+  <nav class="lander" aria-label="Land för land">
+    <h2>{Astro.props.utom ? 'Fler länder' : 'Land för land'}</h2>
+    <div>
+      {list.map((l) => (
+        <a href={landPath(l)}>
+          <Bild src={l.data.image} alt="" sizes="(max-width: 600px) 50vw, 240px" />
+          <strong>{l.data.land}</strong>
+          <small>Regler, priser och var du får sova</small>
+        </a>
+      ))}
+    </div>
+  </nav>
+)}

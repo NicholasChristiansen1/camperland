@@ -1,0 +1,94 @@
+---
+// Landssida: allt om husbil i ett land på en sida. Innehållet ligger i src/content/lander/<land>.md.
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Sidebar from '../components/Sidebar.astro';
+import AdSlot from '../components/AdSlot.astro';
+import Newsletter from '../components/Newsletter.astro';
+import CardGrid from '../components/CardGrid.astro';
+import LandLista from '../components/LandLista.astro';
+import Bild from '../components/Bild.astro';
+import Vagavgift from '../components/verktyg/Vagavgift.astro';
+import '../styles/verktyg.css';
+import '../styles/land.css';
+import { site } from '../site.config';
+import { organisation } from '../lib/avsandare';
+import { getArticles, slugOf } from '../lib/articles';
+import { getLander, landPath, utanDodaLankar, type Land } from '../lib/lander';
+interface Props { land: Land }
+const { land } = Astro.props;
+const d = land.data;
+const all = await getArticles('sv');
+const lander = await getLander();
+const { headings } = await render(land);
+const rubriker = headings.filter((h) => h.depth === 2);
+// Hårt mellanslag i tusental, så att "11 400" inte bryts på två rader i mobilen.
+const tal = (s: string) => s.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0');
+const [fore, efter] = tal(utanDodaLankar(land.rendered?.html ?? '', all, lander)).split(/<!--\s*verktyg\s*-->/);
+const artiklar = d.artiklar.map((s) => all.find((a) => slugOf(a) === s)).filter((a) => a !== undefined);
+const datum = new Intl.DateTimeFormat('sv-SE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Stockholm' }).format(d.kontrollerad);
+const url = new URL(landPath(land), Astro.site).toString();
+const val = [
+  { id: 'latt', namn: 'Husbil, högst 3,5 ton', rader: d.ekipage.latt },
+  { id: 'tung', namn: 'Husbil, över 3,5 ton', rader: d.ekipage.tung },
+  { id: 'husvagn', namn: 'Bil med husvagn', rader: d.ekipage.husvagn },
+];
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.lead, abstract: d.kortsvar,
+  datePublished: d.publicerad.toISOString(), dateModified: d.kontrollerad.toISOString(), author: organisation, publisher: organisation,
+  image: [new URL(d.image, Astro.site).toString()], mainEntityOfPage: url, inLanguage: 'sv', about: { '@type': 'Country', name: d.land },
+};
+---
+<Base lang="sv" title={d.title} seoTitle={d.seoTitle} description={d.lead} current="resor" image={d.image} type="article">
+  <AdSlot pos="top" lang="sv" />
+  <div class="grid">
+    <div>
+      <article class="article land">
+        <span class="kicker"><a href="/resor">Resor</a> · {d.land}</span>
+        <h1>{d.title}</h1>
+        <p class="lead">{d.lead}</p>
+        <div class="meta">Camperlands redaktion · Regler och priser kontrollerade {datum}</div>
+        <p class="kortsvar"><strong>Kort svar:</strong> {d.kortsvar}</p>
+        <figure>
+          <Bild src={d.image} alt={d.imageAlt} sizes="(max-width: 900px) 100vw, 780px" eager />
+          <figcaption>Foto: {d.imageCredit}</figcaption>
+        </figure>
+
+        <section class="ekipage" aria-labelledby="ditt-ekipage">
+          <h2 id="ditt-ekipage">Vad kör du?</h2>
+          <fieldset>
+            <legend class="dold">Välj ditt ekipage</legend>
+            {val.map((v, i) => <label><input type="radio" name="ekipage" value={v.id} checked={i === 0} /><span>{v.namn}</span></label>)}
+          </fieldset>
+          {val.map((v) => <dl data-e={v.id}>{v.rader.map((r) => <div><dt>{r.vad}</dt><dd>{tal(r.text)}</dd></div>)}</dl>)}
+        </section>
+
+        {d.skillnad && <div class="body">
+          <h2 id="skillnad">Jämfört med hemma</h2>
+          <table>
+            <thead><tr><th></th><th>Sverige</th><th>{d.land}</th></tr></thead>
+            <tbody>{d.skillnad.map((r) => <tr><td><strong>{r.vad}</strong></td><td>{r.hemma}</td><td>{tal(r.dar)}</td></tr>)}</tbody>
+          </table>
+        </div>}
+
+        <nav class="hoppa" aria-label="På den här sidan">
+          <strong>Hoppa till</strong>
+          {rubriker.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
+        </nav>
+
+        <div class="body" set:html={fore} />
+        {d.raknare && <Vagavgift forval={d.raknare} />}
+        {efter && <div class="body" set:html={efter} />}
+
+        <p class="notice">Reglerna kan ändras och skylten på platsen gäller alltid. Ser du ett fel? <a href={`mailto:${site.emails.redaktion}?subject=${encodeURIComponent(`Rättelse: ${d.title}`)}`}>Mejla {site.emails.redaktion}</a>, så rättar vi det.</p>
+        {artiklar.length > 0 && <CardGrid lang="sv" items={artiklar} title={`Mer om ${d.land}`} />}
+        <LandLista utom={land.id} />
+        <a class="share" href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`} target="_blank" rel="noopener">Dela på Facebook</a>
+      </article>
+      {site.newsletter && <Newsletter source="artikel" title="Missa inga husbilsnyheter" />}
+      <AdSlot pos="article" lang="sv" />
+    </div>
+    <Sidebar lang="sv" all={all} />
+  </div>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</Base>

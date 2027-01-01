@@ -1,0 +1,8 @@
+---
+import Land from '../../views/Land.astro';
+import { getLander } from '../../lib/lander';
+export async function getStaticPaths() {
+  return (await getLander()).map((land) => ({ params: { land: land.id }, props: { land } }));
+}
+---
+<Land land={Astro.props.land} />
