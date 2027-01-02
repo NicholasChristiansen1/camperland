@@ -33,6 +33,7 @@ const MANUELLT_DELADE = [
   'https://camperland.se/nyheter/carthago-malibu-thor-hymer-kop',
   'https://camperland.se/nyheter/fendt-next-380-latt-husvagn',
   'https://camperland.se/lagar-och-regler/overlast-husbil-boter',
+  'https://camperland.se/teknik/el-pa-campingen-10-ampere',
   // 4 januari: högst tre delningar.
   'https://camperland.se/resor/husbil-i-norge',
   'https://camperland.se/kopguider/vad-kostar-husbilen-per-natt',
@@ -48,7 +49,6 @@ const MANUELLT_DELADE = [
   'https://camperland.se/resor/farja-med-husbil',
   // 8 januari: högst tre delningar.
   'https://camperland.se/kopguider/salja-husbilen-tryggt',
-  'https://camperland.se/lagar-och-regler/reklamera-husbil-hava-kopet',
   // 9 januari: högst tre delningar.
   'https://camperland.se/kopguider/forsakra-husbilen',
   // 10 januari: högst tre delningar.
