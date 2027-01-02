@@ -1,0 +1,15 @@
+---
+// Plats för egna banners. Alla ligger dolda i sidan; PartnerScript visar en slumpvis vald.
+import { currentAnnonser, annonsUrl } from '../annonser';
+import { t, type Lang } from '../i18n/config';
+interface Props { pos: 'sidebar' | 'feed' | 'article'; lang: Lang }
+const { pos, lang } = Astro.props;
+---
+<div class="partner-slot" data-pos={pos} hidden>
+  <span>{t(lang, 'ad.label')}</span>
+  {currentAnnonser().map((a) => (
+    <a href={annonsUrl(a)} target="_blank" rel="sponsored noopener" data-id={a.company} data-from={a.from} data-to={a.to} hidden>
+      <img src={a.image} alt={a.alt} width="640" height="360" loading="lazy" />
+    </a>
+  ))}
+</div>

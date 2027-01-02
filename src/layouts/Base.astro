@@ -3,6 +3,7 @@ import '../styles/global.css';
 import '../styles/bakgrund.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import PartnerScript from '../components/PartnerScript.astro';
 import { site } from '../site.config';
 import { t, type Lang, type SectionKey } from '../i18n/config';
 interface Props {
@@ -56,5 +57,6 @@ const canonical = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '') ||
     <Header lang={lang} current={current} />
     <main class="wrap"><slot /></main>
     <Footer lang={lang} />
+    <PartnerScript />
   </body>
 </html>
