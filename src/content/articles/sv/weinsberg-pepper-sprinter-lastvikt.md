@@ -3,7 +3,7 @@ title: "Fyra bäddar på Mercedes – men bara 71 kilo kvar till tillval"
 seoTitle: "Weinsberg Pepper på Sprinter: pris, vikt och lastvikt"
 lead: "Mercedes fram, fyra sängar och fyra bältade platser. Sedan ska du välja automatlåda, dragkrok och solpanel. Då tar kilona slut fortare än pengarna."
 kortsvar: "Weinsberg CaraCompact MB Edition Pepper 640 MEG Suite kostar från 89 990 euro i Tyskland, cirka 1 010 000 kronor. Med totalvikten 3 500 kilo får fabriksmonterade tillval väga högst 71 kilo. Automatlådan tar 30 och dragkroken 50. För packningen ska minst cirka 110 kilo finnas kvar, enligt tillverkarens formel."
-date: "2027-01-08T17:00:00+01:00"
+date: "2027-01-02T16:00:00+01:00"
 section: "nyheter"
 sub: "Nya modeller"
 source: "Weinsbergs tekniska data och viktinformation samt Motor1, 20 december 2026"
@@ -58,7 +58,7 @@ Priserna kommer från [Motor1](https://de.motor1.com/news/818511/weinsberg-carac
 
 ## Tyngre bil löser vikten men inte körkortet
 
-Bilen går att beställa med totalvikten 4 200 kilo. Då växer marginalen, men ett vanligt B-körkort räcker inte i Sverige. Undantaget är den som [tog B-körkort före den 1 juli 1996](/lagar-och-regler/korkort-fore-1996-tung-husbil) och har haft kvar behörigheten sedan dess.
+Bilen går att beställa med totalvikten 4 200 kilo. Då växer marginalen, men ett vanligt B-körkort räcker inte i Sverige. Undantaget är den som [tog B-körkort före den 1 juli 1996](https://www.transportstyrelsen.se/sv/vagtrafik/korkort/har-korkort/fordon-du-far-kora/overgangsregler-och-havdvunna-rattigheter/) och har haft kvar behörigheten sedan dess.
 
 Ett annat sätt är att registrera bilen för tre personer. Det ger mer vikt över till tillval, men då får ni bara åka tre.
 
