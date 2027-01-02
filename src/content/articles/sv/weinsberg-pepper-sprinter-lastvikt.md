@@ -9,7 +9,7 @@ sub: "Nya modeller"
 source: "Weinsbergs tekniska data och viktinformation samt Motor1, 20 december 2026"
 sourceUrl: "https://weinsberg.com/en-int/motorhomes/edition-pepper-mb/layout-plans/640-meg-suite-mb/"
 translationKey: "weinsberg-pepper-sprinter-lastvikt"
-draft: true
+draft: false
 image: "/bilder/weinsberg-pepper-sprinter-lastvikt.jpg"
 imageAlt: "Bagageutrymmet i en skåpbil fullpackat med resväskor och ryggsäckar"
 imageCredit: "Alexander Schimmeck / Unsplash"

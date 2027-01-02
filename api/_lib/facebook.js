@@ -48,6 +48,7 @@ const MANUELLT_DELADE = [
   'https://camperland.se/resor/farja-med-husbil',
   // 8 januari: högst tre delningar.
   'https://camperland.se/kopguider/salja-husbilen-tryggt',
+  'https://camperland.se/lagar-och-regler/reklamera-husbil-hava-kopet',
   // 9 januari: högst tre delningar.
   'https://camperland.se/kopguider/forsakra-husbilen',
   // 10 januari: högst tre delningar.
